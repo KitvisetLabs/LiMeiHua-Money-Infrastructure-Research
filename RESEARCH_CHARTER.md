@@ -7,3 +7,8 @@ Scope includes payment systems, wallets, custody, settlement, Bitcoin, Taproot A
 Research must distinguish concepts, designs, implementations, local tests, independent reproduction, and operational validation. Document methods, assumptions, versions, data provenance, results, limitations, and risks. Never claim guaranteed returns or production readiness without evidence.
 
 Protect credentials and private keys. Respect third-party licenses, SDK terms, market-data rights, privacy, and applicable law. Apache-2.0 applies only to new project-owned work explicitly released under it; it does not relicense third-party material.
+
+
+## Historical concepts and economic design
+
+The [Financial Concepts Research Hub](research/financial-concepts/README.md) records the project owner's prior concepts, including unified financial infrastructure, Bitcoin/Taproot Assets/Lightning, wallets and payments, asset issuance and exchange, bridges and atomic swaps, airdrops and World App, multi-asset trading, AI-assisted research, and the decentralized open-economy model. The register distinguishes accepted concepts from open decisions; it does not imply implementation or production readiness.
