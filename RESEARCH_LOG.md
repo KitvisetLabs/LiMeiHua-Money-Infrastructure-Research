@@ -34,3 +34,12 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 - **Limitations/risks:**
 - **Next action:**
 - **Related issues/PRs/commits:**
+
+
+## 2026-12-28 — Selected source import and shared contracts
+- Copied selected high-value source files from all 12 public source repositories into upstream-snapshots/ while preserving original paths and upstream LICENSE files where available.
+- Added UPSTREAM_IMPORT_MANIFEST.md with source branches/tree commits, imported paths, and licensing limitations. KanutsananFX-Application and LiMeiHua-Create-Taproot-Assets had no root LICENSE in the inspected trees; copied code is flagged for rights review and is not relicensed.
+- Added shared TypeScript contracts for integer-string money amounts, operation lifecycle transitions, mandatory settlement evidence before confirmation, and conservative production execution policy.
+- Added INTEGRATION_BACKLOG.md with P0-P3 workstreams and source-backed safety findings.
+- Upstream source repositories were read-only in the connected GitHub session (push=false); no upstream repository was changed.
+- Validation boundary: no dependencies were installed, no tests/builds were run, no provider nodes were connected, and no live transactions or broker orders were sent. The destination contains selected snapshots, not complete copies of the 12 repositories.
