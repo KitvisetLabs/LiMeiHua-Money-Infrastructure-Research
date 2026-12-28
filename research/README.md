@@ -15,6 +15,12 @@
 - `ai-agents/` — research agents, multi-agent workflows, model evaluation, permissions.
 - `repository-audits/` — source audits, dependency inventories, license reviews, reproducibility checks.
 
+## Account-wide source audit
+
+- [GitHub account repository inventory](repository-audits/ACCOUNT_REPOSITORY_INVENTORY.md) — 12 public repositories discovered under `kanutsanan1988` and first-pass structure/access notes.
+- [Initial source review and development plan](repository-audits/INITIAL_SOURCE_REVIEW_AND_DEVELOPMENT_PLAN.md) — staged audit and development sequence.
+- [Static code review findings](repository-audits/STATIC_CODE_REVIEW_FINDINGS.md) — initial code-level findings and production release blockers.
+
 ## Working rules
 
 1. Create a subfolder when a research lane has enough material to justify it.
