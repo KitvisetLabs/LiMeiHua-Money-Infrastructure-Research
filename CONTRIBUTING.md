@@ -1,6 +1,6 @@
 # Contributing
 
-Everyone may study the public repository, propose questions, create independent research lanes, and submit contributions. Contributions must respect platform rules, applicable law, third-party rights, and this guide.
+Everyone may study the public repository, propose questions, and submit contributions. **All research lanes should live as subfolders within this repository by default; do not create a separate repository for a topic or component unless the repository owner explicitly requests it.** Contributions must respect platform rules, applicable law, third-party rights, and this guide.
 
 ## Ways to contribute
 - Literature reviews, architecture notes, protocol analysis, threat models, and security reviews.
@@ -11,8 +11,9 @@ Everyone may study the public repository, propose questions, create independent 
 ## Before starting
 1. Search existing issues and research notes.
 2. Open an issue for substantial work and state the question, scope, and expected evidence.
-3. Use focused branches such as `research/market-data-normalization` or `security/payment-verification`.
-4. Keep parallel research lanes modular and link shared assumptions and interfaces.
+3. Work in a focused branch of this repository, such as `research/market-data-normalization` or `security/payment-verification`.
+4. Put durable research outputs in the appropriate `research/<workstream>/` subfolder.
+5. Keep parallel research lanes modular and link shared assumptions and interfaces.
 
 ## Research checklist
 - [ ] Question, hypothesis, date, and contributor handle.
