@@ -42,3 +42,8 @@ Anyone may propose additional questions through issues or pull requests. Record 
 4. Environment, code version, and configuration.
 5. Results, uncertainty, and limitations.
 6. Reproduction steps and next decision.
+
+
+## Historical financial concepts and expanded research questions
+
+Use the [Financial Concepts Research Hub](research/financial-concepts/README.md) for the full structured question bank, grouped across money and ledger, payment systems, Bitcoin/Taproot Assets/Lightning, custody and identity, exchange/bridge/swaps, open economy and service marketplaces, multi-asset trading, AI automation, governance, and jurisdictional research.
