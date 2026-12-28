@@ -1,12 +1,22 @@
-# Shared Financial Operation Contracts
+# Shared Contracts
 
-This package defines the common vocabulary for LiMeiHua integration workstreams.
+Initial shared TypeScript contracts for the LiMeiHua financial-infrastructure workspace.
 
-- Integer-string monetary amounts avoid floating-point accounting.
-- A shared operation state machine governs lifecycle changes.
-- Settlement evidence is required before an operation can become confirmed.
-- A conservative execution policy blocks unsafe production side effects.
+## Modules
+- `src/operation.ts`: operation kinds, lifecycle states, integer-string asset amounts, and settlement-evidence checks.
+- `src/execution-policy.ts`: environment-specific side-effect policy, mandatory human approval and hard amount cap for production, and integer-safe limit checks.
+- `src/providers.ts`: initial provider interfaces for payment, Lightning, Taproot Assets, bridge, and broker adapters.
+- `src/*.test.ts`: unit tests for amount validation, lifecycle rules, confirmation evidence, and execution policy.
 
-Rules: a client request, UI response, webhook payload, or locally generated hash is not settlement proof. Every mutation needs a stable idempotency key. Provider-specific payloads must not become the authority for common operation state. Production broadcasts remain disabled unless explicit policy and approval allow them.
+## Validation
+From the repository root:
+```bash
+npm install
+npm run typecheck
+npm test
+```
 
-This is new project-owned foundation code. It is not yet wired into upstream applications.
+GitHub Actions runs type checking and unit tests on pushes and pull requests to `main`.
+
+## Important limitations
+These are domain contracts, not a production payment engine, ledger, custody system, or provider integration. A typed interface does not verify a transaction. Provider adapters must authenticate provider responses and independently verify settlement/proofs. Production side effects must remain disabled until the full release gates are satisfied.
