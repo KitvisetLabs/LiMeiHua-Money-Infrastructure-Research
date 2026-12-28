@@ -93,3 +93,8 @@ The next implementation priorities are tracked in the [integration backlog](rese
 ## Historical financial concepts and research directions
 
 The project owner's previously discussed financial concepts are organized in the [Financial Concepts Research Hub](research/financial-concepts/README.md). Start with the [historical concept register](research/financial-concepts/HISTORICAL_CONCEPT_REGISTER.md), then use the [research taxonomy](research/financial-concepts/RESEARCH_TAXONOMY.md), [research directions and trends](research/financial-concepts/RESEARCH_DIRECTIONS_AND_TRENDS.md), and [open research questions](research/financial-concepts/OPEN_RESEARCH_QUESTIONS.md). The hub distinguishes owner-established concepts from research hypotheses and unresolved design choices.
+
+
+## Master completion plan and evidence-based release status
+
+The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION_PLAN.md). Current evidence-backed progress and blockers are tracked in [COMPLETION_STATUS.md](COMPLETION_STATUS.md). The target architecture, decision register, implementation rules, and release acceptance matrix are in `research/architecture/`, `research/operations/`, and `research/quality/`. The project is not production-ready until all applicable gates have verifiable evidence and explicit release approval.
