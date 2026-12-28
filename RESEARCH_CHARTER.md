@@ -12,3 +12,8 @@ Protect credentials and private keys. Respect third-party licenses, SDK terms, m
 ## Historical concepts and economic design
 
 The [Financial Concepts Research Hub](research/financial-concepts/README.md) records the project owner's prior concepts, including unified financial infrastructure, Bitcoin/Taproot Assets/Lightning, wallets and payments, asset issuance and exchange, bridges and atomic swaps, airdrops and World App, multi-asset trading, AI-assisted research, and the decentralized open-economy model. The register distinguishes accepted concepts from open decisions; it does not imply implementation or production readiness.
+
+
+## Completion and release discipline
+
+The project is not considered complete based on a feature list or demonstration. Use [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION_PLAN.md), [COMPLETION_STATUS.md](COMPLETION_STATUS.md), and [RELEASE_ACCEPTANCE_MATRIX.md](research/quality/RELEASE_ACCEPTANCE_MATRIX.md). No real-money or production release is authorized by a research document; it requires passing technical, security, operational, legal, and explicit approval gates.
