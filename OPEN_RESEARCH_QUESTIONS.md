@@ -1,0 +1,44 @@
+# Open Research Questions
+
+Anyone may propose additional questions through issues or pull requests. Record methods, evidence, limitations, and status as work progresses.
+
+## Architecture and interoperability
+- What shared domain model can represent assets, accounts, wallets, payments, orders, trades, and settlement across providers?
+- How should events, retries, idempotency, reconciliation, and audit logs work end to end?
+- Which components should be modular or replaceable to avoid unnecessary central points of failure?
+
+## Wallets and payments
+- What security and recovery guarantees apply to custodial, non-custodial, and hybrid wallets?
+- How should invoice expiry, duplicate callbacks, replay protection, refunds, and partial settlement work?
+- How can payment status be independently verified rather than trusted solely from a callback?
+
+## Bitcoin, Taproot Assets, and Lightning
+- What evidence is required to verify issuance, supply, and asset transfers?
+- How should liquidity, routing failures, channel recovery, and node availability be measured?
+- What are the trust, liquidity, timeout, and failure assumptions of bridges and atomic swaps?
+
+## Multi-asset markets
+- What common market-data schema preserves the semantics of spot Forex, crypto, equities, bonds, commodities, and derivatives?
+- How should symbols, multipliers, lot/tick sizes, calendars, holidays, and corporate actions be normalized?
+- How can adapters be tested consistently across brokers and exchanges?
+- What licensing restrictions apply to market-data storage and redistribution?
+
+## Quantitative trading and risk
+- How do fees, spread, slippage, latency, market impact, funding, borrow costs, and partial fills affect results?
+- How can tests detect look-ahead bias, survivorship bias, data leakage, and overfitting?
+- What controls are needed for leverage, liquidity, concentration, drawdown, and tail risk?
+- What evidence gates should separate research, paper trading, and any live deployment?
+
+## AI and automation
+- How can agents preserve source provenance and avoid fabricated implementation or test claims?
+- What permission model prevents agents from placing orders or transferring funds without explicit authorization?
+- How should model drift, hallucination, tool failures, and agent disagreement be evaluated?
+- Can independent contributors reproduce each other's experiments from repository instructions alone?
+
+## Suggested experiment template
+1. Hypothesis and alternative explanations.
+2. Baseline and success/failure criteria.
+3. Data provenance and usage permissions.
+4. Environment, code version, and configuration.
+5. Results, uncertainty, and limitations.
+6. Reproduction steps and next decision.
