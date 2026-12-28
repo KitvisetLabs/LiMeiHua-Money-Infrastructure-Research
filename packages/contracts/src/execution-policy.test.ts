@@ -36,7 +36,28 @@ describe("execution policy", () => {
     expect(() => assertExecutionAllowed({
       environment: "production",
       allowBroadcast: true,
-      requireHumanApproval: true
+      requireHumanApproval: true,
+      maxAmount: { units: "1000", assetId: "btc:sat" }
+    })).toThrow();
+  });
+
+  it("allows production policy only with approval and a hard amount cap", () => {
+    expect(() => assertExecutionAllowed({
+      environment: "production",
+      allowBroadcast: true,
+      requireHumanApproval: true,
+      approvalRef: "change-approval-001",
+      maxAmount: { units: "1000", assetId: "btc:sat" }
+    })).not.toThrow();
+  });
+
+  it("rejects production policy with an invalid amount cap", () => {
+    expect(() => assertExecutionAllowed({
+      environment: "production",
+      allowBroadcast: true,
+      requireHumanApproval: true,
+      approvalRef: "change-approval-001",
+      maxAmount: { units: "1.5", assetId: "btc:sat" }
     })).toThrow();
   });
 
