@@ -24,19 +24,19 @@ The repository is open for people and AI-assisted research contributors across t
 
 ## Related projects to investigate
 
-These are external source repositories and research inputs, not separate repositories to create for this initiative. Their README descriptions do not prove that features are implemented, integrated, secure, or production-ready. Each must be reviewed separately, with findings recorded in this repository.
+These are external source repositories and research inputs, not separate repositories to create for this initiative. Their README descriptions do not prove that features are implemented, integrated, secure, or production-ready. Each must be reviewed separately, with findings recorded in this repository. See [the account repository inventory](research/repository-audits/ACCOUNT_REPOSITORY_INVENTORY.md) and [initial source review and development plan](research/repository-audits/INITIAL_SOURCE_REVIEW_AND_DEVELOPMENT_PLAN.md).
 
 ### LiMeiHua financial infrastructure
-- [LiMeiHua Taproot Payment Gateway](https://github.com/KitvisetLabs/LiMeiHua-Taproot-Payment-Gateway)
-- [LiMeiHua Create Taproot Assets WP Plugin](https://github.com/KitvisetLabs/LiMeiHua-Create-Taproot-Assets-WP-Plugin)
-- [LiMeiHua Lightning Wallet](https://github.com/KitvisetLabs/LiMeiHua-Lightning-Wallet)
-- [LiMeiHua Lightning Node](https://github.com/KitvisetLabs/LiMeiHua-Lightning-Node)
-- [LiMeiHua Lightning Wallet in World App](https://github.com/KitvisetLabs/LiMeiHua-Lightning-Wallet-in-WorldApp)
-- [LiMeiHua Taproot All Bridge](https://github.com/KitvisetLabs/LiMeiHua-Taproot-All-Bridge)
-- [LiMeiHua Lightning Exchange Atomic Swap](https://github.com/KitvisetLabs/LiMeiHua-Lightning-Exchange-Atomic-Swap)
-- [LiMeiHua Taproot Airdrop in World App](https://github.com/KitvisetLabs/LiMeiHua-Taproot-Airdrop-in-WorldApp)
-- [LiMeiHua Taproot Airdrop Zone](https://github.com/KitvisetLabs/LiMeiHua-Taproot-Airdrop-Zone)
-- [LiMeiHua Create Taproot Assets](https://github.com/KitvisetLabs/LiMeiHua-Create-Taproot-Assets)
+- [LiMeiHua Taproot Payment Gateway](https://github.com/kanutsanan1988/LiMeiHua-Taproot-Payment-Gateway)
+- [LiMeiHua Create Taproot Assets WP Plugin](https://github.com/kanutsanan1988/LiMeiHua-Create-Taproot-Assets-WP-Plugin)
+- [LiMeiHua Lightning Wallet](https://github.com/kanutsanan1988/LiMeiHua-Lightning-Wallet)
+- [LiMeiHua Lightning Node](https://github.com/kanutsanan1988/LiMeiHua-Lightning-Node)
+- [LiMeiHua Lightning Wallet in World App](https://github.com/kanutsanan1988/LiMeiHua-Lightning-Wallet-in-WorldApp)
+- [LiMeiHua Taproot All Bridge](https://github.com/kanutsanan1988/LiMeiHua-Taproot-All-Bridge)
+- [LiMeiHua Lightning Exchange Atomic Swap](https://github.com/kanutsanan1988/LiMeiHua-Lightning-Exchange-Atomic-Swap)
+- [LiMeiHua Taproot Airdrop in World App](https://github.com/kanutsanan1988/LiMeiHua-Taproot-Airdrop-in-WorldApp)
+- [LiMeiHua Taproot Airdrop Zone](https://github.com/kanutsanan1988/LiMeiHua-Taproot-Airdrop-Zone)
+- [LiMeiHua Create Taproot Assets](https://github.com/kanutsanan1988/LiMeiHua-Create-Taproot-Assets)
 
 ### Forex and trading applications
 - [Forex Auto Trading MetaAPI Skill for OpenClaw](https://github.com/kanutsanan1988/Forex-Auto-Trading-MetaAPI-Skill-for-OpenClaw-by-Kanutsanan-Pongpanna)
