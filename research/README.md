@@ -20,6 +20,7 @@
 - [GitHub account repository inventory](repository-audits/ACCOUNT_REPOSITORY_INVENTORY.md) — 12 public repositories discovered under `kanutsanan1988` and first-pass structure/access notes.
 - [Initial source review and development plan](repository-audits/INITIAL_SOURCE_REVIEW_AND_DEVELOPMENT_PLAN.md) — staged audit and development sequence.
 - [Static code review findings](repository-audits/STATIC_CODE_REVIEW_FINDINGS.md) — initial code-level findings and production release blockers.
+- [Recursive source tree inventory](repository-audits/RECURSIVE_SOURCE_TREE_INVENTORY.md) — pinned commit SHAs, file counts, language signals, and test-file discovery across all 12 repositories.
 
 ## Working rules
 
