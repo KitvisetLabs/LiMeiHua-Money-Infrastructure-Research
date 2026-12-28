@@ -43,3 +43,7 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 - Added INTEGRATION_BACKLOG.md with P0-P3 workstreams and source-backed safety findings.
 - Upstream source repositories were read-only in the connected GitHub session (push=false); no upstream repository was changed.
 - Validation boundary: no dependencies were installed, no tests/builds were run, no provider nodes were connected, and no live transactions or broker orders were sent. The destination contains selected snapshots, not complete copies of the 12 repositories.
+
+- Verified the destination tree after import: all 12 upstream project folders are present, with 29 selected upstream snapshot/license files; the recursive destination tree is complete (not truncated).
+- Added provider adapter interfaces for payment, Lightning, Taproot Assets, bridge, and broker integrations. These are contracts only; no adapter is connected to a live provider.
+- Added a file-level upstream blob SHA manifest for provenance and future drift checks.
