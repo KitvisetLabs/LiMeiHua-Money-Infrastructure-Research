@@ -1,0 +1,43 @@
+# Completion Status — LiMeiHua Money Infrastructure
+
+Last reviewed: 2026-12-28
+
+This dashboard deliberately reports evidence-backed status. "Documented" does not mean "implemented"; "implemented" does not mean "tested"; "tested" does not mean "production-ready".
+
+| Workstream | Current status | Evidence / next gate |
+|---|---|---|
+| Historical financial concepts and open-economy principles | Documented | `research/financial-concepts/` |
+| Source repository inventory and selected imports | Partial | 12 selected snapshots; not full repository mirrors; see upstream manifest |
+| Shared operation and execution contracts | Prototype | TypeScript files exist; add package config, tests, CI, and security review |
+| Provider adapter interfaces | Prototype | Interfaces exist; no live/testnet provider adapter verified |
+| Persistent ledger and reconciliation | Not implemented | Specify journal schema, invariants, migrations, and tests |
+| Authentication and authorization | Not implemented centrally | Define IAM and tenant/host isolation |
+| Bitcoin/Taproot integration | Research/prototype inputs | Real node integration and proof verification required |
+| Taproot Assets lifecycle | Research/prototype inputs | tapd integration, proof verification, and recovery required |
+| Lightning node/wallet | Mock source paths identified | LND/CLN adapter and regtest/testnet validation required |
+| Merchant payment gateway | Unsafe source paths identified | Verified settlement, signed webhooks, idempotency, and persistence required |
+| WordPress plugin | Source review required | Authenticated daemon integration and capability/nonce hardening |
+| World App / identity / airdrop | Source review required | Official proof verification, uniqueness, and real distribution adapter |
+| Exchange and liquidity | Research/source inputs | Pricing, liquidity, risk, and settlement architecture required |
+| Bridge and atomic swap | High-risk research only | Formal protocol specification and independent audit required |
+| Multi-asset trading / MetaAPI | Source inputs; live use not approved | Server-side credentials, fail-closed sizing, risk limits, paper tests |
+| AI research and automation | Research plan | Permissions, reproducibility, model evaluation, human approvals |
+| Open host economy / marketplace | Concept documented | Economic mechanism, threat model, dispute and portability design |
+| CI, automated testing, deployment | Not verified | Build pipeline, test matrix, release gates required |
+| Legal/compliance review | Not completed | Jurisdiction-specific counsel and operating model decisions required |
+| Independent security audit | Not completed | Required before any real-funds production pilot |
+
+## Current release assessment
+
+**Research foundation: established. Product completion: not achieved. Production use: not approved.**
+
+## Evidence update protocol
+For each row, record:
+- status and date;
+- commit or pull request;
+- tests run and their exact result;
+- provider/network/environment;
+- review owner;
+- known limitations and next acceptance criterion.
+
+Never mark a row complete solely because code was generated or a README says the feature exists.
