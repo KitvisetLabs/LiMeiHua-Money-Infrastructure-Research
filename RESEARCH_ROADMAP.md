@@ -53,3 +53,8 @@ Architecture | Security | Protocols | Payments | Markets | Quantitative research
 ## Financial research program and trend horizons
 
 The detailed concept-based program is maintained in [research/financial-concepts/](research/financial-concepts/README.md). Its near-term emphasis is verifiable payment/settlement, custody and ledger integrity, Taproot Assets lifecycle, Lightning liquidity, and remediation of unsafe demo assumptions. The medium-term emphasis is interoperable exchange/bridge/swap research, multi-asset connectivity, host-to-host marketplaces, privacy-preserving identity, and bounded AI assistance. Long-term topics remain exploratory and require evidence before adoption. See [research directions and trends](research/financial-concepts/RESEARCH_DIRECTIONS_AND_TRENDS.md) and [prioritization rubric](research/financial-concepts/RESEARCH_DIRECTIONS_AND_TRENDS.md#prioritization-rubric).
+
+
+## Controlling completion plan
+
+This roadmap is subordinate to [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION_PLAN.md), which defines workstreams W0-W13, P0-P5 priorities, completion criteria, and alpha/beta/production release gates. See [COMPLETION_STATUS.md](COMPLETION_STATUS.md) for the current evidence-backed status. The immediate engineering priority is P0 financial correctness and one end-to-end Lightning payment vertical slice; bridge, atomic swap, and live trading remain gated behind protocol/security review.
