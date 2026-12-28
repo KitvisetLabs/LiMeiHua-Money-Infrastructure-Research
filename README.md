@@ -77,3 +77,14 @@ This repository is an open research initiative. Unless a result includes reprodu
 ## License
 
 New original project-owned work may be released under Apache License 2.0 where explicitly applicable. Third-party code, SDKs, datasets, market data, trademarks, and other assets retain their own terms. See [LICENSE](LICENSE) and relevant upstream notices.
+
+
+## Upstream source imports and integration foundation
+
+Selected source code and original license files from all 12 related public repositories have now been copied into [upstream-snapshots/](upstream-snapshots/). These are review snapshots, not full mirrors or a claim that the projects are already integrated. See the [upstream import manifest](research/repository-audits/UPSTREAM_IMPORT_MANIFEST.md) for exact source branches, commit identifiers, imported paths, and license limitations.
+
+New shared contract code is in [packages/contracts/](packages/contracts/). It defines integer-string monetary amounts, financial-operation lifecycle states, settlement-evidence requirements, and conservative execution-policy checks. It is an initial foundation and is not yet wired into the imported applications.
+
+The next implementation priorities are tracked in the [integration backlog](research/repository-audits/INTEGRATION_BACKLOG.md). The highest priority is to prevent false settlement states, enforce idempotency and authorization, isolate simulators from production, and require independent verification before confirming any payment, asset mint, bridge release, airdrop, swap, or trade.
+
+**Current status:** selected code imported from 12/12 source repositories; shared contract foundation added; integration, dependency installation, automated tests, and production validation remain outstanding. Do not use the imported mock implementations for real funds.
