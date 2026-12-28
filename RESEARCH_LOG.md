@@ -47,3 +47,15 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 - Verified the destination tree after import: all 12 upstream project folders are present, with 29 selected upstream snapshot/license files; the recursive destination tree is complete (not truncated).
 - Added provider adapter interfaces for payment, Lightning, Taproot Assets, bridge, and broker integrations. These are contracts only; no adapter is connected to a live provider.
 - Added a file-level upstream blob SHA manifest for provenance and future drift checks.
+
+
+## 2026-12-28 — Historical financial concepts organized into a public research program
+- Retrieved prior conversation context on the owner's LiMeiHua Money Infrastructure concept and open-economy preferences.
+- Preserved the unified infrastructure scope: asset issuance/management, custody wallets, transfer/payment, exchange, and interoperability using Bitcoin, Taproot Assets, and Lightning, while researching broader financial asset classes.
+- Preserved the accepted decentralized/open-economy direction: independent hosts set service terms and prices; host-to-host economy; fiat and digital payment channels; wallets/billing; marketplaces; transparent flexible revenue sharing without a compulsory central rate or universal platform fee; user/provider portability.
+- Organized wallet/custody/payment gateway, Taproot Assets, Lightning, bridge, atomic swap, airdrop/World App, multi-asset markets, Forex/MetaAPI/MT5, quantitative trading, risk, and AI-assisted research as connected workstreams.
+- Added a historical concept register, research taxonomy, staged research directions/trend watchlist, open question bank, evidence/method standard, and contributor template under research/financial-concepts/.
+- Linked the new research hub from the root README, charter, roadmap, open questions, and contribution guide.
+- Clearly marked unresolved design choices (including jurisdiction, licensing, custody defaults, governance, universal token/unit, provider choices, and fixed fee policy) as open questions rather than owner decisions.
+- Provenance limitation: this synthesis uses accessible prior conversation context; it is not a guarantee that every historical conversation has been retrieved. Contributors should append newly recovered explicit decisions with provenance.
+- No code was represented as newly integrated or production-validated by this documentation update.
