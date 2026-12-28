@@ -1,7 +1,77 @@
 # LiMeiHua Money Infrastructure Research
 
-Open, public research into financial infrastructure and multi-asset trading systems. See the repository roadmap, charter, contribution guide, research log, and open questions.
+**An open, public research workspace for financial infrastructure, digital assets, and multi-asset trading systems.**
 
-Research scope includes payments, wallets, Bitcoin/Lightning/Taproot, digital assets, Forex, cryptocurrencies, equities, bonds, commodities, precious metals, futures, derivatives, quantitative trading, risk management, and AI-assisted research.
+Repository: [KitvisetLabs/LiMeiHua-Money-Infrastructure-Research](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research)
 
-Anyone may study the public work and contribute reproducible research through issues and pull requests. No research result guarantees investment returns or production readiness.
+## Mission
+
+Build an open knowledge base and collaborative research environment for designing, studying, prototyping, testing, and documenting infrastructure and tools used to move, hold, issue, exchange, analyze, and trade financial assets.
+
+The repository is open for people and AI-assisted research contributors across the internet. It is not limited to Bitcoin, Lightning, a single asset class, chain, vendor, broker, exchange, or trading platform.
+
+## Research scope
+
+- **Financial infrastructure:** payment rails, wallets, custody models, settlement, clearing, payment gateways, financial APIs, identity and access, security, and operational resilience.
+- **Bitcoin and Lightning:** Bitcoin integrations, Taproot, Taproot Assets, Lightning nodes and wallets, invoices, liquidity, routing, and channel operations.
+- **Digital assets:** token issuance and lifecycle, tokenization, registries, exchanges, bridges, cross-chain interoperability, atomic swaps, and distribution.
+- **Multi-asset markets:** Forex, cryptocurrencies, stocks/equities, bonds, funds, indices, commodities, precious metals, futures, options, swaps, and other derivatives.
+- **Trading systems:** market-data pipelines, broker/exchange adapters, order management, execution engines, algorithmic and quantitative research, portfolio construction, risk controls, and reporting.
+- **AI and automation:** AI research agents, multi-agent collaboration, strategy assistants, automated workflows, model evaluation, and human-in-the-loop controls.
+- **Research methods:** market microstructure, economics, security analysis, simulations, reproducible experiments, backtesting, paper trading, and controlled operational evaluation.
+
+## Related projects to investigate
+
+These repositories are research inputs, not proof that their described features are implemented, integrated, secure, or production-ready. Each must be reviewed separately.
+
+### LiMeiHua financial infrastructure
+- [LiMeiHua Taproot Payment Gateway](https://github.com/KitvisetLabs/LiMeiHua-Taproot-Payment-Gateway)
+- [LiMeiHua Create Taproot Assets WP Plugin](https://github.com/KitvisetLabs/LiMeiHua-Create-Taproot-Assets-WP-Plugin)
+- [LiMeiHua Lightning Wallet](https://github.com/KitvisetLabs/LiMeiHua-Lightning-Wallet)
+- [LiMeiHua Lightning Node](https://github.com/KitvisetLabs/LiMeiHua-Lightning-Node)
+- [LiMeiHua Lightning Wallet in World App](https://github.com/KitvisetLabs/LiMeiHua-Lightning-Wallet-in-WorldApp)
+- [LiMeiHua Taproot All Bridge](https://github.com/KitvisetLabs/LiMeiHua-Taproot-All-Bridge)
+- [LiMeiHua Lightning Exchange Atomic Swap](https://github.com/KitvisetLabs/LiMeiHua-Lightning-Exchange-Atomic-Swap)
+- [LiMeiHua Taproot Airdrop in World App](https://github.com/KitvisetLabs/LiMeiHua-Taproot-Airdrop-in-WorldApp)
+- [LiMeiHua Taproot Airdrop Zone](https://github.com/KitvisetLabs/LiMeiHua-Taproot-Airdrop-Zone)
+- [LiMeiHua Create Taproot Assets](https://github.com/KitvisetLabs/LiMeiHua-Create-Taproot-Assets)
+
+### Forex and trading applications
+- [Forex Auto Trading MetaAPI Skill for OpenClaw](https://github.com/kanutsanan1988/Forex-Auto-Trading-MetaAPI-Skill-for-OpenClaw-by-Kanutsanan-Pongpanna)
+- [KanutsananFX Application](https://github.com/kanutsanan1988/KanutsananFX-Application)
+
+## Principles
+
+1. **Open participation:** anyone may study public materials, propose questions, create research branches, submit experiments, and contribute improvements.
+2. **Evidence over claims:** distinguish proposed designs, documented code, locally tested behavior, independently reproduced results, and production operation.
+3. **Reproducibility:** record assumptions, versions, data provenance, configurations, methods, metrics, and limitations.
+4. **Security and user protection:** threat-model financial flows, protect keys and credentials, minimize privileges, and document failure modes.
+5. **No guaranteed returns:** backtests and research are not promises of future performance. Account for fees, spread, slippage, liquidity, bias, and overfitting.
+6. **Interoperability:** prefer documented interfaces, modular components, and replaceable providers where practical.
+7. **Respect licenses and rights:** preserve upstream licenses and comply with SDK, exchange, broker, data, and third-party terms.
+8. **Human accountability:** AI-generated contributions must be reviewable; consequential financial actions require explicit authorization and safeguards.
+
+## Repository map
+
+- [RESEARCH_CHARTER.md](RESEARCH_CHARTER.md) — mission, scope, principles, collaboration model.
+- [RESEARCH_ROADMAP.md](RESEARCH_ROADMAP.md) — staged priorities and parallel workstreams.
+- [RESEARCH_LOG.md](RESEARCH_LOG.md) — dated decisions, evidence, and progress.
+- [CONTRIBUTING.md](CONTRIBUTING.md) — how people and AI contributors can participate.
+- [OPEN_RESEARCH_QUESTIONS.md](OPEN_RESEARCH_QUESTIONS.md) — unresolved questions and experiments.
+- [research/](research/) — research lanes, reports, architecture notes, and technical reviews.
+
+## How to participate
+
+1. Read the charter and contribution guide.
+2. Choose an open question or propose a new one.
+3. Create a focused issue or research branch.
+4. Document hypothesis, method, evidence, results, and limitations.
+5. Submit a pull request and link related work so independent research lanes can be integrated.
+
+## Research status
+
+This repository is an open research initiative. Unless a result includes reproducible evidence, treat it as a proposal or unverified claim—not a production guarantee, investment recommendation, or security certification.
+
+## License
+
+New original project-owned work may be released under Apache License 2.0 where explicitly applicable. Third-party code, SDKs, datasets, market data, trademarks, and other assets retain their own terms. See [LICENSE](LICENSE) and relevant upstream notices.
