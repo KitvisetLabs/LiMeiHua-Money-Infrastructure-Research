@@ -21,6 +21,9 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 - Added the account inventory, initial development plan, and static code review findings under `research/repository-audits/`.
 - **Access limitation:** connected GitHub permissions report `push=false` for sampled upstream source repositories; the central research repository has `push=true`. No upstream source code was changed.
 - **Validation boundary:** no dependency installation, automated tests, live transaction, or live broker order was executed. Static findings are preliminary and require full review.
+- Ran recursive Git tree inventories for all 12 repositories; all 12 tree responses were complete (`truncated=false`). Recorded pinned tree SHAs, entry counts, code-like file counts, and test-file signals in `research/repository-audits/RECURSIVE_SOURCE_TREE_INVENTORY.md`.
+- First tree scan found the largest code/research footprint in the Forex/Pytron repository (2,103 tree entries), and comparatively small Express demo-style repos for several wallet/node/gateway/airdrop projects. The Create Taproot Assets and Atomic Swap apps have larger TypeScript UI/service structures.
+
 
 ## Entry template
 ### YYYY-MM-DD — Title
