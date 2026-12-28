@@ -59,3 +59,13 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 - Clearly marked unresolved design choices (including jurisdiction, licensing, custody defaults, governance, universal token/unit, provider choices, and fixed fee policy) as open questions rather than owner decisions.
 - Provenance limitation: this synthesis uses accessible prior conversation context; it is not a guarantee that every historical conversation has been retrieved. Contributors should append newly recovered explicit decisions with provenance.
 - No code was represented as newly integrated or production-validated by this documentation update.
+
+
+## 2026-12-28 — Master completion plan and release gates
+- Added MASTER_COMPLETION_PLAN.md as the controlling end-to-end completion specification, preserving the previously discussed open-economy principles and financial-infrastructure scope.
+- Defined target architecture, shared platform foundations, 14 workstreams, P0-P5 execution order, evidence-based definition of done, and Alpha/Beta/Production release gates.
+- Added COMPLETION_STATUS.md to distinguish documented concepts, prototype contracts, unimplemented systems, and work requiring independent review.
+- Added target architecture, product/architecture decision register, implementation rules, and release acceptance matrix.
+- Verified the current baseline from the repository: selected upstream source snapshots and initial TypeScript contracts exist, but there is no evidence yet of an integrated build, automated test run, persistent ledger, production provider adapters, security audit, legal clearance, or production deployment.
+- The next engineering sequence is: (1) package/build/test foundation and contract corrections, (2) persistent operation store and ledger invariants, (3) Lightning regtest/testnet provider adapter, (4) end-to-end invoice-to-settlement-to-ledger vertical slice, then (5) Taproot Assets lifecycle.
+- No live financial transactions, real funds, or live broker orders were used or authorized.
