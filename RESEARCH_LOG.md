@@ -69,3 +69,12 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 - Verified the current baseline from the repository: selected upstream source snapshots and initial TypeScript contracts exist, but there is no evidence yet of an integrated build, automated test run, persistent ledger, production provider adapters, security audit, legal clearance, or production deployment.
 - The next engineering sequence is: (1) package/build/test foundation and contract corrections, (2) persistent operation store and ledger invariants, (3) Lightning regtest/testnet provider adapter, (4) end-to-end invoice-to-settlement-to-ledger vertical slice, then (5) Taproot Assets lifecycle.
 - No live financial transactions, real funds, or live broker orders were used or authorized.
+
+
+## 2026-12-28 — Initial contract package CI validation
+- Added root npm workspace, strict TypeScript configuration, Vitest test runner, and GitHub Actions CI for pushes and pull requests to main.
+- Added unit tests for integer-string amount validation, legal operation transitions, mandatory settlement evidence, environment restrictions, production human approval, and hard amount caps.
+- Tightened production execution policy: production requires broadcast to be explicitly enabled, a non-empty human approval reference, a configured maximum amount, and the actual operation amount to be checked against that cap. Paper/local modes cannot broadcast; sandbox/testnet may broadcast when enabled.
+- Corrected CI setup to avoid requiring an npm lockfile for the initial workspace.
+- GitHub Actions run 52227822226 completed successfully: dependency installation, TypeScript typecheck, and contract unit tests all passed on commit `6da827ce74a94fbb280cd6a9a9cfcdb98a0769b1`.
+- Scope of passing CI is limited to the shared contracts workspace. No provider integration, end-to-end financial flow, upstream app build, or production validation has been performed.
