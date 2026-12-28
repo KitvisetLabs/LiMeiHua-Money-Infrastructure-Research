@@ -1,0 +1,11 @@
+{
+  "name": "@limeihua/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./operation": "./src/operation.ts",
+    "./execution-policy": "./src/execution-policy.ts",
+    "./providers": "./src/providers.ts"
+  }
+}
