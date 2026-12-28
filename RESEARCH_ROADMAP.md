@@ -48,3 +48,8 @@ This is a staged research plan, not a claim that the systems are already impleme
 
 ## Cross-cutting lanes
 Architecture | Security | Protocols | Payments | Markets | Quantitative research | AI systems | Governance.
+
+
+## Financial research program and trend horizons
+
+The detailed concept-based program is maintained in [research/financial-concepts/](research/financial-concepts/README.md). Its near-term emphasis is verifiable payment/settlement, custody and ledger integrity, Taproot Assets lifecycle, Lightning liquidity, and remediation of unsafe demo assumptions. The medium-term emphasis is interoperable exchange/bridge/swap research, multi-asset connectivity, host-to-host marketplaces, privacy-preserving identity, and bounded AI assistance. Long-term topics remain exploratory and require evidence before adoption. See [research directions and trends](research/financial-concepts/RESEARCH_DIRECTIONS_AND_TRENDS.md) and [prioritization rubric](research/financial-concepts/RESEARCH_DIRECTIONS_AND_TRENDS.md#prioritization-rubric).
