@@ -85,6 +85,6 @@ Selected source code and original license files from all 12 related public repos
 
 New shared contract code is in [packages/contracts/](packages/contracts/). It defines integer-string monetary amounts, financial-operation lifecycle states, settlement-evidence requirements, and conservative execution-policy checks. It is an initial foundation and is not yet wired into the imported applications.
 
-The next implementation priorities are tracked in the [integration backlog](research/repository-audits/INTEGRATION_BACKLOG.md). The highest priority is to prevent false settlement states, enforce idempotency and authorization, isolate simulators from production, and require independent verification before confirming any payment, asset mint, bridge release, airdrop, swap, or trade.
+The next implementation priorities are tracked in the [integration backlog](research/repository-audits/INTEGRATION_BACKLOG.md). Exact imported source blob identifiers are recorded in the [file SHA manifest](research/repository-audits/UPSTREAM_IMPORT_FILE_SHAS.md). The highest priority is to prevent false settlement states, enforce idempotency and authorization, isolate simulators from production, and require independent verification before confirming any payment, asset mint, bridge release, airdrop, swap, or trade.
 
 **Current status:** selected code imported from 12/12 source repositories; shared contract foundation added; integration, dependency installation, automated tests, and production validation remain outstanding. Do not use the imported mock implementations for real funds.
