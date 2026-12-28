@@ -1,8 +1,8 @@
 # Research Workstreams
 
-Use this directory for focused, independently reviewable research lanes. Each lane should have a clear scope, a named question, and links to related work.
+**This directory is the home for all research lanes in this repository.** Add subfolders here rather than creating separate GitHub repositories for individual topics. A new repository should only be considered if the owner explicitly asks for one.
 
-Suggested structure:
+## Directory structure
 
 - `architecture/` — system maps, domain models, API and event contracts.
 - `security/` — threat models, security reviews, key management, incident response.
@@ -15,4 +15,11 @@ Suggested structure:
 - `ai-agents/` — research agents, multi-agent workflows, model evaluation, permissions.
 - `repository-audits/` — source audits, dependency inventories, license reviews, reproducibility checks.
 
-Create a subdirectory when a research lane has enough material to justify it. Do not create empty claims of implementation. Use the report and experiment conventions in the root contribution guide.
+## Working rules
+
+1. Create a subfolder when a research lane has enough material to justify it.
+2. Keep related research, experiment records, code prototypes, diagrams, and reports together.
+3. Cross-link work that spans multiple lanes; do not duplicate the same canonical report in several places.
+4. Use issues and branches within this repository for coordination and parallel work.
+5. Do not imply implementation or validation merely because a folder exists.
+6. Record evidence, versions, data rights, limitations, and next steps.
