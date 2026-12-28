@@ -1,0 +1,25 @@
+# Financial Concepts Research Hub
+
+This is the main index for the financial concepts and economic-system ideas previously discussed by the project owner. It translates those ideas into a structured, open research program so independent people and AI-assisted contributors can study, test, challenge, and extend them.
+
+## Read in this order
+1. [Research charter](FINANCIAL_RESEARCH_CHARTER.md) — mission, boundaries, and principles.
+2. [Historical concept register](HISTORICAL_CONCEPT_REGISTER.md) — concepts recovered from prior discussions, with their original intent preserved.
+3. [Research taxonomy](RESEARCH_TAXONOMY.md) — how the subject is divided into connected research areas.
+4. [Research directions and trends](RESEARCH_DIRECTIONS_AND_TRENDS.md) — near-, medium-, and long-horizon questions and candidate trends.
+5. [Open research questions](OPEN_RESEARCH_QUESTIONS.md) — concrete questions for contributors.
+6. [Research methodology](RESEARCH_METHOD_AND_EVIDENCE_STANDARD.md) — how to design reproducible work and report evidence.
+7. [Contributor project template](CONTRIBUTOR_RESEARCH_TEMPLATE.md) — reusable format for new research.
+
+## Research status labels
+- **Owner-established concept:** explicitly discussed or accepted by the project owner.
+- **Research hypothesis:** a plausible direction that must be tested.
+- **Open design choice:** no final decision has been made.
+- **Evidence-backed result:** supported by reproducible experiments or authoritative technical evidence.
+- **Production validated:** verified in a controlled operational environment with documented controls. This label must never be inferred from a demo or mock.
+
+## Scope note
+This register is a recovery of concepts found in accessible prior conversation context, not a claim that every historical conversation or every financial idea has been exhaustively retrieved. New findings should be added with their source context and marked as confirmed, tentative, or unresolved.
+
+## Relationship to implementation
+Research first; implement in modular components; verify in local simulation, testnet/sandbox, and only then consider a tightly controlled production pilot. A research document or interface contract is not proof that an implementation exists.
