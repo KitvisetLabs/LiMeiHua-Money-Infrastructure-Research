@@ -41,3 +41,16 @@ For each row, record:
 - known limitations and next acceptance criterion.
 
 Never mark a row complete solely because code was generated or a README says the feature exists.
+
+
+## Update — 2026-12-28: contracts workspace validation
+
+| Item | Status | Evidence |
+|---|---|---|
+| Root TypeScript workspace and scripts | Implemented | `package.json`, `tsconfig.json`, `vitest.config.ts` |
+| Contract unit tests | Implemented | `packages/contracts/src/*.test.ts` |
+| GitHub Actions CI | Passing | [CI run 52227822226](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/actions/runs/52227822226) |
+| Type check | Passed | CI step on commit `6da827ce74a94fbb280cd6a9a9cfcdb98a0769b1` |
+| Unit tests | Passed | CI step on commit `6da827ce74a94fbb280cd6a9a9cfcdb98a0769b1` |
+
+The test result validates only the initial shared contract package. It does not validate upstream applications, provider adapters, persistent storage, chain settlement, trading execution, or production readiness.
