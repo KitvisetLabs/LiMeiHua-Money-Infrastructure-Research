@@ -6,7 +6,9 @@ Repository: [KitvisetLabs/LiMeiHua-Money-Infrastructure-Research](https://github
 
 ## Mission
 
-Build an open knowledge base and collaborative research environment for designing, studying, prototyping, testing, and documenting infrastructure and tools used to move, hold, issue, exchange, analyze, and trade financial assets.
+Build one open knowledge base and collaborative research environment for designing, studying, prototyping, testing, and documenting infrastructure and tools used to move, hold, issue, exchange, analyze, and trade financial assets.
+
+**All research workstreams belong inside this repository as subfolders by default. Do not create separate repositories for individual research topics, components, or related project investigations unless the repository owner explicitly requests it.** Existing external repositories may be studied and linked as source projects, but their research reports, audit results, architecture maps, experiments, and integration plans should be documented here.
 
 The repository is open for people and AI-assisted research contributors across the internet. It is not limited to Bitcoin, Lightning, a single asset class, chain, vendor, broker, exchange, or trading platform.
 
@@ -22,7 +24,7 @@ The repository is open for people and AI-assisted research contributors across t
 
 ## Related projects to investigate
 
-These repositories are research inputs, not proof that their described features are implemented, integrated, secure, or production-ready. Each must be reviewed separately.
+These are external source repositories and research inputs, not separate repositories to create for this initiative. Their README descriptions do not prove that features are implemented, integrated, secure, or production-ready. Each must be reviewed separately, with findings recorded in this repository.
 
 ### LiMeiHua financial infrastructure
 - [LiMeiHua Taproot Payment Gateway](https://github.com/KitvisetLabs/LiMeiHua-Taproot-Payment-Gateway)
@@ -58,15 +60,15 @@ These repositories are research inputs, not proof that their described features 
 - [RESEARCH_LOG.md](RESEARCH_LOG.md) — dated decisions, evidence, and progress.
 - [CONTRIBUTING.md](CONTRIBUTING.md) — how people and AI contributors can participate.
 - [OPEN_RESEARCH_QUESTIONS.md](OPEN_RESEARCH_QUESTIONS.md) — unresolved questions and experiments.
-- [research/](research/) — research lanes, reports, architecture notes, and technical reviews.
+- [research/](research/) — all research workstreams, reports, architecture notes, source audits, and technical reviews.
 
 ## How to participate
 
 1. Read the charter and contribution guide.
-2. Choose an open question or propose a new one.
-3. Create a focused issue or research branch.
+2. Choose an existing research subfolder or propose a new one inside `research/`.
+3. Open a focused issue or create a research branch in this same repository.
 4. Document hypothesis, method, evidence, results, and limitations.
-5. Submit a pull request and link related work so independent research lanes can be integrated.
+5. Submit a pull request and link related work so parallel research lanes can be integrated.
 
 ## Research status
 
