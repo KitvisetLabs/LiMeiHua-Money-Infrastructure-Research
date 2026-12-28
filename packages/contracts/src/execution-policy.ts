@@ -13,7 +13,10 @@ function assertIntegerUnits(value: string): void {
   }
 }
 
-export function assertExecutionAllowed(policy: ExecutionPolicy): void {
+export function assertExecutionAllowed(
+  policy: ExecutionPolicy,
+  amount?: { units: string; assetId: string }
+): void {
   if (policy.environment === "production") {
     if (!policy.allowBroadcast) {
       throw new Error("Production broadcast is disabled");
@@ -24,10 +27,10 @@ export function assertExecutionAllowed(policy: ExecutionPolicy): void {
     if (!policy.maxAmount) {
       throw new Error("Production execution requires a configured maximum amount");
     }
-    assertIntegerUnits(policy.maxAmount.units);
-    if (!policy.maxAmount.assetId.trim()) {
-      throw new Error("Production maximum amount requires an asset ID");
+    if (!amount) {
+      throw new Error("Production execution requires the actual operation amount for limit checking");
     }
+    assertWithinLimit(amount, policy.maxAmount);
     return;
   }
 
