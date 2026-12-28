@@ -1,0 +1,50 @@
+# Research Roadmap
+
+This is a staged research plan, not a claim that the systems are already implemented.
+
+## Stage 0 — Inventory and evidence
+- Inventory related LiMeiHua and Forex repositories, source code, dependencies, branches, and licenses.
+- Separate README claims from code evidence, tests, independent reproduction, and operational validation.
+- Map system boundaries, dependencies, interfaces, and shared domain concepts.
+
+## Stage 1 — Shared foundations
+- Define models for assets, accounts, wallets, payments, orders, trades, and settlement.
+- Specify API conventions, events, idempotency, audit logs, and reconciliation.
+- Create threat models, secrets-handling guidance, key recovery, and incident-response plans.
+- Define data provenance, licensing, privacy, retention, and quality rules.
+
+## Stage 2 — Financial infrastructure
+- Wallets, signing, custody/non-custody, backup, and recovery.
+- Payment gateways, invoices, settlement, and reconciliation.
+- Bitcoin, Taproot, Taproot Assets, Lightning nodes, channels, routing, and liquidity.
+- Exchanges, bridges, atomic swaps, interoperability, and asset distribution.
+
+## Stage 3 — Multi-asset market connectivity
+- Forex broker and cryptocurrency exchange adapters.
+- Equities, bonds, funds, commodities, precious metals, futures, options, and derivatives.
+- Normalize symbols, contract specifications, precision, calendars, market data, and order semantics.
+- Record provider permissions, rate limits, and data licensing.
+
+## Stage 4 — Quantitative trading
+- Versioned historical data and data-quality checks.
+- Backtesting with fees, spread, slippage, latency, funding, liquidity, and partial fills.
+- Simulation and paper trading.
+- Out-of-sample and walk-forward validation; controls for look-ahead, survivorship, leakage, and overfitting.
+- Portfolio construction, exposure, leverage, drawdown, and risk controls.
+- Order lifecycle, reconciliation, and emergency stop design.
+
+## Stage 5 — AI and multi-agent research
+- Agents for literature review, coding, testing, and research reporting.
+- Evaluate AI strategies against non-AI baselines.
+- Permission boundaries and human approval for consequential actions.
+- Track model versions, drift, reproducibility, and audit trails.
+
+## Stage 6 — Integration and validation
+- Integrate only after interface and security review.
+- Run end-to-end tests in sandbox/testnet/paper environments.
+- Seek independent reproduction of key findings.
+- Document monitoring, incident response, backup, recovery, and upgrades.
+- Any live-funds pilot needs separate explicit authorization, suitable risk controls, and legal review where applicable.
+
+## Cross-cutting lanes
+Architecture | Security | Protocols | Payments | Markets | Quantitative research | AI systems | Governance.
