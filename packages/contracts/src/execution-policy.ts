@@ -1,4 +1,54 @@
 /** Conservative execution policy for financial side effects. */
-export interface ExecutionPolicy { environment: 'local' | 'sandbox' | 'testnet' | 'paper' | 'production'; allowBroadcast: boolean; requireHumanApproval: boolean; approvalRef?: string; maxAmount?: { units: string; assetId: string }; }
-export function assertExecutionAllowed(policy: ExecutionPolicy): void { if (policy.environment === 'production' && !policy.allowBroadcast) throw new Error('Production broadcast is disabled'); if (policy.environment === 'production' && policy.requireHumanApproval && !policy.approvalRef) throw new Error('Explicit human approval reference is required'); if (policy.environment !== 'production' && policy.allowBroadcast && !['testnet','sandbox'].includes(policy.environment)) throw new Error('Broadcast is only permitted in sandbox/testnet'); }
-export function assertWithinLimit(amount: {units:string;assetId:string}, limit?: {units:string;assetId:string}): void { if (!limit) return; if (amount.assetId !== limit.assetId) throw new Error('Amount and limit asset IDs differ'); if (!/^(0|[1-9][0-9]*)$/.test(amount.units) || !/^(0|[1-9][0-9]*)$/.test(limit.units)) throw new Error('Amounts must be integer strings'); if (BigInt(amount.units) > BigInt(limit.units)) throw new Error('Operation exceeds configured amount limit'); }
+export interface ExecutionPolicy {
+  environment: "local" | "sandbox" | "testnet" | "paper" | "production";
+  allowBroadcast: boolean;
+  requireHumanApproval: boolean;
+  approvalRef?: string;
+  maxAmount?: { units: string; assetId: string };
+}
+
+function assertIntegerUnits(value: string): void {
+  if (!/^(0|[1-9][0-9]*)$/.test(value)) {
+    throw new Error("Amounts must be non-negative integer strings");
+  }
+}
+
+export function assertExecutionAllowed(policy: ExecutionPolicy): void {
+  if (policy.environment === "production") {
+    if (!policy.allowBroadcast) {
+      throw new Error("Production broadcast is disabled");
+    }
+    if (!policy.requireHumanApproval || !policy.approvalRef?.trim()) {
+      throw new Error("Production execution requires an explicit human approval reference");
+    }
+    if (!policy.maxAmount) {
+      throw new Error("Production execution requires a configured maximum amount");
+    }
+    assertIntegerUnits(policy.maxAmount.units);
+    if (!policy.maxAmount.assetId.trim()) {
+      throw new Error("Production maximum amount requires an asset ID");
+    }
+    return;
+  }
+
+  if (policy.allowBroadcast && !["testnet", "sandbox"].includes(policy.environment)) {
+    throw new Error("Broadcast is only permitted in sandbox/testnet outside production");
+  }
+}
+
+export function assertWithinLimit(
+  amount: { units: string; assetId: string },
+  limit?: { units: string; assetId: string }
+): void {
+  assertIntegerUnits(amount.units);
+  if (!amount.assetId.trim()) throw new Error("Amount asset ID is required");
+  if (!limit) return;
+  assertIntegerUnits(limit.units);
+  if (!limit.assetId.trim()) throw new Error("Limit asset ID is required");
+  if (amount.assetId !== limit.assetId) {
+    throw new Error("Amount and limit asset IDs differ");
+  }
+  if (BigInt(amount.units) > BigInt(limit.units)) {
+    throw new Error("Operation exceeds configured amount limit");
+  }
+}
