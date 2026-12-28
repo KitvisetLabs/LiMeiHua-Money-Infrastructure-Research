@@ -40,3 +40,8 @@ Explain the problem, link the issue, summarize changes and tests actually run, a
 
 ## Sensitive information and third-party rights
 Do not publish credentials, private financial records, exploitable vulnerability details, proprietary market data, or restricted SDK material. Preserve upstream notices and comply with applicable licenses and data terms.
+
+
+## Financial research work
+
+Before opening a new financial research lane, review the [historical concept register](research/financial-concepts/HISTORICAL_CONCEPT_REGISTER.md) and [research taxonomy](research/financial-concepts/RESEARCH_TAXONOMY.md). Use the [contributor research template](research/financial-concepts/CONTRIBUTOR_RESEARCH_TEMPLATE.md) so independent contributors report methods, evidence, limitations, and follow-up questions in a consistent format.
