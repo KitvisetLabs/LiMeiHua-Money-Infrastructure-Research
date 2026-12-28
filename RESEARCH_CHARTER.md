@@ -1,0 +1,9 @@
+# Research Charter
+
+This public repository is an open research workspace for financial infrastructure and tools for trading multiple financial asset classes. It welcomes people and AI-assisted contributors worldwide.
+
+Scope includes payment systems, wallets, custody, settlement, Bitcoin, Taproot Assets, Lightning, tokenization, exchanges, bridges, atomic swaps, Forex, cryptocurrencies, equities, bonds, commodities, precious metals, futures, options, derivatives, quantitative trading, market data, risk management, and AI-agent research.
+
+Research must distinguish concepts, designs, implementations, local tests, independent reproduction, and operational validation. Document methods, assumptions, versions, data provenance, results, limitations, and risks. Never claim guaranteed returns or production readiness without evidence.
+
+Protect credentials and private keys. Respect third-party licenses, SDK terms, market-data rights, privacy, and applicable law. Apache-2.0 applies only to new project-owned work explicitly released under it; it does not relicense third-party material.
