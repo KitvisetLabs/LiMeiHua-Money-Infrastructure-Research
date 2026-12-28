@@ -88,3 +88,8 @@ New shared contract code is in [packages/contracts/](packages/contracts/). It de
 The next implementation priorities are tracked in the [integration backlog](research/repository-audits/INTEGRATION_BACKLOG.md). Exact imported source blob identifiers are recorded in the [file SHA manifest](research/repository-audits/UPSTREAM_IMPORT_FILE_SHAS.md). The highest priority is to prevent false settlement states, enforce idempotency and authorization, isolate simulators from production, and require independent verification before confirming any payment, asset mint, bridge release, airdrop, swap, or trade.
 
 **Current status:** selected code imported from 12/12 source repositories; shared contract foundation added; integration, dependency installation, automated tests, and production validation remain outstanding. Do not use the imported mock implementations for real funds.
+
+
+## Historical financial concepts and research directions
+
+The project owner's previously discussed financial concepts are organized in the [Financial Concepts Research Hub](research/financial-concepts/README.md). Start with the [historical concept register](research/financial-concepts/HISTORICAL_CONCEPT_REGISTER.md), then use the [research taxonomy](research/financial-concepts/RESEARCH_TAXONOMY.md), [research directions and trends](research/financial-concepts/RESEARCH_DIRECTIONS_AND_TRENDS.md), and [open research questions](research/financial-concepts/OPEN_RESEARCH_QUESTIONS.md). The hub distinguishes owner-established concepts from research hypotheses and unresolved design choices.
