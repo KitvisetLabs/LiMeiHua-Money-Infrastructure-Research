@@ -216,3 +216,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 [R70 independent snapshot reopened](research/financial-concepts/CORE_R70_WALLET_CURRENT_SNAPSHOT_REOPEN_2026-12-29.md); in-memory SQLite serialization, synthetic only.
 
 2026-12-29 [R71 inert peer co-rollback control](research/financial-concepts/CORE_R71_WALLET_PEER_CO_ROLLBACK_CONTROL_2026-12-29.md); equality not authority.
+
+2026-12-29 [R72 neutral public peer status](research/financial-concepts/CORE_R72_WALLET_PUBLIC_PEER_NEUTRAL_STATUS_2026-12-29.md); private diagnostics not exported.
