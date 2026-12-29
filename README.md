@@ -133,3 +133,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R09 WordPress fallback conditions](research/financial-concepts/CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) eight fixture tests distinguish explicit demo from failed adapter and generic success; no real WordPress or token operation.
 
 [CORE-R10 bridge dependency fixture](research/financial-concepts/CORE_R10_BRIDGE_DEPENDENCY_FIXTURE_2026-12-29.md) seven tests of offline scope, pending/reorg and replay marker; no actual deposit or release.
+
+[CORE-R11 Airdrop entitlement conditions](research/financial-concepts/CORE_R11_AIRDROP_ENTITLEMENT_DEPENDENCY_2026-12-29.md) seven fixture tests, consent/expiry/proof scope/duplicate; no actual signature or distribution.

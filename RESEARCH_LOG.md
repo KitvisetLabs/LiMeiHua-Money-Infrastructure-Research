@@ -140,3 +140,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## Second 16:00 packet R10
 [Original bridge dependency negatives](research/financial-concepts/CORE_R10_BRIDGE_DEPENDENCY_FIXTURE_2026-12-29.md) seven local tests, exact relayer source reviewed; scoped fixture marker only, no cryptographic proof/deposit/release.
+
+## 16:10 ICT R11
+[Airdrop entitlement condition tests](research/financial-concepts/CORE_R11_AIRDROP_ENTITLEMENT_DEPENDENCY_2026-12-29.md) 7/7 local, original claim handler read pinned. Remove signature-presence/mock-hash assumption, retain expiry/consent/unverified/duplicate, no actual financial or identity operation.

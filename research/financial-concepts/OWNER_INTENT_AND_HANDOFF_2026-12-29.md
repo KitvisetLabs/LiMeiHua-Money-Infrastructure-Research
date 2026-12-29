@@ -71,3 +71,6 @@ The next contributor must select a bounded task, cite source version/page and in
 
 ## 16:00 ICT
 [CORE-R09](CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) advances ORIG-02 with source and conditional negative tests, no actual WordPress, identity or token. Next fixture-specific reviewed statuses and proof context, all nine retained.
+
+## 16:10 ICT
+[CORE-R11](CORE_R11_AIRDROP_ENTITLEMENT_DEPENDENCY_2026-12-29.md) advances original ORIG-05 source-and-negative registration fixture, actual delivery separate. Nine lanes retained; next synthetic persist/rollback and explicit proof provenance.

@@ -92,3 +92,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R09](research/financial-concepts/CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) synthetic access and adapter fallback testing only; actual WordPress auth/installation and provider-proof gates remain.
 
 [CORE-R10](research/financial-concepts/CORE_R10_BRIDGE_DEPENDENCY_FIXTURE_2026-12-29.md) offline synthetic proof-context fixture only. Actual chain, security, contract, provider and release gates unchanged.
+
+[CORE-R11](research/financial-concepts/CORE_R11_AIRDROP_ENTITLEMENT_DEPENDENCY_2026-12-29.md) offline reservation fixture only, no signature/provider or actual delivery validation.

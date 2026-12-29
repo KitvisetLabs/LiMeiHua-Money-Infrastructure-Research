@@ -52,3 +52,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R09](CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) — original plugin source and synthetic access/fallback/stage negatives.
 
 - [CORE-R10](CORE_R10_BRIDGE_DEPENDENCY_FIXTURE_2026-12-29.md) — original relayer source and synthetic deposit/release binding negative tests, no actual bridge.
+
+- [CORE-R11](CORE_R11_AIRDROP_ENTITLEMENT_DEPENDENCY_2026-12-29.md) — owner original claim handler source and synthetic entitlement conditions; no real funds.
