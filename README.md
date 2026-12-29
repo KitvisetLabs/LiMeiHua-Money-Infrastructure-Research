@@ -6,6 +6,8 @@ Repository: [KitvisetLabs/LiMeiHua-Money-Infrastructure-Research](https://github
 
 ## Mission
 
+**Original core mission (source-audited, 2026-12-29):** [LMH-SCOPE-R01 owner-intent and handoff](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_2026-12-29.md) restores the originating Bitcoin/Taproot Assets/Lightning token-creation, verified-human UBI distribution, nine interoperable source components, and accessible multilingual/portable interface goals. The broader financial and trading portfolio complements this core. This is owner intent, not evidence of funded or operational distribution.
+
 Build one open knowledge base and collaborative research environment for designing, studying, prototyping, testing, and documenting infrastructure and tools used to move, hold, issue, exchange, analyze, and trade financial assets.
 
 **All research workstreams belong inside this repository as subfolders by default. Do not create separate repositories for individual research topics, components, or related project investigations unless the repository owner explicitly requests it.** Existing external repositories may be studied and linked as source projects, but their research reports, audit results, architecture maps, experiments, and integration plans should be documented here.

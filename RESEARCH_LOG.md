@@ -85,3 +85,11 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 - **Evidence/method:** [research note and handoff](research/payments-custody/ledger-v1/README.md), reproducible synthetic JSON vectors, reference model and Node test. Local Node v24.24.0 read-only stdin execution using exact oracle and fixtures: 8/8 passed, 0 failed. Existing npm test now includes the file-based ledger research test; commit CI must establish Node 22/workspace result.
 - **Limitations:** independent settlement evidence, storage, transaction durability, concurrency, provider finality, identity, partial refunds and real-world reconciliation remain unimplemented or unverified. No live provider, funds or broker orders.
 - **Next:** LMH-LEDGER-R02, database-backed synthetic prototype and failure/restart/concurrency checks, as specified in the handoff.
+
+- **Follow-up CI:** GitHub Actions run [52471127946](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/actions/runs/52471127946) passed on R01 commit `81bdf7cd5c83af61364747b8be9ddbaf6bebbfdd`; contracts typecheck and tests plus eight synthetic ledger vectors passed. No provider test.
+
+## 2026-12-29 — LMH-SCOPE-R01 original owner-intent re-audit
+- Re-studied the canonical plans, historical register, source inventory, shared contracts/status, ledger handoff and pinned original Love Money source records LM-006, LM-017 and LM-005.
+- Restored ordinary-person token creation, verified-human UBI, nine interoperable original components, and multilingual GUI, detailed documentation and portability as the explicit core mission; broader trading remains complementary. Ledger R01 is an enabling prerequisite (P0), not the endpoint.
+- [Source trace and corrected handoff](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_2026-12-29.md) links owner-source record/page, workstream and current next actions.
+- Status: owner-intent/documentation correction only. No new scientific experiment, provider connection, identity acquisition, funds or trade. Next LMH-CORE-R02 requirements→code→test matrix alongside P0/P1 and synthetic eligibility/accessibility research.

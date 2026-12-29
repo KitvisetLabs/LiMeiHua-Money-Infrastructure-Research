@@ -114,3 +114,6 @@ The following are open design choices, not settled owner requirements:
 ## Provenance note
 
 This document is a structured synthesis of accessible prior conversation context and the named LiMeiHua project portfolio. It should be extended when older conversation records or source documents reveal additional explicit owner decisions. Do not attribute an unconfirmed design choice to the owner.
+
+## Source reconciliation supplement — 2026-12-29
+The later owner-intent re-audit found original source LM-006 explicitly connects the core Bitcoin/Taproot Assets/Lightning architecture to UBI for verified humans through World App, the integration of nine named components, accessible multilingual GUI and documentation, portability and independently reusable code. [LMH-SCOPE-R01](OWNER_INTENT_AND_HANDOFF_2026-12-29.md) records exact pinned source locators and the broader trading relationship. Treat this as preserved owner intent and open research, not proof of funding, a working product or authorization for live operations.

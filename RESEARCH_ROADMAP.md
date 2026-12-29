@@ -58,3 +58,6 @@ The detailed concept-based program is maintained in [research/financial-concepts
 ## Controlling completion plan
 
 This roadmap is subordinate to [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION_PLAN.md), which defines workstreams W0-W13, P0-P5 priorities, completion criteria, and alpha/beta/production release gates. See [COMPLETION_STATUS.md](COMPLETION_STATUS.md) for the current evidence-backed status. The immediate engineering priority is P0 financial correctness and one end-to-end Lightning payment vertical slice; bridge, atomic swap, and live trading remain gated behind protocol/security review.
+
+## Current continuation priority — owner-source alignment (2026-12-29)
+Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_2026-12-29.md) and its next task LMH-CORE-R02: requirement→code→test matrix for original nine deliverables. Keep P0 ledger/security correctness and P1 controlled Lightning payment on their existing gate order. In parallel research synthetic UBI eligibility/unique claims, multilingual usability, and portable interoperable components; do not deploy or infer successful distribution from a simulation.

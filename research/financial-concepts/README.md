@@ -3,6 +3,7 @@
 This is the main index for the financial concepts and economic-system ideas previously discussed by the project owner. It translates those ideas into a structured, open research program so independent people and AI-assisted contributors can study, test, challenge, and extend them.
 
 ## Read in this order
+0. [LMH-SCOPE-R01: original owner-intent and source-trace handoff](OWNER_INTENT_AND_HANDOFF_2026-12-29.md) — read before new research. It restores source LM-006's originating mission and exact nine deliverables, evidence labels and next priorities.
 1. [Research charter](FINANCIAL_RESEARCH_CHARTER.md) — mission, boundaries, and principles.
 2. [Historical concept register](HISTORICAL_CONCEPT_REGISTER.md) — concepts recovered from prior discussions, with their original intent preserved.
 3. [Research taxonomy](RESEARCH_TAXONOMY.md) — how the subject is divided into connected research areas.

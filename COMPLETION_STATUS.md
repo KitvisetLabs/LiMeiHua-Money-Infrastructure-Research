@@ -58,3 +58,6 @@ The test result validates only the initial shared contract package. It does not 
 ## Update — 2026-12-29: LMH-LEDGER-R01
 
 A deterministic synthetic reference and eight machine-readable journal/reconciliation cases are locally tested (8/8 pass, Node v24.24.0); file-based workspace and GitHub Actions results are separate checks. This is not persistent storage, authenticated evidence, real-money reconciliation, or production readiness. Next: LMH-LEDGER-R02 as documented in the [handoff](research/payments-custody/ledger-v1/README.md).
+
+## Update — 2026-12-29: original core mission and status alignment
+[LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_2026-12-29.md) reconciles owner-authored source LM-006 and supporting records with the controlling plan. Original token creation, nine interoperable components and verified-human UBI are not established as implemented; the ledger oracle is an enabling P0 research reference. [R01 CI](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/actions/runs/52471127946) passed on `81bdf7cd5c83af61364747b8be9ddbaf6bebbfdd` (contracts and synthetic tests only). Next LMH-CORE-R02 source-linked requirement/code/test map; P0/P1 and synthetic eligibility/accessibility research remain open. No release gate changes; no new scientific test performed in this scope correction.

@@ -4,6 +4,8 @@
 
 ## 1. Product vision and preserved owner intent
 
+**2026-12-29 source-alignment supplement:** [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_2026-12-29.md) identifies verified-human UBI distribution via Bitcoin/Lightning/World App, ordinary-person token issuance, nine interoperable components, and multilingual usability/portability as the originating purpose. The existing P0 financial integrity and P1 verified payment slice are enabling gates, not the ultimate goal; proceed in parallel with requirements, synthetic eligibility, and accessibility research. All W0–W13 scope and release/security gates remain in force. No actual UBI funding or operational identity/settlement claim is made.
+
 LiMeiHua is intended as an open, modular financial infrastructure for issuing, holding, managing, transferring, paying, exchanging, and analyzing multiple forms of value. The initial protocol focus is Bitcoin, Taproot, Taproot Assets, and Lightning, with bridges, atomic swaps, merchant services, identity/airdrop integrations, and connections to conventional financial markets.
 
 The accepted economic direction is an open and decentralized multi-provider economy:

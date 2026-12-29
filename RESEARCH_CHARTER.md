@@ -17,3 +17,6 @@ The [Financial Concepts Research Hub](research/financial-concepts/README.md) rec
 ## Completion and release discipline
 
 The project is not considered complete based on a feature list or demonstration. Use [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION_PLAN.md), [COMPLETION_STATUS.md](COMPLETION_STATUS.md), and [RELEASE_ACCEPTANCE_MATRIX.md](research/quality/RELEASE_ACCEPTANCE_MATRIX.md). No real-money or production release is authorized by a research document; it requires passing technical, security, operational, legal, and explicit approval gates.
+
+## Owner-intent source alignment — 2026-12-29
+[LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_2026-12-29.md) restores the original LM-006 nine-component mission: ordinary-person Taproot Assets token issuance, Bitcoin/Lightning financial infrastructure, verified-human UBI distribution through World App, and multilingual accessible independent operation. Preserve the larger open-economy and trading research scope as complementary; the originating concept is not an empirical result or authorization to undertake live financial activities.
