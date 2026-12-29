@@ -218,3 +218,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 [R71 inert peer co-rollback control](research/financial-concepts/CORE_R71_WALLET_PEER_CO_ROLLBACK_CONTROL_2026-12-29.md); equality not authority.
 
 2026-12-29 [R72 neutral public peer status](research/financial-concepts/CORE_R72_WALLET_PUBLIC_PEER_NEUTRAL_STATUS_2026-12-29.md); private diagnostics not exported.
+
+2026-12-29 [R73 temporary-file reopen boundary](research/financial-concepts/CORE_R73_WALLET_TEMP_FILE_REOPEN_BOUNDARY_2026-12-29.md); read-only reader not global immutable storage.
