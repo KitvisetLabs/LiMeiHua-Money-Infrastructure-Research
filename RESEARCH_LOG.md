@@ -226,3 +226,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 2026-12-29 CORE-R50 [neutral wallet receipt redaction](research/financial-concepts/CORE_R50_WALLET_RECEIPT_REDACTION_2026-12-29.md), fixture only.
 
 2026-12-29 CORE-R51 [synthetic wallet receipt grammar](research/financial-concepts/CORE_R51_WALLET_RECEIPT_FIXTURE_GRAMMAR_2026-12-29.md), never authorization.
+
+2026-12-29 CORE-R52 [synthetic wallet receipt scope dedup](research/financial-concepts/CORE_R52_WALLET_RECEIPT_SCOPE_DEDUP_2026-12-29.md), review only.
