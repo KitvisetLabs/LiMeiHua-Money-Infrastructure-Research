@@ -23,7 +23,9 @@ def schema_valid(db,version):
     unique=[]
     for idx in db.execute("PRAGMA index_list(fixture_claims)").fetchall():
         if idx[2] and not idx[4]:
-            unique.append(tuple(r[0] for r in db.execute("SELECT name FROM pragma_index_info(?) ORDER BY seqno",(idx[1],))))
+            fields=db.execute("SELECT name,coll FROM pragma_index_xinfo(?) WHERE key=1 ORDER BY seqno",(idx[1],)).fetchall()
+            if all(name is not None and coll=="BINARY" for name,coll in fields):
+                unique.append(tuple(name for name,coll in fields))
     return ("proof",) in unique and ("campaign","period","subject") in unique
 
 def migrate_v1_to_v2(db,*,fault=False):

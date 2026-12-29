@@ -13,7 +13,7 @@ def audit_fixture_store(db,*,max_rows=1000):
         if owned:db.execute("BEGIN")
         try:
             if not schema_valid(db,2):return report("schema-unavailable",scope)
-            rows=db.execute("SELECT campaign,period,subject,proof,context_version FROM fixture_claims ORDER BY campaign,period,subject LIMIT ?",(max_rows+1,)).fetchall()
+            rows=db.execute("SELECT campaign,period,subject,proof,context_version FROM fixture_claims ORDER BY campaign COLLATE BINARY,period COLLATE BINARY,subject COLLATE BINARY LIMIT ?",(max_rows+1,)).fetchall()
             truncated=len(rows)>max_rows;rows=rows[:max_rows]
             bad=sum(not fixture_claim_keys(r[0],r[2],r[3]) or not fixture_period_key(r[1]) or r[4] not in ("v1","v2") for r in rows)
             legacy=sum(r[4]=="v1" for r in rows)
