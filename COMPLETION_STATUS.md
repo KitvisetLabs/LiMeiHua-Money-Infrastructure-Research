@@ -1,6 +1,6 @@
 # Completion Status — LiMeiHua Money Infrastructure
 
-Last reviewed: 2026-12-28
+Last reviewed: 2026-12-29
 
 This dashboard deliberately reports evidence-backed status. "Documented" does not mean "implemented"; "implemented" does not mean "tested"; "tested" does not mean "production-ready".
 
@@ -10,7 +10,7 @@ This dashboard deliberately reports evidence-backed status. "Documented" does no
 | Source repository inventory and selected imports | Partial | 12 selected snapshots; not full repository mirrors; see upstream manifest |
 | Shared operation and execution contracts | Prototype | TypeScript files exist; add package config, tests, CI, and security review |
 | Provider adapter interfaces | Prototype | Interfaces exist; no live/testnet provider adapter verified |
-| Persistent ledger and reconciliation | Not implemented | Specify journal schema, invariants, migrations, and tests |
+| Persistent ledger and reconciliation | Research reference tested; persistence not implemented | [LMH-LEDGER-R01](research/payments-custody/ledger-v1/README.md); next R02 database schema, constraints, migrations, restart/race tests |
 | Authentication and authorization | Not implemented centrally | Define IAM and tenant/host isolation |
 | Bitcoin/Taproot integration | Research/prototype inputs | Real node integration and proof verification required |
 | Taproot Assets lifecycle | Research/prototype inputs | tapd integration, proof verification, and recovery required |
@@ -54,3 +54,7 @@ Never mark a row complete solely because code was generated or a README says the
 | Unit tests | Passed | CI step on commit `6da827ce74a94fbb280cd6a9a9cfcdb98a0769b1` |
 
 The test result validates only the initial shared contract package. It does not validate upstream applications, provider adapters, persistent storage, chain settlement, trading execution, or production readiness.
+
+## Update — 2026-12-29: LMH-LEDGER-R01
+
+A deterministic synthetic reference and eight machine-readable journal/reconciliation cases are locally tested (8/8 pass, Node v24.24.0); file-based workspace and GitHub Actions results are separate checks. This is not persistent storage, authenticated evidence, real-money reconciliation, or production readiness. Next: LMH-LEDGER-R02 as documented in the [handoff](research/payments-custody/ledger-v1/README.md).

@@ -4,7 +4,7 @@ Status: initial architecture and selected source import. Not production-ready.
 
 ## P0 — Financial correctness and side-effect control
 - [ ] Replace client-asserted payment completion with independent provider/node verification.
-- [ ] Add durable storage and unique idempotency constraints for invoices, payments, claims, mint operations, swaps, and webhook events.
+- [ ] Add durable storage and unique idempotency constraints for invoices, payments, claims, mint operations, swaps, and webhook events. Research precursor: [LMH-LEDGER-R01](../payments-custody/ledger-v1/README.md); next R02 persistent synthetic prototype and regression tests.
 - [ ] Enforce authentication, authorization, tenant ownership, validation, rate limits, and restrictive CORS on financial endpoints.
 - [ ] Separate simulator adapters from production adapters; production must fail closed if credentials or node connectivity are missing.
 - [ ] Never mark an operation confirmed on request acceptance, simulation, or transaction broadcast alone.

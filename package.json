@@ -3,12 +3,15 @@
   "version": "0.1.0",
   "private": true,
   "description": "Research and integration workspace for LiMeiHua Money Infrastructure",
-  "workspaces": ["packages/*"],
+  "workspaces": [
+    "packages/*"
+  ],
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
+    "test": "vitest run && npm run test:ledger-research",
     "test:watch": "vitest",
-    "validate": "npm run typecheck && npm test"
+    "validate": "npm run typecheck && npm test",
+    "test:ledger-research": "node --test research/payments-custody/ledger-v1/ledger.test.mjs"
   },
   "devDependencies": {
     "typescript": "^5.7.3",

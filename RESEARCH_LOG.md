@@ -78,3 +78,10 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 - Corrected CI setup to avoid requiring an npm lockfile for the initial workspace.
 - GitHub Actions run 52227822226 completed successfully: dependency installation, TypeScript typecheck, and contract unit tests all passed on commit `6da827ce74a94fbb280cd6a9a9cfcdb98a0769b1`.
 - Scope of passing CI is limited to the shared contracts workspace. No provider integration, end-to-end financial flow, upstream app build, or production validation has been performed.
+
+## 2026-12-29 — LMH-LEDGER-R01 synthetic journal and reconciliation
+- **Question:** Can the smallest deterministic oracle catch unbalanced assets, duplicate settlement, replay conflicts, invalid reversals and reconciliation variance?
+- **Input:** pinned repository baseline `619710215e22282d746e86ed735200d2a3ffe07d`, shared operation contract, target architecture and P0/P2 backlog. No external data or real accounts.
+- **Evidence/method:** [research note and handoff](research/payments-custody/ledger-v1/README.md), reproducible synthetic JSON vectors, reference model and Node test. Local Node v24.24.0 read-only stdin execution using exact oracle and fixtures: 8/8 passed, 0 failed. Existing npm test now includes the file-based ledger research test; commit CI must establish Node 22/workspace result.
+- **Limitations:** independent settlement evidence, storage, transaction durability, concurrency, provider finality, identity, partial refunds and real-world reconciliation remain unimplemented or unverified. No live provider, funds or broker orders.
+- **Next:** LMH-LEDGER-R02, database-backed synthetic prototype and failure/restart/concurrency checks, as specified in the handoff.

@@ -1,0 +1,718 @@
+{
+  "schemaVersion": 1,
+  "synthetic": true,
+  "cases": [
+    {
+      "id": "LMH-LEDGER-001",
+      "question": "balanced settlement plus duplicate replay",
+      "entries": [
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            },
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "100"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "posted",
+          "duplicate-noop"
+        ],
+        "reconciliation": [
+          {
+            "status": "match",
+            "journalDeltaUnits": "100",
+            "differenceUnits": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LMH-LEDGER-002",
+      "question": "same event changed payload and same operation new event",
+      "entries": [
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "101"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-101"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "event-2",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-2",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "101"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-101"
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "101"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "posted",
+          "event-conflict",
+          "operation-conflict"
+        ],
+        "reconciliation": [
+          {
+            "status": "variance",
+            "journalDeltaUnits": "100",
+            "differenceUnits": "1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LMH-LEDGER-003",
+      "question": "same literal IDs across scoped tenants not merged",
+      "entries": [
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantB",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "200"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-200"
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "100"
+        },
+        {
+          "scope": "tenantB",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "200"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "posted",
+          "posted"
+        ],
+        "reconciliation": [
+          {
+            "status": "match",
+            "journalDeltaUnits": "100",
+            "differenceUnits": "0"
+          },
+          {
+            "status": "match",
+            "journalDeltaUnits": "200",
+            "differenceUnits": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LMH-LEDGER-004",
+      "question": "reject netting across assets and malformed units",
+      "entries": [
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:other",
+              "units": "-100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "event-2",
+          "operationId": "op-2",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-2",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "1.5"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-1.5"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            }
+          ]
+        },
+        null
+      ],
+      "observations": [
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "0"
+        },
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "NaN"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "unbalanced-asset",
+          "invalid-shape",
+          "duplicate-posting",
+          "invalid-shape"
+        ],
+        "reconciliation": [
+          {
+            "status": "match",
+            "journalDeltaUnits": "0",
+            "differenceUnits": "0"
+          },
+          {
+            "status": "invalid-observation"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LMH-LEDGER-005",
+      "question": "exact append-only reversal, replay, duplicate and mismatch",
+      "entries": [
+        {
+          "scope": "tenantA",
+          "eventId": "r-1",
+          "operationId": "op-1",
+          "kind": "reversal",
+          "evidenceRef": "synthetic-evidence:r-1",
+          "reversesEventId": "event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "wrong",
+          "operationId": "op-1",
+          "kind": "reversal",
+          "evidenceRef": "synthetic-evidence:wrong",
+          "reversesEventId": "event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "-99"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "99"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "r-1",
+          "operationId": "op-1",
+          "kind": "reversal",
+          "evidenceRef": "synthetic-evidence:r-1",
+          "reversesEventId": "event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "r-1",
+          "operationId": "op-1",
+          "kind": "reversal",
+          "evidenceRef": "synthetic-evidence:r-1",
+          "reversesEventId": "event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "r-2",
+          "operationId": "op-1",
+          "kind": "reversal",
+          "evidenceRef": "synthetic-evidence:r-2",
+          "reversesEventId": "event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "0"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "reversal-target-missing",
+          "posted",
+          "reversal-mismatch",
+          "posted",
+          "duplicate-noop",
+          "already-reversed"
+        ],
+        "reconciliation": [
+          {
+            "status": "match",
+            "journalDeltaUnits": "0",
+            "differenceUnits": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LMH-LEDGER-006",
+      "question": "arbitrary precision and missing evidence",
+      "entries": [
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "900719925474099312345"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-900719925474099312345"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "event-2",
+          "operationId": "op-2",
+          "kind": "settlement",
+          "evidenceRef": "",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "900719925474099312344"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "posted",
+          "invalid-shape"
+        ],
+        "reconciliation": [
+          {
+            "status": "variance",
+            "journalDeltaUnits": "900719925474099312345",
+            "differenceUnits": "-1"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LMH-LEDGER-007",
+      "question": "same scoped evidence cannot back a different event",
+      "entries": [
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantA",
+          "eventId": "event-2",
+          "operationId": "op-2",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            }
+          ]
+        },
+        {
+          "scope": "tenantB",
+          "eventId": "r-foreign",
+          "operationId": "op-1",
+          "kind": "reversal",
+          "evidenceRef": "synthetic-evidence:r-foreign",
+          "reversesEventId": "event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "100"
+        },
+        {
+          "scope": "tenantB",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "0"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "posted",
+          "evidence-conflict",
+          "reversal-target-missing"
+        ],
+        "reconciliation": [
+          {
+            "status": "match",
+            "journalDeltaUnits": "100",
+            "differenceUnits": "0"
+          },
+          {
+            "status": "match",
+            "journalDeltaUnits": "0",
+            "differenceUnits": "0"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LMH-LEDGER-008",
+      "question": "multiple assets balanced separately",
+      "entries": [
+        {
+          "scope": "tenantA",
+          "eventId": "event-1",
+          "operationId": "op-1",
+          "kind": "settlement",
+          "evidenceRef": "synthetic-evidence:event-1",
+          "postings": [
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:unit",
+              "units": "100"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:unit",
+              "units": "-100"
+            },
+            {
+              "accountId": "external-clearing",
+              "assetId": "synthetic:other",
+              "units": "25"
+            },
+            {
+              "accountId": "offset",
+              "assetId": "synthetic:other",
+              "units": "-25"
+            }
+          ]
+        }
+      ],
+      "observations": [
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:unit",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "100"
+        },
+        {
+          "scope": "tenantA",
+          "accountId": "external-clearing",
+          "assetId": "synthetic:other",
+          "observationRef": "synthetic-observation:1",
+          "observedDeltaUnits": "25"
+        }
+      ],
+      "expected": {
+        "outcomes": [
+          "posted"
+        ],
+        "reconciliation": [
+          {
+            "status": "match",
+            "journalDeltaUnits": "100",
+            "differenceUnits": "0"
+          },
+          {
+            "status": "match",
+            "journalDeltaUnits": "25",
+            "differenceUnits": "0"
+          }
+        ]
+      }
+    }
+  ]
+}
