@@ -245,3 +245,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R111 isolated V2 origin/path boundary](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R111_WALLET_V2_ORIGIN_PATH_SCOPE_2026-12-30.md): actual hard link holds, distinct files not proven independent origin; no full stack authority.
 
 - [R112 actual V2 copy and staged read](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R112_WALLET_V2_COPY_NONATOMIC_SCOPE_2026-12-30.md): copied distinct file and (4,3)→(3,3)→(3,4) can match sequential fixture but no independent origin or simultaneous state.
+
+- [R113 actual local paired V2 snapshot](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R113_WALLET_V2_LOCAL_PAIRED_SNAPSHOT_2026-12-30.md): one query same generated DB, mixed/duplicate holds; no external origin or authority.
