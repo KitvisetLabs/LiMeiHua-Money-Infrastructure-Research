@@ -125,3 +125,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## 15:40 ICT R07
 [Merchant gateway dependency falsifiers](research/financial-concepts/CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) 8/8 local tests, old route inspected by pinned line source. Replace submitted-amount inference with independent fixture scope, amount and replay conditions only. No live payment or identity.
+
+## Second 15:40 packet R07B
+[Synthetic atomic gateway markers](research/financial-concepts/CORE_R07B_GATEWAY_ATOMIC_MARKERS_2026-12-29.md) seven local pass + one file-only probe. Injected rollback, missing marker negative and duplicate; no actual financial journal integration, provider or webhook.

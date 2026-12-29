@@ -37,3 +37,6 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 
 ## R03 research continuation
 [R03 recovery and receiver-idempotency probes](RECOVERY_R03_2026-12-29.md) adds subprocess exit before/after commit and synthetic serialized receiver inbox tests. R02 CI run [52476646709](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/actions/runs/52476646709) passed on the actual R02 commit. No real-provider validation; R04 migration/checkpoint and proof envelopes remain open.
+
+## 15:40 related standalone merchant reference
+[CORE-R07B](../../financial-concepts/CORE_R07B_GATEWAY_ATOMIC_MARKERS_2026-12-29.md) adds synthetic atomic marker tests, explicitly not integrated into this journal and no monetary posting. Next independent contract mapping.

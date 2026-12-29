@@ -123,3 +123,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R06B synthetic reconciliation](research/financial-concepts/CORE_R06B_READONLY_RECONCILIATION_2026-12-29.md) nine tests read-only fixture match/conflict/missing/unknown with Thai/English statuses; no authorization or payment.
 
 [CORE-R07](research/financial-concepts/CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) applies explicit Abhidhamma-informed dependency/removal/revision method to synthetic merchant settlement. Eight negative/positive tests, no actual payment or webhook.
+
+[CORE-R07B atomic gateway marker experiment](research/financial-concepts/CORE_R07B_GATEWAY_ATOMIC_MARKERS_2026-12-29.md) — seven local tests pass, one file-only probe; injected rollback and duplicate/outbox evidence, no real payment.
