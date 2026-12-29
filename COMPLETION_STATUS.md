@@ -174,3 +174,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 CORE-R49 [cross-evidence source role scope](research/financial-concepts/CORE_R49_CROSS_EVIDENCE_ROLE_SCOPE_2026-12-29.md), review only.
 
 2026-12-29 CORE-R50 [neutral wallet receipt redaction](research/financial-concepts/CORE_R50_WALLET_RECEIPT_REDACTION_2026-12-29.md), fixture only.
+
+2026-12-29 CORE-R51 [synthetic wallet receipt grammar](research/financial-concepts/CORE_R51_WALLET_RECEIPT_FIXTURE_GRAMMAR_2026-12-29.md), never authorization.

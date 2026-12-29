@@ -1,5 +1,9 @@
 """Read-only synthetic wallet evidence, never addresses, balances or transactions."""
 from dataclasses import dataclass
+import re
+_FIXTURE=re.compile(r'fixture-[A-Za-z0-9][A-Za-z0-9_-]{0,63}',re.ASCII)
+_ASSET=re.compile(r'TEST(?:-[A-Za-z0-9][A-Za-z0-9_-]{0,31})?',re.ASCII)
+def _key(v):return type(v) is str and _FIXTURE.fullmatch(v) is not None
 
 @dataclass(frozen=True)
 class Receipt:
@@ -21,7 +25,8 @@ def receipt_state(r, wallet, asset, seen, expected_context="fixture-context"):
         return "unsupported"
     if r.wallet != wallet or r.asset != asset or r.context != expected_context:
         return "scope-mismatch"
-    if type(r.units) is not int or r.units <= 0 or not r.event.startswith("fixture-"):
+    if (not all(_key(v) for v in (r.wallet,r.event,r.context)) or type(r.asset) is not str or not _ASSET.fullmatch(r.asset)
+            or not all(_key(v) for v in seen) or type(r.units) is not int or not 0<r.units<=2**63-1):
         return "invalid"
     if r.event in seen:
         return "duplicate-observation"
