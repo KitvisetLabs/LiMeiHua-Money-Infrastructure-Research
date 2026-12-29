@@ -166,3 +166,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 CORE-R45 [unexpected synthetic schema conditions](research/financial-concepts/CORE_R45_SCHEMA_EXTRA_CONDITION_2026-12-29.md), local only.
 
 2026-12-29 CORE-R46 [hidden column and trigger condition](research/financial-concepts/CORE_R46_HIDDEN_COLUMN_TRIGGER_CONDITION_2026-12-29.md), synthetic only.
+
+2026-12-29 CORE-R47 [main fixture schema scope](research/financial-concepts/CORE_R47_MAIN_SCHEMA_BINDING_2026-12-29.md), synthetic only.
