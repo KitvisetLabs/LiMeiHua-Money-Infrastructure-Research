@@ -135,3 +135,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 2026-12-29 CORE-R56 [fixed synthetic receipt history commitment](../../financial-concepts/CORE_R56_WALLET_FIXED_COMMITMENT_2026-12-29.md), no authorization.
 
 2026-12-29 CORE-R57 [fixed synthetic candidate commitment](../../financial-concepts/CORE_R57_WALLET_CANDIDATE_COMMITMENT_2026-12-29.md), no authority.
+
+2026-12-29 CORE-R58 [versioned synthetic dual commitments](../../financial-concepts/CORE_R58_WALLET_VERSIONED_COMMITMENTS_2026-12-29.md), review-only.
