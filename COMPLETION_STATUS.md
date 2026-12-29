@@ -260,3 +260,5 @@ CORE-R91 [actual expiry and unbound tick adverse](https://github.com/KitvisetLab
 CORE-R92 [independent terminal fixture tick](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R92_WALLET_PURPOSE_TERMINAL_TICK_BINDING_2026-12-29.md): prior tick14 holds before review when expected terminal tick18 and exact clock bytes required; no actual clock/authority.
 
 CORE-R93 [actual before/after tick control](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R93_WALLET_PURPOSE_BOUND_TICK_ACTUAL_2026-12-29.md): prior tick14 review, bound tick14 hold zero reads, exact18 review; not real clock or authority.
+
+CORE-R94 [independent synthetic receiver context](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R94_WALLET_RECEIVER_CONTEXT_BINDING_2026-12-29.md): separate expected recipient/context/generation/tick before terminal evidence; no actual identity or permission.
