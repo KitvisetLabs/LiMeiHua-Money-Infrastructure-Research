@@ -125,3 +125,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 2026-12-29 CORE-R51 [synthetic wallet receipt grammar](../../financial-concepts/CORE_R51_WALLET_RECEIPT_FIXTURE_GRAMMAR_2026-12-29.md), never authorization.
 
 2026-12-29 CORE-R52 [synthetic wallet receipt scope dedup](../../financial-concepts/CORE_R52_WALLET_RECEIPT_SCOPE_DEDUP_2026-12-29.md), review only.
+
+2026-12-29 CORE-R53 [bounded synthetic receipt chronology](../../financial-concepts/CORE_R53_WALLET_RECEIPT_CHRONOLOGY_2026-12-29.md), review-only.
