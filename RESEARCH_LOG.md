@@ -308,3 +308,5 @@ CORE-R89 [actual adverse purpose composition](https://github.com/KitvisetLabs/Li
 CORE-R90 [synthetic purpose review window](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R90_WALLET_PURPOSE_WINDOW_SCOPE_2026-12-29.md): wrong generation/revoked/out-of-range holds; no actual consent or clock proof.
 
 CORE-R91 [actual expiry and unbound tick adverse](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R91_WALLET_PURPOSE_TICK_UNBOUND_ADVERSE_2026-12-29.md): tick19 holds, tick14 and18 review despite terminal clock18; no actual clock or authority. Next bind terminal tick.
+
+CORE-R92 [independent terminal fixture tick](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R92_WALLET_PURPOSE_TERMINAL_TICK_BINDING_2026-12-29.md): prior tick14 holds before review when expected terminal tick18 and exact clock bytes required; no actual clock/authority.
