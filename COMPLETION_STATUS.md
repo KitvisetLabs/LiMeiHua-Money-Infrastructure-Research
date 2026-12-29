@@ -252,3 +252,5 @@ CORE-R87 [actual purpose composition](https://github.com/KitvisetLabs/LiMeiHua-M
 CORE-R88 [exact synthetic purpose content](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R88_WALLET_PURPOSE_CONTENT_PIN_2026-12-29.md): independent fixed bytes hold mismatches before review, not consent or concurrent proof. Next actual composition.
 
 CORE-R89 [actual adverse purpose composition](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R89_WALLET_PURPOSE_CONTENT_ADVERSE_2026-12-29.md): valid fixed bytes cannot override separate wrong context or simultaneous request. No actual auth or atomicity.
+
+CORE-R90 [synthetic purpose review window](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R90_WALLET_PURPOSE_WINDOW_SCOPE_2026-12-29.md): wrong generation/revoked/out-of-range holds; no actual consent or clock proof.
