@@ -62,3 +62,6 @@ The next contributor must select a bounded task, cite source version/page and in
 
 ## 15:30 ICT
 [CORE-R06](CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) synthetic policy fingerprint and storage-uncertainty tests; next durable readback/reconciliation and localized warning review. Nine components unchanged, no real deployment.
+
+## 15:40 ICT owner methodological direction
+[CORE-R07](CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) applies Abhidhamma as explicit conditional assumptions, negative tests, revisable inference and non-harm; independent technical evidence remains essential. Next atomic synthetic gateway/journal test and all nine original lane gates.

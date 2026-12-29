@@ -40,3 +40,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R06](CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) — synthetic policy tamper/exception handling and reconciliation-first gate.
 
 - [CORE-R06B](CORE_R06B_READONLY_RECONCILIATION_2026-12-29.md) — read-only synthetic reconciliation, nine local tests; actual identity/financial/security evidence pending.
+
+- [CORE-R07](CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) — gateway dependency test method with eight fixture methods, explicit assumption revision and all nine lanes.

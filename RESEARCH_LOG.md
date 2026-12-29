@@ -122,3 +122,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## Second 15:30 packet CORE-R06B
 [Fixture read-only reconciliation](research/financial-concepts/CORE_R06B_READONLY_RECONCILIATION_2026-12-29.md) nine tests passed, distinct localized draft conflict/unknown and no retry authorization. No actual payment/identity/provider activity.
+
+## 15:40 ICT R07
+[Merchant gateway dependency falsifiers](research/financial-concepts/CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) 8/8 local tests, old route inspected by pinned line source. Replace submitted-amount inference with independent fixture scope, amount and replay conditions only. No live payment or identity.

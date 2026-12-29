@@ -61,3 +61,6 @@ P0 synthetic journal [R02](../payments-custody/ledger-v2/README.md) adds atomic 
 
 ## R05
 [Synthetic migration and period checks](../financial-concepts/CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md) local experiment only; explicit actual schema/authentic proof, timezone policy, review and all nine source-component blockers remain.
+
+## CORE-R07
+[Merchant gateway negative fixture test](../financial-concepts/CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) checks exact scoped amount and duplicate with unavailable/unverified states. No actual provider or production result; next atomic synthetic journal/replay.

@@ -80,3 +80,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R06](research/financial-concepts/CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) synthetic integrity and failure semantics only, no signed policy or production proof.
 
 [CORE-R06B](research/financial-concepts/CORE_R06B_READONLY_RECONCILIATION_2026-12-29.md) synthetic read-only status and reconciliation, never actual identity or transfer; production release gates unchanged.
+
+[CORE-R07](research/financial-concepts/CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) actual offline fixture negative tests only; no real provider or settlement verified, all release gates remain.
