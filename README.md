@@ -307,3 +307,5 @@ CORE-R92 [independent terminal fixture tick](https://github.com/KitvisetLabs/LiM
 CORE-R93 [actual before/after tick control](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R93_WALLET_PURPOSE_BOUND_TICK_ACTUAL_2026-12-29.md): prior tick14 review, bound tick14 hold zero reads, exact18 review; not real clock or authority.
 
 CORE-R94 [independent synthetic receiver context](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R94_WALLET_RECEIVER_CONTEXT_BINDING_2026-12-29.md): separate expected recipient/context/generation/tick before terminal evidence; no actual identity or permission.
+
+CORE-R95 [actual separate receiver adverse](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R95_WALLET_RECEIVER_CONTEXT_ACTUAL_2026-12-29.md): valid clock/purpose cannot override wrong receiver label, receipt context or generation. No actual identity or authority.
