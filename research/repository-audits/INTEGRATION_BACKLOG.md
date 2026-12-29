@@ -64,3 +64,6 @@ P0 synthetic journal [R02](../payments-custody/ledger-v2/README.md) adds atomic 
 
 ## CORE-R07
 [Merchant gateway negative fixture test](../financial-concepts/CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) checks exact scoped amount and duplicate with unavailable/unverified states. No actual provider or production result; next atomic synthetic journal/replay.
+
+## R08
+[Original token source and stage tests](../financial-concepts/CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) distinguish simulated stages from actual inclusion, reorg fixture. Actual provider/issuer/security blocked.

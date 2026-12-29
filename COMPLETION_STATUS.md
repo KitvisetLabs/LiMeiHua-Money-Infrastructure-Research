@@ -84,3 +84,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R07](research/financial-concepts/CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) actual offline fixture negative tests only; no real provider or settlement verified, all release gates remain.
 
 [CORE-R07B](research/financial-concepts/CORE_R07B_GATEWAY_ATOMIC_MARKERS_2026-12-29.md) synthetic two-table atomicity test only, not double-entry settlement or production validation.
+
+[CORE-R08](research/financial-concepts/CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) offline synthetic token status only; daemon, actual proof, persistence and security release gates unchanged.

@@ -44,3 +44,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R07](CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) — gateway dependency test method with eight fixture methods, explicit assumption revision and all nine lanes.
 
 - [CORE-R07B](CORE_R07B_GATEWAY_ATOMIC_MARKERS_2026-12-29.md) — condition-removal tests for synthetic acceptance and pending marker, all nine original lane gates retained.
+
+- [CORE-R08](CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) — source-inspected token evidence-stage dependency negatives and all nine lane blockers.

@@ -128,3 +128,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## Second 15:40 packet R07B
 [Synthetic atomic gateway markers](research/financial-concepts/CORE_R07B_GATEWAY_ATOMIC_MARKERS_2026-12-29.md) seven local pass + one file-only probe. Injected rollback, missing marker negative and duplicate; no actual financial journal integration, provider or webhook.
+
+## 15:50 ICT CORE-R08
+[Token stage conditionality](research/financial-concepts/CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md): inspected exact owner snapshot lines, eight local tests classify pending/broadcast/inclusion asserted/reorg and rejected scope/amount/production. No actual issuance.

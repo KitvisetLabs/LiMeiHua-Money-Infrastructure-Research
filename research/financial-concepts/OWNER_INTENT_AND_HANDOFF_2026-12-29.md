@@ -65,3 +65,6 @@ The next contributor must select a bounded task, cite source version/page and in
 
 ## 15:40 ICT owner methodological direction
 [CORE-R07](CORE_R07_GATEWAY_DEPENDENCY_NEGATIVES_2026-12-29.md) applies Abhidhamma as explicit conditional assumptions, negative tests, revisable inference and non-harm; independent technical evidence remains essential. Next atomic synthetic gateway/journal test and all nine original lane gates.
+
+## 15:50 ICT
+[CORE-R08](CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) advances original ORIG-01 through dependency removal and explicit no actual chain/issuance, all nine preserved. Next controlled synthetic lifecycle and evidence provenance, no live actions.
