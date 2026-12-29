@@ -66,3 +66,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R15](CORE_R15_UBI_PERIOD_DEPENDENCY_2026-12-29.md) — ORIG-08 source and period dependency conditions.
 
 - [CORE-R16](CORE_R16_NINE_LANE_STATUS_LOCALE_2026-12-29.md) — nine component fixture UI status and locale boundary.
+
+- [CORE-R17](CORE_R17_MALFORMED_FIXTURE_REVISION_2026-12-29.md) — four synthetic classifier revisions and malformed inputs.

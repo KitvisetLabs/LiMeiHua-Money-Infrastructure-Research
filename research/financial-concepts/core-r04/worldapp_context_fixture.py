@@ -11,6 +11,8 @@ class Context:
     expires:int
     consent:bool
 def classify(c, subject, scope, now):
+    if not isinstance(c,Context) or not all(isinstance(x,str) for x in (subject,scope,c.mode,c.subject,c.scope,c.provider,c.proof_state)):
+        return "unsupported"
     if c.mode!="fixture" or not subject.startswith("fixture-"):
         return "unsupported"
     if c.subject!=subject or c.scope!=scope:

@@ -10,6 +10,8 @@ class Request:
     consent:bool
     recipient_scope:tuple
 def classify(r, requested, seen):
+    if not isinstance(r,Request) or not isinstance(requested,tuple) or len(requested)!=3 or not isinstance(seen,(set,frozenset)):
+        return "unsupported"
     if r.mode!="fixture" or not all(isinstance(x,str) and x.startswith("fixture-") for x in (r.subject,r.campaign,r.period)):
         return "unsupported"
     key=(r.subject,r.campaign,r.period)

@@ -53,3 +53,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R15](../../financial-concepts/CORE_R15_UBI_PERIOD_DEPENDENCY_2026-12-29.md) standalone synthetic period classification, no ledger posting or payout.
 
 [CORE-R16](../../financial-concepts/CORE_R16_NINE_LANE_STATUS_LOCALE_2026-12-29.md) nine-lane pure draft renderer, not journal integration.
+
+[CORE-R17](../../financial-concepts/CORE_R17_MALFORMED_FIXTURE_REVISION_2026-12-29.md) fixture boundary correction, not actual ledger migration.

@@ -10,11 +10,13 @@ class Observation:
     seq: int
 
 def classify(observations, expected_scope):
-    if not expected_scope.startswith("fixture-"):
+    if not isinstance(expected_scope,str) or not isinstance(observations,(list,tuple)) or not expected_scope.startswith("fixture-"):
         return "unsupported"
     last=None
     events=set()
     for o in observations:
+        if not isinstance(o,Observation) or not all(isinstance(x,str) for x in (o.event,o.mode,o.scope,o.source,o.state)):
+            return "invalid-status"
         if o.mode!="fixture" or not o.event.startswith("fixture-"):
             return "unsupported"
         if o.scope!=expected_scope:

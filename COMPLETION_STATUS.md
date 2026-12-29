@@ -106,3 +106,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R15 conceptual UBI period fixture](research/financial-concepts/CORE_R15_UBI_PERIOD_DEPENDENCY_2026-12-29.md) seven synthetic dependency tests; no actual identity, entitlement or distribution.
 
 [CORE-R16 nine-lane draft bilingual view](research/financial-concepts/CORE_R16_NINE_LANE_STATUS_LOCALE_2026-12-29.md) seven local tests, manual override, neutral test labels and no action authorization.
+
+[CORE-R17 malformed fixture revision](research/financial-concepts/CORE_R17_MALFORMED_FIXTURE_REVISION_2026-12-29.md) actual ORIG06–09 shape guards, six local regressions, no real identity/funds or security claims.
