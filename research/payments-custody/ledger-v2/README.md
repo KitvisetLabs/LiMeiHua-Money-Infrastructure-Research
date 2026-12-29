@@ -63,3 +63,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R20](../../financial-concepts/CORE_R20_MARKER_RECONCILIATION_GATE_2026-12-29.md) standalone aggregate classification only, no actual posting.
 
 [CORE-R21](../../financial-concepts/CORE_R21_INTEGRATED_MARKER_READER_PROBE_2026-12-29.md) standalone file WAL and reader test, no actual posting.
+
+[CORE-R22](../../financial-concepts/CORE_R22_AIRDROP_WAL_SNAPSHOT_PROBE_2026-12-29.md) fixture WAL snapshot tests, not ledger integration.

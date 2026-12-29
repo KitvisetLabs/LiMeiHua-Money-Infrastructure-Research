@@ -166,3 +166,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 [CORE-R20 marker reconciliation view](research/financial-concepts/CORE_R20_MARKER_RECONCILIATION_GATE_2026-12-29.md) seven tests, malformed/locked/wrong marker review, no action or real verification.
 
 [CORE-R21 integrated marker probes](research/financial-concepts/CORE_R21_INTEGRATED_MARKER_READER_PROBE_2026-12-29.md) five local pass and one file-only CI test; no real transfer/delivery.
+
+[CORE-R22 airdrop WAL snapshot](research/financial-concepts/CORE_R22_AIRDROP_WAL_SNAPSHOT_PROBE_2026-12-29.md) three local tests and two CI file-only probes; no actual transfer or retry authority.

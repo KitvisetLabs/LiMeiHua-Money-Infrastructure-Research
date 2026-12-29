@@ -76,3 +76,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R20](CORE_R20_MARKER_RECONCILIATION_GATE_2026-12-29.md) — synthetic aggregate reader interpretation.
 
 - [CORE-R21](CORE_R21_INTEGRATED_MARKER_READER_PROBE_2026-12-29.md) — actual synthetic reader/reviewer integration tests.
+
+- [CORE-R22](CORE_R22_AIRDROP_WAL_SNAPSHOT_PROBE_2026-12-29.md) — airdrop old snapshot versus committed fixture state.
