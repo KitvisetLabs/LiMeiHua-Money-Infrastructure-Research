@@ -184,3 +184,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 CORE-R54 [complete and partial synthetic receipt chronology](research/financial-concepts/CORE_R54_WALLET_RECEIPT_HISTORY_COVERAGE_2026-12-29.md), review-only.
 
 2026-12-29 CORE-R55 [synthetic history digest scope](research/financial-concepts/CORE_R55_WALLET_RECEIPT_HISTORY_DIGEST_2026-12-29.md), review-only.
+
+2026-12-29 CORE-R56 [fixed synthetic receipt history commitment](research/financial-concepts/CORE_R56_WALLET_FIXED_COMMITMENT_2026-12-29.md), no authorization.
