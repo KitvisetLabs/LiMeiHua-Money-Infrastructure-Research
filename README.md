@@ -289,3 +289,5 @@ Use [CITATION.cff](CITATION.cff) for original owner-led workspace research/softw
 2026-12-29 [R84 public sequential scope](research/financial-concepts/CORE_R84_WALLET_PUBLIC_SEQUENTIAL_SCOPE_2026-12-29.md); simultaneous evidence unavailable, no authority.
 
 2026-12-29 [R85 staged adverse public scope](research/financial-concepts/CORE_R85_WALLET_PUBLIC_ADVERSE_SCOPE_CONTROL_2026-12-29.md); simultaneous hold before reads.
+
+CORE-R86: [local synthetic purpose scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R86_WALLET_LOCAL_PURPOSE_SCOPE_2026-12-29.md) requires exact purpose/reviewer/endpoint before sequential review; neutral holds, no actual auth or concurrency. Next actual composition.
