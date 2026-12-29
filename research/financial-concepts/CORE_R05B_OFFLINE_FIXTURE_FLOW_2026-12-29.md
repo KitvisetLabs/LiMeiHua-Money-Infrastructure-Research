@@ -11,3 +11,6 @@ python3 -m unittest discover -s research/financial-concepts/core-r04 -p 'test_fi
 ```
 
 Nine original lanes remain in R05/R04 matrices: ORIG-01 issuer proof remains blocked; ORIG-02 shared draft UX only; ORIG-03 independent bridge/reorg review blocked; ORIG-04 synthetic state handling only/actual invoice proof blocked; ORIG-05 fixture reservation/consent only; ORIG-06 wallet recovery/security pending; ORIG-07/08 offline context+period+UX composition directly advanced, actual identity proof+privacy+consented accessibility pending; ORIG-09 synthetic infrastructure pattern only, actual controlled node proof pending. Next independent task: test immutable trusted policy/config provenance and adapter interface versioning using synthetic fixture only, add fail-safe handling of DB errors and unavailable status recovery, review translations and accessible appeal. All nine source lanes require separate falsifiable evidence, rights and exact commit links. No production release.
+
+## R06 continuation
+[Policy and storage failure gate](CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) adds deterministic synthetic fingerprint and no automatic retry on uncertain DB outcome. Actual authentication and reconciliation remain open.

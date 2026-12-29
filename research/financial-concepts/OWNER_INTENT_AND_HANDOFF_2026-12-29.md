@@ -59,3 +59,6 @@ The next contributor must select a bounded task, cite source version/page and in
 
 ## 15:20 ICT
 [CORE-R05](CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md): synthetic migration and cadence-bound replay, 8 local pass and 1 file-only probe. Next explicit adapter consent/availability/period and accessibility tests; actual verification blocked.
+
+## 15:30 ICT
+[CORE-R06](CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) synthetic policy fingerprint and storage-uncertainty tests; next durable readback/reconciliation and localized warning review. Nine components unchanged, no real deployment.

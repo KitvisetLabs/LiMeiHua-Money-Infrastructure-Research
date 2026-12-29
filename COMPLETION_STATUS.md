@@ -76,3 +76,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R05](research/financial-concepts/CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md) synthetic schema version, period and replay experiment only; actual schema/vendor verification and integrations remain blocked.
 
 [CORE-R05B](research/financial-concepts/CORE_R05B_OFFLINE_FIXTURE_FLOW_2026-12-29.md) integrated synthetic subcomponent flow only, nine local tests; no deployed application, actual identity or release proof.
+
+[CORE-R06](research/financial-concepts/CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) synthetic integrity and failure semantics only, no signed policy or production proof.

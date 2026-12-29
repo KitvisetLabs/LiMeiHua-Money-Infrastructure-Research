@@ -117,3 +117,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R05](research/financial-concepts/CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md) synthetic schema rollback/version/cadence replay reference: 8 local tests pass + 1 CI disk probe, all nine original lanes retained. Not a real identity or financial migration.
 
 [CORE-R05B](research/financial-concepts/CORE_R05B_OFFLINE_FIXTURE_FLOW_2026-12-29.md) integrates synthetic period/schema, fixture proof, voluntary consent and two-locale status with nine offline tests. No real proof or transaction.
+
+[CORE-R06](research/financial-concepts/CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) adds eight offline policy-fingerprint and storage-failure tests. Not authentication, actual identity or payments; all nine lanes retained.

@@ -116,3 +116,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## Second 15:20 packet CORE-R05B
 [Offline flow](research/financial-concepts/CORE_R05B_OFFLINE_FIXTURE_FLOW_2026-12-29.md) nine local tests passed; separate consent/provider, period and schema error states, duplicate and draft locale visibility. No live identity or finance. Next versioned policy provenance and DB-failure handling.
+
+## 15:30 ICT CORE-R06
+[Policy and storage-uncertain gate](research/financial-concepts/CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) eight local tests pass; explicit local fingerprint limitations, no automatic retry after injected storage error, no actual provider or financial action.
