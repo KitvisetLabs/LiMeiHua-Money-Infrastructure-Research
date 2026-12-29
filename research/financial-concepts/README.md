@@ -202,3 +202,5 @@ Research first; implement in modular components; verify in local simulation, tes
 2026-12-29 [R83 static-window adverse result](CORE_R83_WALLET_STATIC_WINDOW_NONATOMIC_ADVERSE_2026-12-29.md); correct pin cannot establish simultaneous state.
 
 2026-12-29 [R84 public sequential scope](CORE_R84_WALLET_PUBLIC_SEQUENTIAL_SCOPE_2026-12-29.md); simultaneous evidence unavailable, no authority.
+
+2026-12-29 [R85 staged adverse public scope](CORE_R85_WALLET_PUBLIC_ADVERSE_SCOPE_CONTROL_2026-12-29.md); simultaneous hold before reads.

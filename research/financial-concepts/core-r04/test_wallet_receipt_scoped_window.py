@@ -32,4 +32,32 @@ class ScopedWindowTests(unittest.TestCase):
             x=self.panel(p,a,ORIGIN,w=self.fixture())
             self.assertEqual(x["category"],"review");self.assertFalse(x["simultaneous_state_verified"]);self.assertIn("พร้อมกัน",x["message"])
             self.assertEqual(self.panel(p,a,ORIGIN,w=self.fixture(),scope="simultaneous")["category"],"hold")
+    def test_actual_adverse_sequence_public_scope(self):
+        from unittest.mock import patch
+        from wallet_receipt_current_file_fixture import read_original_fixture
+        try:tmp=tempfile.TemporaryDirectory()
+        except OSError:self.skipTest("local temporary filesystem not writable")
+        with tmp as d:
+            p,a=Path(d)/"mutable.sqlite",Path(d)/"anchor.sqlite"
+            old=list(_EXPECTED_CURRENT);old[2]=2;old=tuple(old)
+            write_original_fixture(p,_EXPECTED_CURRENT);write_original_fixture(a,old)
+            pairs=[(read_original_fixture(p)[2],read_original_fixture(a)[2])]
+            def staged_read(path):
+                row=read_original_fixture(path)
+                if path==p:
+                    with closing(sqlite3.connect(p)) as db:db.execute("UPDATE fixture_current SET generation=2");db.commit()
+                    pairs.append((read_original_fixture(p)[2],read_original_fixture(a)[2]))
+                    with closing(sqlite3.connect(a)) as db:db.execute("UPDATE fixture_current SET generation=3");db.commit()
+                    pairs.append((read_original_fixture(p)[2],read_original_fixture(a)[2]))
+                return row
+            with patch("wallet_receipt_captured_origin.read_original_fixture",side_effect=staged_read) as m:
+                joint=self.panel(p,a,ORIGIN,w=self.fixture(),scope="simultaneous")
+                self.assertEqual(m.call_count,0)
+                seq=self.panel(p,a,ORIGIN,w=self.fixture())
+            self.assertEqual(pairs,[(3,2),(2,2),(2,3)])
+            self.assertEqual(joint["category"],"hold");self.assertEqual(seq["category"],"review")
+            for x in (joint,seq):
+                self.assertFalse(x["simultaneous_state_verified"]);self.assertFalse(x["real_transfer"])
+            self.assertIn("พร้อมกัน",seq["message"])
 if __name__=="__main__":unittest.main()
+
