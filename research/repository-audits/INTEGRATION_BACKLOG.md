@@ -67,3 +67,6 @@ P0 synthetic journal [R02](../payments-custody/ledger-v2/README.md) adds atomic 
 
 ## R08
 [Original token source and stage tests](../financial-concepts/CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) distinguish simulated stages from actual inclusion, reorg fixture. Actual provider/issuer/security blocked.
+
+## R10
+[Bridge scoped fixture tests](../financial-concepts/CORE_R10_BRIDGE_DEPENDENCY_FIXTURE_2026-12-29.md) reject wrong scope, pending, missing/reorg and duplicates in memory. Actual proof/security/contract and durable revocation pending.

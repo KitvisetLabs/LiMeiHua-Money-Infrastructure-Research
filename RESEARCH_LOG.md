@@ -137,3 +137,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## 16:00 ICT CORE-R09
 [Original plugin fallback test](research/financial-concepts/CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) re-read pinned API class, eight local tests reject missing capability/integrity/provider and generic simulator success. No actual plugin, chain or proof.
+
+## Second 16:00 packet R10
+[Original bridge dependency negatives](research/financial-concepts/CORE_R10_BRIDGE_DEPENDENCY_FIXTURE_2026-12-29.md) seven local tests, exact relayer source reviewed; scoped fixture marker only, no cryptographic proof/deposit/release.
