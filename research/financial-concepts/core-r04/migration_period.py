@@ -26,12 +26,12 @@ def schema_valid(db,version):
     return ("proof",) in unique and ("campaign","period","subject") in unique
 
 def migrate_v1_to_v2(db,*,fault=False):
-    if db.execute("PRAGMA user_version").fetchone()[0]!=1:
-        raise ValueError("unsupported schema version")
-    if not schema_valid(db,1):
-        raise ValueError("unexpected source schema")
     db.execute("BEGIN IMMEDIATE")
     try:
+        if db.execute("PRAGMA user_version").fetchone()[0]!=1:
+            raise ValueError("unsupported schema version")
+        if not schema_valid(db,1):
+            raise ValueError("unexpected source schema")
         db.execute("ALTER TABLE fixture_claims ADD COLUMN context_version TEXT NOT NULL DEFAULT 'v1'")
         if fault:raise RuntimeError("injected precommit interruption")
         db.execute("PRAGMA user_version=2")

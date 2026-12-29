@@ -73,3 +73,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R25](../../financial-concepts/CORE_R25_SCHEMA_CONDITION_REVISION_2026-12-29.md) standalone synthetic claim-schema structural checks, not ledger integration.
 
 [CORE-R26: fixture schema plus row-version checks; six local tests, read-only and no actual transfer or identity. Current v2 observed; legacy v1 requires review; unexpected context and malformed schema unavailable.](../../financial-concepts/CORE_R26_READ_CONTEXT_REVISION_2026-12-29.md)
+
+[CORE-R27: acquire migration transaction before schema validation; five local tests including rejected entry preserving caller transaction. No actual funds or identity.](../../financial-concepts/CORE_R27_MIGRATION_LOCK_ORDER_2026-12-29.md)

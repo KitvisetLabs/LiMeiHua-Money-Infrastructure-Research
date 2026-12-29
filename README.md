@@ -167,3 +167,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R25 synthetic schema condition revision](research/financial-concepts/CORE_R25_SCHEMA_CONDITION_REVISION_2026-12-29.md) six local tests, validates shape and uniqueness before migration/write, no actual identity or funds.
 
 [CORE-R26: fixture schema plus row-version checks; six local tests, read-only and no actual transfer or identity. Current v2 observed; legacy v1 requires review; unexpected context and malformed schema unavailable.](research/financial-concepts/CORE_R26_READ_CONTEXT_REVISION_2026-12-29.md)
+
+[CORE-R27: acquire migration transaction before schema validation; five local tests including rejected entry preserving caller transaction. No actual funds or identity.](research/financial-concepts/CORE_R27_MIGRATION_LOCK_ORDER_2026-12-29.md)
