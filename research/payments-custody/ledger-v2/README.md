@@ -187,3 +187,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 2026-12-29 [R82 window content pin](../../financial-concepts/CORE_R82_WALLET_WINDOW_CONTENT_PIN_2026-12-29.md); static scope not concurrent state proof.
 
 2026-12-29 [R83 static-window adverse result](../../financial-concepts/CORE_R83_WALLET_STATIC_WINDOW_NONATOMIC_ADVERSE_2026-12-29.md); correct pin cannot establish simultaneous state.
+
+2026-12-29 [R84 public sequential scope](../../financial-concepts/CORE_R84_WALLET_PUBLIC_SEQUENTIAL_SCOPE_2026-12-29.md); simultaneous evidence unavailable, no authority.
