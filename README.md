@@ -319,3 +319,5 @@ CORE-R98 [independent synthetic receipt phase bytes](https://github.com/Kitviset
 CORE-R99 [repeated same-generation scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R99_WALLET_REPEATED_OBSERVATION_FRESHNESS_SCOPE_2026-12-29.md): repeated sequential fixture review is not fresh generation; actual fresh request hold zero reads, no authority.
 
 CORE-R100 [actual later generation vs old reference](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R100_WALLET_REPEATED_REFERENCE_LATER_GENERATION_2026-12-29.md): both files update generation4 yet old pinned review holds; no actual authority.
+
+CORE-R101 [synthetic observation reference availability](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R101_WALLET_OBSERVATION_REFERENCE_AVAILABILITY_2026-12-29.md): missing independent reference unavailable, mismatched hold; exact repeat not fresh authority.
