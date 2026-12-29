@@ -1,5 +1,6 @@
 """Read-only synthetic reconciliation after uncertain storage outcome; no retry or transfer."""
 import sqlite3
+from locale_catalog import resolve_locale
 from migration_period import schema_valid
 
 MESSAGES={
@@ -32,10 +33,10 @@ def _snapshot_rows(db,campaign,period,subject,proof):
         if owned:db.rollback()
 
 def reconcile(db,*,campaign,period,subject,proof,language):
-    locale=language if isinstance(language,str) and language in MESSAGES else "en"
+    locale,fallback=resolve_locale(language)
     scope="unavailable"
     def result(state):
-        return {"state":state,"message":MESSAGES[locale][state],"locale":locale,"fallback":locale!=language,
+        return {"state":state,"message":MESSAGES[locale][state],"locale":locale,"fallback":fallback,
                 "evidence_scope":scope,"retry_authorized":False,"real_transfer":False,"identity_verified":False,"can_exit":True}
     if not isinstance(period,str) or not period or not all(isinstance(v,str) and v.startswith(p) for v,p in (
       (campaign,"campaign-fixture-"),(subject,"subject-fixture-"),(proof,"proof-fixture-"))):

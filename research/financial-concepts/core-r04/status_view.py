@@ -1,4 +1,5 @@
 """Offline draft locale status visibility, never a provider or payment UI."""
+from locale_catalog import resolve_locale
 MESSAGES={
 "en":{"no-consent":"You chose not to continue.","evidence-unavailable":"Evidence is unavailable. Try again later.",
 "invalid-request":"Check the request details.","unverified":"Eligibility evidence is not verified.",
@@ -11,7 +12,7 @@ MESSAGES={
 def view(status, language):
     if status not in MESSAGES["en"]:
         raise ValueError("unknown synthetic status")
-    locale=language if isinstance(language,str) and language in MESSAGES else "en"
-    return {"message":MESSAGES[locale][status],"locale":locale,"fallback":locale!=language,
+    locale,fallback=resolve_locale(language)
+    return {"message":MESSAGES[locale][status],"locale":locale,"fallback":fallback,
             "retry":status=="evidence-unavailable","can_exit":True,"real_transfer":False,
             "translation_reviewed":False}

@@ -106,3 +106,5 @@ Research first; implement in modular components; verify in local simulation, tes
 [CORE-R35 rejects impossible scope-state combinations, six local tests, owner corpus exact hierarchy; no live identity/funds.](CORE_R35_SCOPE_STATE_CONTRADICTION_CORPUS_2026-12-29.md)
 
 [CORE-R36 actual offline locale aliases and fallback, six tests; not universal translations, no funds/identity.](CORE_R36_OFFLINE_LOCALE_ALIAS_PORTABILITY_2026-12-29.md)
+
+[CORE-R37 shared explicit locale resolver across three offline views, six local tests; not all languages or actual payments.](CORE_R37_SHARED_LOCALE_CATALOG_2026-12-29.md)

@@ -1,4 +1,5 @@
 """Pure nine-lane bilingual status rendering; never authorization."""
+from locale_catalog import resolve_locale
 POSITIVE={
 "01":"fixture-inclusion-asserted","02":"fixture-inclusion-asserted",
 "03":"fixture-marker-only","04":"fixture-reconciled","05":"reserved-fixture",
@@ -8,13 +9,6 @@ MESSAGES={
 "en":{"fixture":"Test evidence only. Nothing was transferred.","review":"Not confirmed. Review the test evidence.","unknown":"Status unavailable. No action taken."},
 "th":{"fixture":"เป็นหลักฐานทดสอบเท่านั้น ไม่มีการโอนใด ๆ","review":"ยังไม่ยืนยัน โปรดตรวจสอบหลักฐานทดสอบ","unknown":"ไม่ทราบสถานะ ยังไม่มีการดำเนินการ"}}
 REVIEW={"unverified","evidence-unavailable","provider-unavailable","scope-mismatch","context-mismatch","fixture-pending","fixture-reorged","unknown-review","pending-review","consent-required","no-consent","duplicate","explicit-demo-only","adapter-unavailable","conflicting-history","fixture-period-already-observed"}
-def resolve_locale(raw):
-    """Small offline catalog with explicit known locale aliases; no universal language claim."""
-    aliases={"th":"th","th-th":"th","en":"en","en-us":"en","en-gb":"en"}
-    if not isinstance(raw,str):return "en",True
-    locale=aliases.get(raw.lower())
-    return (locale,False) if locale else ("en",True)
-
 def render(lane,state,device_language,manual_language=None):
     if not isinstance(lane,str) or lane not in POSITIVE or not isinstance(state,str):
         kind="unknown"

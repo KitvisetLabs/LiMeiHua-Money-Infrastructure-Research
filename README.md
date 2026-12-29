@@ -187,3 +187,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R35 rejects impossible scope-state combinations, six local tests, owner corpus exact hierarchy; no live identity/funds.](research/financial-concepts/CORE_R35_SCOPE_STATE_CONTRADICTION_CORPUS_2026-12-29.md)
 
 [CORE-R36 actual offline locale aliases and fallback, six tests; not universal translations, no funds/identity.](research/financial-concepts/CORE_R36_OFFLINE_LOCALE_ALIAS_PORTABILITY_2026-12-29.md)
+
+[CORE-R37 shared explicit locale resolver across three offline views, six local tests; not all languages or actual payments.](research/financial-concepts/CORE_R37_SHARED_LOCALE_CATALOG_2026-12-29.md)
