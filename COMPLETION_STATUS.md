@@ -140,3 +140,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R32 scope propagation and strict claim envelope shape in offline renderer; six local negative and positive tests, no real identity/funds.](research/financial-concepts/CORE_R32_CLAIM_VIEW_SCOPE_VALIDATION_2026-12-29.md)
 
 [CORE-R33 fresh local reconciliation-to-render fixture path; six tests against stale display, rollback, legacy and wrong lane. No actual identity/payments.](research/financial-concepts/CORE_R33_FRESH_CLAIM_VIEW_PATH_2026-12-29.md)
+
+[CORE-R34 bilingual distinct fixture detail and generic no-retry review, six local tests, no actual payments/identity.](research/financial-concepts/CORE_R34_CLAIM_DETAIL_NEUTRAL_UI_2026-12-29.md)

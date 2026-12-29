@@ -25,9 +25,12 @@ def render(lane,state,device_language,manual_language=None):
 
 def render_claim_evidence(lane,evidence,device_language,manual_language=None):
     """Adapt local synthetic reconciliation envelope; never infer real payment/identity."""
-    def output(state,scope="unavailable"):
+    def output(state,scope="unavailable",claim_state=None):
         result=render(lane,state,device_language,manual_language)
         result["evidence_scope"]=scope
+        result["claim_state"]=claim_state
+        from fixture_reconciliation import MESSAGES as CLAIM_MESSAGES
+        result["detail_message"]=CLAIM_MESSAGES[result["locale"]][claim_state] if claim_state in CLAIM_MESSAGES["en"] else result["message"]
         return result
     if lane not in ("05","08") or not isinstance(evidence,dict):
         return output(None)
@@ -40,13 +43,13 @@ def render_claim_evidence(lane,evidence,device_language,manual_language=None):
     if scope not in ("caller-transaction","owned-read-snapshot","unavailable"):
         return output(None)
     if state=="observed-fixture" and scope=="owned-read-snapshot":
-        return output(POSITIVE[lane],scope)
+        return output(POSITIVE[lane],scope,state)
     if state=="unavailable" or state=="invalid-context":
-        return output("unknown-review",scope)
+        return output("unknown-review",scope,state)
     if scope=="unavailable":
         return output(None)
     if state in ("observed-fixture","provisional-fixture","legacy-context","not-observed","subject-period-conflict","proof-conflict"):
-        return output("unknown-review",scope)
+        return output("unknown-review",scope,"provisional-fixture" if state=="observed-fixture" else state)
     return output(None)
 
 def reconcile_claim_view(db,*,lane,campaign,period,subject,proof,device_language,manual_language=None):
