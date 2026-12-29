@@ -60,3 +60,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R12](CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) — original wallet source and read-only fixture receipts.
 
 - [CORE-R13](CORE_R13_NODE_STATUS_DEPENDENCY_2026-12-29.md) — original node status mutation source and deterministic fixture evidence.
+
+- [CORE-R14](CORE_R14_WORLDAPP_CONTEXT_DEPENDENCY_2026-12-29.md) — ORIG-07 source and fixture context dependency.

@@ -150,3 +150,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 [CORE-R12 wallet receipt dependency](research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) seven local synthetic tests; no real custody, receipt, balance, payment or provider.
 
 [CORE-R13 node status dependency](research/financial-concepts/CORE_R13_NODE_STATUS_DEPENDENCY_2026-12-29.md) seven local synthetic read-only history tests; no actual node, route, transfer or proof.
+
+[CORE-R14 WorldApp context](research/financial-concepts/CORE_R14_WORLDAPP_CONTEXT_DEPENDENCY_2026-12-29.md) seven synthetic dependency tests, no actual identity/credential/account or wallet.

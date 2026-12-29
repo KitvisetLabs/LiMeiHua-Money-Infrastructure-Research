@@ -47,3 +47,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R12](../../financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) standalone read-only fixture receipt classification, no monetary posting or actual integration.
 
 [CORE-R13](../../financial-concepts/CORE_R13_NODE_STATUS_DEPENDENCY_2026-12-29.md) pure synthetic node history classification, no integration or monetary posting.
+
+[CORE-R14](../../financial-concepts/CORE_R14_WORLDAPP_CONTEXT_DEPENDENCY_2026-12-29.md) standalone synthetic context state, no posting, identity or integrated wallet.
