@@ -56,3 +56,6 @@ The next contributor must select a bounded task, cite source version/page and in
 
 ## 15:10 ICT owner direction — all-lane Abhidhamma integration
 [CORE-R04](CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) distinguishes canonical doctrine, investigator interpretation and independent domain evidence; all nine original components have ethical/dependency questions and falsifiers. No mandatory belief, spiritual ranking or causal claims. Next period/version migration and proof evidence contract with offline negatives; cite primary texts and actual component evidence in each future round.
+
+## 15:20 ICT
+[CORE-R05](CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md): synthetic migration and cadence-bound replay, 8 local pass and 1 file-only probe. Next explicit adapter consent/availability/period and accessibility tests; actual verification blocked.

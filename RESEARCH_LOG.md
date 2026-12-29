@@ -110,3 +110,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## 15:10 second bounded packet — CORE-R04B
 [Status UX](research/financial-concepts/CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md) six local tests passed; two draft locales, no actual user testing or belief requirement. Source-grounded R04 lens and all nine lane blockers retained.
+
+## 15:20 ICT CORE-R05
+[Version migration and period gate](research/financial-concepts/CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md): eight tests passed locally, one file-only CI probe. Standalone synthetic v1→v2, injected rollback, cross-version uniqueness and calendar-derived replay boundaries; no actual migration or financial/identity activity.

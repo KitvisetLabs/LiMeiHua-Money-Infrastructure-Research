@@ -113,3 +113,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 **15:10 ICT CORE-R04:** [Abhidhamma-informed research and synthetic proof context](research/financial-concepts/CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) separates doctrinal references, ethical interpretation and independent technical testing across all nine original components. No faith-based eligibility or real proof/financial use.
 
 [CORE-R04B draft two-locale synthetic status UX](research/financial-concepts/CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md) — 6 tests separate refusal, unavailability and synthetic reservations, no real payment or identity. All nine-lane R04 boundaries retained.
+
+[CORE-R05](research/financial-concepts/CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md) synthetic schema rollback/version/cadence replay reference: 8 local tests pass + 1 CI disk probe, all nine original lanes retained. Not a real identity or financial migration.

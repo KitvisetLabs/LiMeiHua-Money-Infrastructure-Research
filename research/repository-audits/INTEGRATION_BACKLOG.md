@@ -58,3 +58,6 @@ P0 synthetic journal [R02](../payments-custody/ledger-v2/README.md) adds atomic 
 
 ## CORE-R04
 [Abhidhamma-informed questions and context-gate tests](../financial-concepts/CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md). Use explicit separate consent and provider-unavailable/nonverified states. P0 next offline period/version migration and replay tests; actual provider proof, sandbox and release remain gated. All nine deliverables retained.
+
+## R05
+[Synthetic migration and period checks](../financial-concepts/CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md) local experiment only; explicit actual schema/authentic proof, timezone policy, review and all nine source-component blockers remain.

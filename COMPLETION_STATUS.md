@@ -72,3 +72,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [Source-grounded nine-lane Abhidhamma lens and synthetic context gate](research/financial-concepts/CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) — 9 local pass/1 file-only skip. It does not authenticate proof or establish real identity, funds, causality or release readiness. All existing technical and safety gates intact.
 
 [CORE-R04B](research/financial-concepts/CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md): draft status UX test evidence only, no translation review, real eligibility or payment.
+
+[CORE-R05](research/financial-concepts/CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md) synthetic schema version, period and replay experiment only; actual schema/vendor verification and integrations remain blocked.

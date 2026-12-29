@@ -42,3 +42,6 @@ Read A1/A2 cited sections, owner source map, R03 and this record; keep D/I/E sep
 
 ## Bounded next packet
 [CORE-R04B](CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md) implements and tests draft message visibility, voluntary exit and no false transfer across statuses. R05 migration and nine-lane gates remain open.
+
+## R05 continuation
+[Migration/period evidence](CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md) adds controlled synthetic rollback and calendar/duplicate tests; no actual R04/application migration. All nine lane blockers maintained.

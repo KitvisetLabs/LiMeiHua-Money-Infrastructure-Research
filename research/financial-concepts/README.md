@@ -32,3 +32,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R04](CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) — source-cited Abhidhamma lens across nine deliverables; ten synthetic context/consent/replay methods, explicitly distinct from doctrine and production proof.
 
 - [CORE-R04B](CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md) — six deterministic tests of two draft locale status views, voluntary exit and no false completion; next independent UX review.
+
+- [CORE-R05](CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md) — synthetic version rollback, period and replay gate, evidence boundary and nine-lane handoff.
