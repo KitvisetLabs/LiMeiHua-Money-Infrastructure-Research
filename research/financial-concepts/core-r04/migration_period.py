@@ -16,7 +16,10 @@ def schema_valid(db,version):
         return False
     if db.execute("SELECT 1 FROM sqlite_temp_master WHERE name=? COLLATE NOCASE",("fixture_claims",)).fetchone():return False
     expected=["campaign","period","subject","proof"]+(["context_version"] if version==2 else [])
-    cols=db.execute("PRAGMA table_info(fixture_claims)").fetchall()
+    if db.execute("SELECT 1 FROM main.sqlite_master WHERE type='trigger' AND tbl_name=? COLLATE NOCASE",("fixture_claims",)).fetchone():return False
+    if db.execute("SELECT 1 FROM sqlite_temp_master WHERE type='trigger' AND tbl_name=? COLLATE NOCASE",("fixture_claims",)).fetchone():return False
+    cols=db.execute("PRAGMA table_xinfo(fixture_claims)").fetchall()
+    if any(r[6]!=0 for r in cols):return False
     if [r[1] for r in cols]!=expected or any(r[2].upper()!="TEXT" or r[3]!=1 for r in cols):
         return False
     if [r[1] for r in sorted((r for r in cols if r[5]),key=lambda r:r[5])]!=["campaign","period","subject"]:

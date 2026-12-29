@@ -214,3 +214,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 2026-12-29 CORE-R44 [binary key/schema condition](research/financial-concepts/CORE_R44_BINARY_COLLATION_CONDITION_2026-12-29.md): synthetic only, bounded ordering and collation, no authorization.
 
 2026-12-29 CORE-R45 [unexpected synthetic schema conditions](research/financial-concepts/CORE_R45_SCHEMA_EXTRA_CONDITION_2026-12-29.md), local only.
+
+2026-12-29 CORE-R46 [hidden column and trigger condition](research/financial-concepts/CORE_R46_HIDDEN_COLUMN_TRIGGER_CONDITION_2026-12-29.md), synthetic only.
