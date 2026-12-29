@@ -196,3 +196,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 CORE-R60 [synthetic freshness scope](research/financial-concepts/CORE_R60_WALLET_SYNTHETIC_FRESHNESS_SCOPE_2026-12-29.md), review-only.
 
 2026-12-29 CORE-R61 [neutral synthetic freshness status](research/financial-concepts/CORE_R61_WALLET_FRESHNESS_NEUTRAL_PANEL_2026-12-29.md), never authority.
+
+2026-12-29 [R62 independent checkpoint manifest](research/financial-concepts/CORE_R62_WALLET_CHECKPOINT_MANIFEST_2026-12-29.md); coordinated rollback and wrong commitment controls; synthetic only.
