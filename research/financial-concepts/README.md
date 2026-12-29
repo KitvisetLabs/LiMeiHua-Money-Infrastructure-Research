@@ -30,3 +30,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R03](CORE_R03_SYNTHETIC_ELIGIBILITY_LOCALE_2026-12-29.md) — bounded synthetic entitlement and draft locale tests; current official IDKit documentation summarized, nine-component lane status and next acceptance tasks.
 
 - [CORE-R04](CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) — source-cited Abhidhamma lens across nine deliverables; ten synthetic context/consent/replay methods, explicitly distinct from doctrine and production proof.
+
+- [CORE-R04B](CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md) — six deterministic tests of two draft locale status views, voluntary exit and no false completion; next independent UX review.

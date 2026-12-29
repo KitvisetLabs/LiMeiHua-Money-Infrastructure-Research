@@ -70,3 +70,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 
 ## 15:10 ICT CORE-R04
 [Source-grounded nine-lane Abhidhamma lens and synthetic context gate](research/financial-concepts/CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) — 9 local pass/1 file-only skip. It does not authenticate proof or establish real identity, funds, causality or release readiness. All existing technical and safety gates intact.
+
+[CORE-R04B](research/financial-concepts/CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md): draft status UX test evidence only, no translation review, real eligibility or payment.

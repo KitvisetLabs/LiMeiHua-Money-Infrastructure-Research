@@ -39,3 +39,6 @@ Local read-only Python stdin equivalent: **9 passed, one disk test explicitly sk
 
 ## Next cold start
 Read A1/A2 cited sections, owner source map, R03 and this record; keep D/I/E separate. R05 design an offline checkpoint/migration and context-version upgrade protocol; verify replay across version changes, expiry and cross-campaign differences with independently defined period/cadence binding; add UX tests ensuring consent refusal and unavailable evidence are not moral or permanent status, locale and appeal review. Provider proof/authentication remains explicitly blocked until independently reviewed, controlled authorized sandbox only. Never collect real identity or financial data. Attach exact input version, method, null results, gate limits, rights and commit/CI; maintain all nine lane questions and record independent peer critique. Do not assert doctrine itself has been tested by software.
+
+## Bounded next packet
+[CORE-R04B](CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md) implements and tests draft message visibility, voluntary exit and no false transfer across statuses. R05 migration and nine-lane gates remain open.

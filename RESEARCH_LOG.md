@@ -107,3 +107,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 ## 2026-12-29 15:10 ICT — Abhidhamma-informed research and CORE-R04
 - [R04 nine-lane crosswalk and primary source citations](research/financial-concepts/CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md); Dhammasaṅgaṇī §§981–983 (1900 Rhys Davids), Paṭṭhāna 1.1.1/1.1.2 (Agganyani 2016 archived translation), no copied source prose, no belief classification.
 - Actual local 9 pass and one disk skip; ten-file CI methods cover context mismatch, consent, unavailable/unverified proof, duplicate and disk reopen. No real provider, identity, token or transaction. Next offline migration/version and period binding.
+
+## 15:10 second bounded packet — CORE-R04B
+[Status UX](research/financial-concepts/CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md) six local tests passed; two draft locales, no actual user testing or belief requirement. Source-grounded R04 lens and all nine lane blockers retained.
