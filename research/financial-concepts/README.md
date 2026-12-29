@@ -72,3 +72,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R18](CORE_R18_FIXTURE_KEY_SCOPE_REVISION_2026-12-29.md) — five lane boundary regressions, three actual fixture corrections.
 
 - [CORE-R19](CORE_R19_MARKER_READ_CONSISTENCY_2026-12-29.md) — revised read consistency in two fixture journals.
+
+- [CORE-R20](CORE_R20_MARKER_RECONCILIATION_GATE_2026-12-29.md) — synthetic aggregate reader interpretation.

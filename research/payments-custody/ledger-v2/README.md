@@ -59,3 +59,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R18](../../financial-concepts/CORE_R18_FIXTURE_KEY_SCOPE_REVISION_2026-12-29.md) synthetic key scope revision, no actual posting.
 
 [CORE-R19](../../financial-concepts/CORE_R19_MARKER_READ_CONSISTENCY_2026-12-29.md) standalone marker readers, not actual ledger integration.
+
+[CORE-R20](../../financial-concepts/CORE_R20_MARKER_RECONCILIATION_GATE_2026-12-29.md) standalone aggregate classification only, no actual posting.

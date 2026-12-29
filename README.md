@@ -153,3 +153,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R18 fixture key scope revision](research/financial-concepts/CORE_R18_FIXTURE_KEY_SCOPE_REVISION_2026-12-29.md) seven tests, actual bridge/gateway/airdrop shape and key guard; no real financial operation.
 
 [CORE-R19 synthetic marker reader](research/financial-concepts/CORE_R19_MARKER_READ_CONSISTENCY_2026-12-29.md) six local tests for one-statement view and wrong marker, no actual delivery/payment.
+
+[CORE-R20 marker reconciliation view](research/financial-concepts/CORE_R20_MARKER_RECONCILIATION_GATE_2026-12-29.md) seven tests, malformed/locked/wrong marker review, no action or real verification.
