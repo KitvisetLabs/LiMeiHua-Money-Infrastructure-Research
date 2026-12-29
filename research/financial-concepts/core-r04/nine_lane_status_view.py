@@ -48,3 +48,11 @@ def render_claim_evidence(lane,evidence,device_language,manual_language=None):
     if state in ("observed-fixture","provisional-fixture","legacy-context","not-observed","subject-period-conflict","proof-conflict"):
         return output("unknown-review",scope)
     return output(None)
+
+def reconcile_claim_view(db,*,lane,campaign,period,subject,proof,device_language,manual_language=None):
+    """Fresh local fixture read; no prior envelope or caller-provided status accepted."""
+    if lane not in ("05","08"):
+        return render_claim_evidence(lane,None,device_language,manual_language)
+    from fixture_reconciliation import reconcile
+    evidence=reconcile(db,campaign=campaign,period=period,subject=subject,proof=proof,language=device_language)
+    return render_claim_evidence(lane,evidence,device_language,manual_language)
