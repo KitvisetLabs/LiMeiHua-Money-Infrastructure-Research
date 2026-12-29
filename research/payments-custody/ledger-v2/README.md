@@ -235,3 +235,5 @@ CORE-R105 [independent synthetic sequence content](https://github.com/KitvisetLa
 CORE-R106 [actual new generation sequence scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R106_WALLET_SEQUENCE_CONTENT_LATER_GENERATION_ACTUAL_2026-12-30.md): old bytes cannot override claimed changed sequence; missing unavailable, stale hold; no actual authority.
 
 CORE-R107 [independent synthetic version boundary](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R107_WALLET_SEQUENCE_VERSION_SCOPE_2026-12-30.md): V1 fixed reference only, V2 unavailable, cross-version hold; no real authority.
+
+CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R108_WALLET_SEQUENCE_VERSION_ACTUAL_LATER_GENERATION_2026-12-30.md): even exact proposed V2 unavailable, old/stale and cross-version hold; no actual authority.
