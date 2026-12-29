@@ -367,3 +367,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R123 distinct-local-file V2 scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R123_WALLET_V2_DISTINCT_CAPTURE_SCOPE_2026-12-30.md): copied actual files local-only, same inode alias holds, no independent provenance.
 
 - [R124 actual local file replacement](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R124_WALLET_V2_FILE_REPLACEMENT_SCOPE_2026-12-30.md): byte-identical actual replacement after captured match changes inode and holds; sampled guard only.
+
+- [R125 actual same-inode mutation adverse](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R125_WALLET_V2_SAME_INODE_CONTENT_ADVERSE_2026-12-30.md): R124 local-only persists after same-inode content commit; immediate read detects hold, no authority.

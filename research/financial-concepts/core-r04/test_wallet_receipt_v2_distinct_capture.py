@@ -43,4 +43,23 @@ class V2DistinctCaptureTests(unittest.TestCase):
                 result=self.call(p,a)
             self.assertNotEqual(old,a.stat().st_ino)
             self.assertEqual(result["category"],"hold");self.assertFalse(result["origin_independence_verified"])
+    def test_actual_same_inode_content_change_after_capture_not_detected(self):
+        from wallet_receipt_v2_two_capture import two_capture_public
+        from wallet_receipt_v2_paired_public import paired_public
+        with tempfile.TemporaryDirectory() as d:
+            p,a=Path(d)/"p.sqlite",Path(d)/"a.sqlite"
+            with closing(sqlite3.connect(p)) as db:
+                db.execute(SCHEMA);db.executemany("INSERT INTO fixture_pair_content VALUES (?,?,?,?,?,?)",ROWS);db.commit()
+            shutil.copyfile(p,a);old=a.stat().st_ino
+            def staged(*args,**kwargs):
+                result=two_capture_public(*args,**kwargs)
+                with closing(sqlite3.connect(a)) as db:
+                    db.execute("UPDATE fixture_pair_content SET digest='changed'");db.commit()
+                return result
+            with patch("wallet_receipt_v2_distinct_capture.two_capture_public",side_effect=staged):
+                result=self.call(p,a)
+            self.assertEqual(old,a.stat().st_ino)
+            self.assertEqual(result["category"],"local-only")
+            self.assertEqual(paired_public(a,content_bytes=PIN)["category"],"hold")
+            self.assertFalse(result["fresh_generation_verified"]);self.assertFalse(result["origin_independence_verified"])
 if __name__=="__main__":unittest.main()
