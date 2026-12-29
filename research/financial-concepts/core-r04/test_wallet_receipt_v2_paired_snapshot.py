@@ -25,4 +25,28 @@ class V2PairedSnapshotTests(unittest.TestCase):
         self.check(paired_snapshot(None),"unavailable")
         self.check(paired_snapshot(None,pair_bytes=b"wrong"),"hold")
         self.check(paired_snapshot(None,pair_bytes=PIN),"unavailable")
+    def test_actual_uncommitted_and_committed_recovery(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"pair.sqlite";self.write(p,[("candidate",4,19),("reference",4,19)])
+            with closing(sqlite3.connect(p)) as writer:
+                writer.execute("BEGIN")
+                writer.execute("UPDATE fixture_pair SET generation=3,tick=18 WHERE role='candidate'")
+                self.check(paired_snapshot(p,pair_bytes=PIN),"local-paired-fixture-match",True)
+                writer.commit()
+                self.check(paired_snapshot(p,pair_bytes=PIN),"hold")
+                writer.execute("BEGIN")
+                writer.execute("UPDATE fixture_pair SET generation=4,tick=19 WHERE role='candidate'")
+                self.check(paired_snapshot(p,pair_bytes=PIN),"hold")
+                writer.rollback()
+                self.check(paired_snapshot(p,pair_bytes=PIN),"hold")
+                writer.execute("BEGIN")
+                writer.execute("UPDATE fixture_pair SET generation=4,tick=19 WHERE role='candidate'")
+                writer.commit()
+                self.check(paired_snapshot(p,pair_bytes=PIN),"local-paired-fixture-match",True)
+    def test_both_restored_old_rows_not_new_version(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"pair.sqlite";self.write(p,[("candidate",4,19),("reference",4,19)])
+            with closing(sqlite3.connect(p)) as writer:
+                writer.execute("UPDATE fixture_pair SET generation=3,tick=18");writer.commit()
+            self.check(paired_snapshot(p,pair_bytes=PIN),"hold")
 if __name__=="__main__":unittest.main()
