@@ -274,3 +274,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 2026-12-29 follow-up: exact CI52540498051 ran all three file tests successfully; Python3.14 reported SQLite ResourceWarning. Explicit connection closing added to synthetic fixture writer/reader, independent snapshot and peer readers, and test actors. No new security claim.
 
 2026-12-29 [R74 neutral reopened file anchor](research/financial-concepts/CORE_R74_WALLET_FILE_REOPEN_NEUTRAL_ANCHOR_2026-12-29.md); mismatched or missing expectation holds.
+
+2026-12-29 [R75 distinct synthetic anchor file](research/financial-concepts/CORE_R75_WALLET_DUAL_FILE_ANCHOR_SCOPE_2026-12-29.md); same-file alias and joint rollback hold.

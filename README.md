@@ -263,3 +263,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 2026-12-29 [R73 temporary-file reopen boundary](research/financial-concepts/CORE_R73_WALLET_TEMP_FILE_REOPEN_BOUNDARY_2026-12-29.md); read-only reader not global immutable storage.
 
 2026-12-29 [R74 neutral reopened file anchor](research/financial-concepts/CORE_R74_WALLET_FILE_REOPEN_NEUTRAL_ANCHOR_2026-12-29.md); mismatched or missing expectation holds.
+
+2026-12-29 [R75 distinct synthetic anchor file](research/financial-concepts/CORE_R75_WALLET_DUAL_FILE_ANCHOR_SCOPE_2026-12-29.md); same-file alias and joint rollback hold.
