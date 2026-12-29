@@ -84,3 +84,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R24](CORE_R24_MERCHANT_PROCESS_EXIT_PROBE_2026-12-29.md) — isolated merchant fixture interruption.
 
 - [CORE-R25](CORE_R25_SCHEMA_CONDITION_REVISION_2026-12-29.md) — actual fictional period schema guard revision.
+
+[CORE-R26: fixture schema plus row-version checks; six local tests, read-only and no actual transfer or identity. Current v2 observed; legacy v1 requires review; unexpected context and malformed schema unavailable.](CORE_R26_READ_CONTEXT_REVISION_2026-12-29.md)
