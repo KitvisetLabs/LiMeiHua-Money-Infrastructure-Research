@@ -174,3 +174,5 @@ Research first; implement in modular components; verify in local simulation, tes
 2026-12-29 [R69 independent synthetic current state](CORE_R69_WALLET_INDEPENDENT_CURRENT_STATE_2026-12-29.md); old matching bytes insufficient, no authority.
 
 2026-12-29 [R70 independent snapshot reopened](CORE_R70_WALLET_CURRENT_SNAPSHOT_REOPEN_2026-12-29.md); in-memory SQLite serialization, synthetic only.
+
+2026-12-29 [R71 inert peer co-rollback control](CORE_R71_WALLET_PEER_CO_ROLLBACK_CONTROL_2026-12-29.md); equality not authority.

@@ -161,3 +161,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 2026-12-29 [R69 independent synthetic current state](../../financial-concepts/CORE_R69_WALLET_INDEPENDENT_CURRENT_STATE_2026-12-29.md); old matching bytes insufficient, no authority.
 
 2026-12-29 [R70 independent snapshot reopened](../../financial-concepts/CORE_R70_WALLET_CURRENT_SNAPSHOT_REOPEN_2026-12-29.md); in-memory SQLite serialization, synthetic only.
+
+2026-12-29 [R71 inert peer co-rollback control](../../financial-concepts/CORE_R71_WALLET_PEER_CO_ROLLBACK_CONTROL_2026-12-29.md); equality not authority.
