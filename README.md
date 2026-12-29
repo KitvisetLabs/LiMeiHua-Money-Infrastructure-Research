@@ -277,3 +277,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 ## Citation and reuse
 
 Use [CITATION.cff](CITATION.cff) for original owner-led workspace research/software, with exact commit SHA. This does not assign authorship or rights of upstream snapshots, external sources, or subsequent independent contributors to the research owner. Cite original authors, project/edition and applicable license separately. Existing [upstream import manifest](research/repository-audits/UPSTREAM_IMPORT_MANIFEST.md) and source-specific license terms remain intact. [CFF 1.2.0 schema](https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema.json) validated locally with PyYAML and jsonschema. No release, DOI, version or date invented.
+
+2026-12-29 [R80 non-atomic capture counterexample](research/financial-concepts/CORE_R80_WALLET_NONATOMIC_CAPTURE_COUNTEREXAMPLE_2026-12-29.md); matching sequential rows do not prove simultaneous state.

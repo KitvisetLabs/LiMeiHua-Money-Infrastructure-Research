@@ -51,5 +51,29 @@ class CapturedOriginTests(unittest.TestCase):
             for path in (p,a):write_original_fixture(path,_EXPECTED_CURRENT)
             with closing(sqlite3.connect(a)) as db:db.execute("DELETE FROM fixture_current");db.commit()
             self.assertEqual(self.panel(p,a,ORIGIN)["category"],"hold")
+    def test_actual_sequential_match_not_simultaneous(self):
+        from unittest.mock import patch
+        from wallet_receipt_current_file_fixture import read_original_fixture
+        try:tmp=tempfile.TemporaryDirectory()
+        except OSError:self.skipTest("local temporary filesystem not writable")
+        with tmp as d:
+            p,a=Path(d)/"mutable.sqlite",Path(d)/"anchor.sqlite"
+            old=list(_EXPECTED_CURRENT);old[2]=2;old=tuple(old)
+            write_original_fixture(p,_EXPECTED_CURRENT);write_original_fixture(a,old)
+            observed_pairs=[(read_original_fixture(p)[2],read_original_fixture(a)[2])]
+            def staged_read(path):
+                row=read_original_fixture(path)
+                if path==p:
+                    with closing(sqlite3.connect(p)) as db:db.execute("UPDATE fixture_current SET generation=2");db.commit()
+                    observed_pairs.append((read_original_fixture(p)[2],read_original_fixture(a)[2]))
+                    with closing(sqlite3.connect(a)) as db:db.execute("UPDATE fixture_current SET generation=3");db.commit()
+                    observed_pairs.append((read_original_fixture(p)[2],read_original_fixture(a)[2]))
+                return row
+            with patch("wallet_receipt_captured_origin.read_original_fixture",side_effect=staged_read):
+                result=self.panel(p,a,ORIGIN)
+            self.assertEqual(observed_pairs,[(3,2),(2,2),(2,3)])
+            self.assertEqual(result["category"],"review")
+            self.assertFalse(result["real_transfer"]);self.assertFalse(result["identity_verified"])
 if __name__=="__main__":unittest.main()
+
 

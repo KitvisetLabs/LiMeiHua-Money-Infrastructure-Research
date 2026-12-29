@@ -232,3 +232,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 [R78 captured origin read consistency](research/financial-concepts/CORE_R78_WALLET_CAPTURED_ORIGIN_READ_SCOPE_2026-12-29.md); no repeated downstream read, not atomic.
 
 2026-12-29 [R79 equal-content path replacement control](research/financial-concepts/CORE_R79_WALLET_PATH_REPLACEMENT_CONTROL_2026-12-29.md); observed identity change and empty anchor hold.
+
+2026-12-29 [R80 non-atomic capture counterexample](research/financial-concepts/CORE_R80_WALLET_NONATOMIC_CAPTURE_COUNTEREXAMPLE_2026-12-29.md); matching sequential rows do not prove simultaneous state.
