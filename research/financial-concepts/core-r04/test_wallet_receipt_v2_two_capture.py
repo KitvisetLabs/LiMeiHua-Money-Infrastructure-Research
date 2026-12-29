@@ -28,4 +28,22 @@ class V2TwoCaptureTests(unittest.TestCase):
         with patch("wallet_receipt_v2_two_capture.paired_public") as read:
             x=two_capture_public(None,None,previous=SECOND,current=FIRST,content_bytes=PIN)
             self.assertEqual(x["category"],"hold");read.assert_not_called()
+    def test_actual_mutation_between_reads(self):
+        from wallet_receipt_v2_paired_public import paired_public
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"pair.sqlite";self.write(p,ROWS);seen=[]
+            def staged(path,**kwargs):
+                out=paired_public(path,**kwargs);seen.append(out["category"])
+                if len(seen)==1:
+                    with closing(sqlite3.connect(p)) as db:
+                        db.execute("UPDATE fixture_pair_content SET digest='wrong'");db.commit()
+                return out
+            with patch("wallet_receipt_v2_two_capture.paired_public",side_effect=staged):
+                self.assertEqual(self.call(p,p)["category"],"hold")
+            self.assertEqual(seen,["local-only","hold"])
+            with closing(sqlite3.connect(p)) as db:
+                db.execute("UPDATE fixture_pair_content SET digest='fixture-content-v2'");db.commit()
+            out=self.call(p,p)
+            self.assertEqual(out["category"],"local-only")
+            self.assertFalse(out["fresh_generation_verified"]);self.assertFalse(out["origin_independence_verified"])
 if __name__=="__main__":unittest.main()
