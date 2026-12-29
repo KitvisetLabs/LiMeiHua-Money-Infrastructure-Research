@@ -255,3 +255,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R116 actual paired version/content recovery](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R116_WALLET_V2_PAIRED_CONTENT_RECOVERY_2026-12-30.md): both version1 at equal gen/tick hold; committed restoration local only.
 
 - [R117 neutral V2 local-only presentation](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R117_WALLET_V2_PAIRED_NEUTRAL_PRESENTATION_2026-12-30.md): local match not review, actual distinct wrong reasons rendered same hold; Thai/English fallback no authority.
+
+- [R118 actual V2 public rollback/recovery](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R118_WALLET_V2_PUBLIC_RECOVERY_SCOPE_2026-12-30.md): local-only→hold→local-only; initial/restored public fields identical, not fresh evidence.

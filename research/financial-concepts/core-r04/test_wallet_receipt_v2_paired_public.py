@@ -26,4 +26,22 @@ class V2PairedPublicTests(unittest.TestCase):
     def test_unavailable_and_fallback(self):
         x=paired_public(None,locale="xx")
         self.assertEqual(x["category"],"unavailable");self.assertEqual(x["locale"],"en");self.assertTrue(x["fallback"])
+    def test_actual_public_rollback_and_restore_no_new_authority(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"pair.sqlite";self.write(p,ROWS)
+            initial=paired_public(p,content_bytes=PIN,locale="th")
+            self.assertEqual(initial["category"],"local-only")
+            with closing(sqlite3.connect(p)) as db:
+                db.execute("UPDATE fixture_pair_content SET version=1,digest='fixture-content-v1'");db.commit()
+                held=paired_public(p,content_bytes=PIN,locale="th")
+                self.assertEqual(held["category"],"hold")
+                db.execute("UPDATE fixture_pair_content SET version=2,digest='fixture-content-v2'")
+                self.assertEqual(paired_public(p,content_bytes=PIN,locale="th"),held)
+                db.rollback()
+                self.assertEqual(paired_public(p,content_bytes=PIN,locale="th"),held)
+                db.execute("UPDATE fixture_pair_content SET version=2,digest='fixture-content-v2'");db.commit()
+            restored=paired_public(p,content_bytes=PIN,locale="th")
+            self.assertEqual(restored,initial)
+            self.assertIs(restored["fresh_generation_verified"],False)
+            self.assertIs(restored["full_stack_verified"],False)
 if __name__=="__main__":unittest.main()
