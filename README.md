@@ -129,3 +129,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R08 token stage evidence](research/financial-concepts/CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) eight fixture tests distinguish pending/broadcast/inclusion asserted/reorg, no actual token issuance.
 
 [CORE-R08B](research/financial-concepts/CORE_R08B_TOKEN_OBSERVATION_HISTORY_2026-12-29.md) eight offline token-history sequence tests, reorg invalidates fixture inclusion and no automatic resubmission.
+
+[CORE-R09 WordPress fallback conditions](research/financial-concepts/CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) eight fixture tests distinguish explicit demo from failed adapter and generic success; no real WordPress or token operation.

@@ -48,3 +48,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R08](CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) — source-inspected token evidence-stage dependency negatives and all nine lane blockers.
 
 - [CORE-R08B](CORE_R08B_TOKEN_OBSERVATION_HISTORY_2026-12-29.md) — synthetic temporal dependencies and reorg counterexamples, not actual chain evidence.
+
+- [CORE-R09](CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) — original plugin source and synthetic access/fallback/stage negatives.

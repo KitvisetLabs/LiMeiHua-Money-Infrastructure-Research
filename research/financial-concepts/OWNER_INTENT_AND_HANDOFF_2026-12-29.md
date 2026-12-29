@@ -68,3 +68,6 @@ The next contributor must select a bounded task, cite source version/page and in
 
 ## 15:50 ICT
 [CORE-R08](CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) advances original ORIG-01 through dependency removal and explicit no actual chain/issuance, all nine preserved. Next controlled synthetic lifecycle and evidence provenance, no live actions.
+
+## 16:00 ICT
+[CORE-R09](CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) advances ORIG-02 with source and conditional negative tests, no actual WordPress, identity or token. Next fixture-specific reviewed statuses and proof context, all nine retained.

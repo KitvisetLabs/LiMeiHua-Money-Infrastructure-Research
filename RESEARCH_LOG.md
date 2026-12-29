@@ -134,3 +134,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## Second 15:50 packet R08B
 [Token fixture observation history](research/financial-concepts/CORE_R08B_TOKEN_OBSERVATION_HISTORY_2026-12-29.md) eight local tests pass; direct skip/reinclude, gaps/conflicting sequence, unavailable and reorg revoke only fixture inclusion, no actual chain or retry authorization.
+
+## 16:00 ICT CORE-R09
+[Original plugin fallback test](research/financial-concepts/CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) re-read pinned API class, eight local tests reject missing capability/integrity/provider and generic simulator success. No actual plugin, chain or proof.

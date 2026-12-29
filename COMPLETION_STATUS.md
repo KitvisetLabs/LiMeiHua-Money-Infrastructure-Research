@@ -88,3 +88,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R08](research/financial-concepts/CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) offline synthetic token status only; daemon, actual proof, persistence and security release gates unchanged.
 
 [CORE-R08B](research/financial-concepts/CORE_R08B_TOKEN_OBSERVATION_HISTORY_2026-12-29.md) synthetic chronology only, no actual token issuance, reorg or provider proof; original nine lane gates unchanged.
+
+[CORE-R09](research/financial-concepts/CORE_R09_PLUGIN_FALLBACK_CONDITION_TEST_2026-12-29.md) synthetic access and adapter fallback testing only; actual WordPress auth/installation and provider-proof gates remain.
