@@ -194,3 +194,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 CORE-R59 [neutral versioned receipt panel](research/financial-concepts/CORE_R59_WALLET_VERSIONED_NEUTRAL_PANEL_2026-12-29.md), no authorization.
 
 2026-12-29 CORE-R60 [synthetic freshness scope](research/financial-concepts/CORE_R60_WALLET_SYNTHETIC_FRESHNESS_SCOPE_2026-12-29.md), review-only.
+
+2026-12-29 CORE-R61 [neutral synthetic freshness status](research/financial-concepts/CORE_R61_WALLET_FRESHNESS_NEUTRAL_PANEL_2026-12-29.md), never authority.

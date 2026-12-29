@@ -3,7 +3,7 @@ from wallet_receipt_versioned_commitments import versioned_review
 from locale_catalog import resolve_locale
 _KEYS={"state","real_transfer","credit_authorized","identity_verified","retry_authorized"}
 _REVIEW="fixture-versioned-commitment-review-only"
-_HOLDS={"invalid","unsupported","scope-mismatch","duplicate-observation","unverified","pending-review","event-scope-conflict","history-conflict","chronology-hold","chronology-gap","history-coverage-hold","history-coverage-conflict","digest-mismatch","candidate-commitment-mismatch","commitment-domain-review"}
+_HOLDS={"invalid","unsupported","scope-mismatch","duplicate-observation","unverified","pending-review","event-scope-conflict","history-conflict","chronology-hold","chronology-gap","history-coverage-hold","history-coverage-conflict","digest-mismatch","candidate-commitment-mismatch","commitment-domain-review","freshness-hold"}
 _MESSAGES={"en":{"review":"Synthetic evidence review only. No authority.","hold":"Review conditions before continuing.","unavailable":"Review status unavailable."},
 "th":{"review":"ตรวจสอบหลักฐานทดสอบเท่านั้น ไม่มีการอนุมัติ","hold":"ตรวจสอบเงื่อนไขก่อนดำเนินการต่อ","unavailable":"ไม่สามารถแสดงสถานะการตรวจสอบได้"}}
 def render_versioned_status(result,locale=None):
