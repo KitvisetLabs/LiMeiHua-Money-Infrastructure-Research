@@ -47,3 +47,6 @@ The separate [LM-005 pp.1–2](https://github.com/KitvisetLabs/Love-Money-AI-GPT
 6. **Safety gates:** no bridge, swaps, production custody, real distribution or live trading until the appropriate protocol/security/operational/legal and explicit authorization gates pass. A direct person-to-person payment does not confer permission to evade law. Any real participant research requires informed consent and privacy protection.
 
 The next contributor must select a bounded task, cite source version/page and input rights, state method and evidence class, report results/negative results without inventing data, and update README/log/status/backlog and handoff links. Neither scope correction nor running CI alone establishes scientific results or product readiness.
+
+## R02 continuation record — 2026-12-29
+[LMH-CORE-R02](CORE_R02_REQUIREMENT_EVIDENCE_MAP_2026-12-29.md) now links all nine source requirements to inspected exact blobs and proposed tests; multilingual usability remains a real evidence gap. [LMH-LEDGER-R02](../payments-custody/ledger-v2/README.md) adds transactional synthetic journal/replay/fault tests; no real provider, proof or distribution verified. Continue R03 and token/gateway/verified-human negative fixture research.

@@ -1,0 +1,36 @@
+# LMH-LEDGER-R02 — Transactional synthetic journal experiment
+
+**2026-12-29 | Evidence:** local in-memory SQLite test; file-backed and contention tests are executable in the repository CI (see exact commit's Actions result). Research-only; no provider, live funds, or release readiness.
+
+## Question and method
+
+[LMH-LEDGER-R01](../ledger-v1/README.md) established eight synthetic fixtures. This iteration tests whether accepted event, per-asset postings and pending outbox marker can be committed atomically and whether persisted duplicate/evidence/operation/reversal constraints survive reopening. The original fixtures are reused unchanged from baseline [43243f278fa80d8da152e5bd33c02192befa38f8](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/tree/43243f278fa80d8da152e5bd33c02192befa38f8). This is an enabling P0/W1 milestone for the [original nine-component token/settlement/verified-human UBI mission](../../financial-concepts/OWNER_INTENT_AND_HANDOFF_2026-12-29.md), not a generic replacement for that mission.
+
+[Python 3.12 sqlite3 documentation](https://docs.python.org/3.12/library/sqlite3.html) and [SQLite transaction documentation](https://www.sqlite.org/lang_transaction.html) (access 2026-12-29; library code not copied) informed the research design: explicit single-writer transaction, constraint checks and bound parameters. SQLite [isolation documentation](https://sqlite.org/isolation.html) explains the distinction between committed changes and separate-reader visibility; this experiment is not a distributed-database claim.
+
+- **Scope:** synthetic tenant label, not identity or authorization. Scoped event and evidence keys plus unique settlement/reversal partial indexes enforce narrow reference constraints. Atomic append contains event, postings and a pending outbox row. Units are canonical signed decimal text accumulated in Python integers, not floating point or SQLite numeric sums.
+- **Failure injection:** raise after first posting; whole transaction must roll back, allowing retry exactly once.
+- **Reopen:** serialized SQLite memory image yields an independent in-memory connection; separate file test closes then reopens temporary database. Two thread workers on independently opened file connections race a duplicate and a conflicting operation. Busy-writer test expects a failed lock acquisition without state change, then retry.
+- **Reconciliation:** observed signed delta minus cumulative journal delta across the same synthetic scope/account/asset; mismatch reported without auto-adjust. Outbox is an atomic marker only, not dispatch or exactly-once external delivery.
+
+## Reproduce
+
+At repository root: `npm run test:ledger-persistence` or `python3 -m unittest discover -s research/payments-custody/ledger-v2 -p 'test_*.py' -v` (stdlib; Python 3.12+ preferred). The root GitHub Actions npm test command now runs the persistence tests after existing tests. Never use actual providers or financial data with the fixture model.
+
+Local 2026-12-29 read-only environment, Python 3.12.16, exact journal code plus actual baseline JSON fixtures piped via stdin and file-import substitution for the test runner: 3/7 methods passed, including all 8 R01 vector subtests; 4 disk/lock methods **explicitly skipped** with `LMH_MEMORY_ONLY=1`. No claim of local disk durability. CI file-based test result must be verified at the actual commit.
+
+| Test | Falsifier |
+|---|---|
+| R01 fixtures | any mismatch with 8 pre-existing expected outcomes or posted/outbox count |
+| rollback | event/posting/outbox survives synthetic partial-write failure |
+| in-memory serialized reopen | restored replay or balances differ |
+| disk close/reopen | duplicate after reopening posts again or reconciliation differs |
+| duplicate race | outcomes not exactly one posted + one duplicate |
+| operation-conflict race | two distinct events for one operation both post |
+| busy lock | partial state persists or controlled retry cannot complete |
+
+## Limits and handoff
+
+This is a standalone synthetic experiment on SQLite, not an application datastore, identity check, independent verification of external events, provider connection, multi-host consensus, cryptographic proof, chain finality, payment/airdrop, database upgrade/migration, crash/power-loss test, or production gate. Direct database writes outside the reference API are not secured; schema does not enforce all business invariants independently of that API. File close/reopen tests do not prove survival of power loss or hardware failure. The integer string model is deliberately narrow and does not cover fractional units, partial refund, multiple fills, disputes or cutoff/late observations. No credentials, personal data, market data or copied upstream source.
+
+**LMH-LEDGER-R03 next (open):** add documented migration/version and recovery plans, restart after actual isolated process interruption, outbox redelivery without assuming provider side effects, authenticated synthetic provider event envelope, network/tenant namespace and explicit reconciliation checkpoints. Acceptance: every vector and new fault test reproducible independent of a provider. In parallel, do [LMH-CORE-R02 nine-component static trace](../../financial-concepts/CORE_R02_REQUIREMENT_EVIDENCE_MAP_2026-12-29.md) and controlled token, gateway, eligibility and accessibility research. Keep actual financial actions disabled.

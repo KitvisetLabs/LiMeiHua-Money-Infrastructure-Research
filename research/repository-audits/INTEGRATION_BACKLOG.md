@@ -49,3 +49,6 @@ Status: initial architecture and selected source import. Not production-ready.
 
 ## Definition of done for each vertical slice
 Architecture and threat model reviewed; provider sandbox/testnet connected; state transitions, retries, idempotency, duplicate callbacks, and reconciliation tested; negative tests prove missing credentials/proofs/approval fail closed; no secrets in repository history; reproducible CI linked to exact commit; independent review before any production-funds pilot.
+
+## R02 research update — 2026-12-29
+P0 synthetic journal [R02](../payments-custody/ledger-v2/README.md) adds atomic SQLite reference tests; durable application integration remains open. [Nine-component trace](../financial-concepts/CORE_R02_REQUIREMENT_EVIDENCE_MAP_2026-12-29.md) identifies exact historical source evidence and proposed component negative tests. Original owner token/UBI mission is central; do not infer real issuance or distribution from this research.
