@@ -363,3 +363,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R121 actual two-capture V2 scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R121_WALLET_V2_TWO_CAPTURE_SCOPE_2026-12-30.md): both local exact, changed/missing second hold/unavailable, no external independence or authority.
 
 - [R122 staged actual two-capture](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R122_WALLET_V2_STAGED_TWO_CAPTURE_2026-12-30.md): first local-only, committed content mutation yields second hold, restore local-only not fresh.
+
+- [R123 distinct-local-file V2 scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R123_WALLET_V2_DISTINCT_CAPTURE_SCOPE_2026-12-30.md): copied actual files local-only, same inode alias holds, no independent provenance.
