@@ -227,3 +227,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 2026-12-29 CORE-R55 [synthetic history digest scope](research/financial-concepts/CORE_R55_WALLET_RECEIPT_HISTORY_DIGEST_2026-12-29.md), review-only.
 
 2026-12-29 CORE-R56 [fixed synthetic receipt history commitment](research/financial-concepts/CORE_R56_WALLET_FIXED_COMMITMENT_2026-12-29.md), no authorization.
+
+2026-12-29 CORE-R57 [fixed synthetic candidate commitment](research/financial-concepts/CORE_R57_WALLET_CANDIDATE_COMMITMENT_2026-12-29.md), no authority.

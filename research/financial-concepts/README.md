@@ -146,3 +146,5 @@ Research first; implement in modular components; verify in local simulation, tes
 2026-12-29 CORE-R55 [synthetic history digest scope](CORE_R55_WALLET_RECEIPT_HISTORY_DIGEST_2026-12-29.md), review-only.
 
 2026-12-29 CORE-R56 [fixed synthetic receipt history commitment](CORE_R56_WALLET_FIXED_COMMITMENT_2026-12-29.md), no authorization.
+
+2026-12-29 CORE-R57 [fixed synthetic candidate commitment](CORE_R57_WALLET_CANDIDATE_COMMITMENT_2026-12-29.md), no authority.
