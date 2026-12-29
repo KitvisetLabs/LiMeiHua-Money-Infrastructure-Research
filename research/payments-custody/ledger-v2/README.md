@@ -183,3 +183,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 2026-12-29 [R80 non-atomic capture counterexample](../../financial-concepts/CORE_R80_WALLET_NONATOMIC_CAPTURE_COUNTEREXAMPLE_2026-12-29.md); matching sequential rows do not prove simultaneous state.
 
 2026-12-29 [R81 window evidence availability](../../financial-concepts/CORE_R81_WALLET_WINDOW_AVAILABILITY_GATE_2026-12-29.md); static declaration not atomicity proof.
+
+2026-12-29 [R82 window content pin](../../financial-concepts/CORE_R82_WALLET_WINDOW_CONTENT_PIN_2026-12-29.md); static scope not concurrent state proof.
