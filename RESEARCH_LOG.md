@@ -119,3 +119,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## 15:30 ICT CORE-R06
 [Policy and storage-uncertain gate](research/financial-concepts/CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) eight local tests pass; explicit local fingerprint limitations, no automatic retry after injected storage error, no actual provider or financial action.
+
+## Second 15:30 packet CORE-R06B
+[Fixture read-only reconciliation](research/financial-concepts/CORE_R06B_READONLY_RECONCILIATION_2026-12-29.md) nine tests passed, distinct localized draft conflict/unknown and no retry authorization. No actual payment/identity/provider activity.

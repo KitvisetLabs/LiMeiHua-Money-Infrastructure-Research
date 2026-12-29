@@ -1,0 +1,34 @@
+"""Read-only synthetic reconciliation after uncertain storage outcome; no retry or transfer."""
+import sqlite3
+
+MESSAGES={
+"en":{"observed-fixture":"Test reservation is recorded. No money sent.",
+"not-observed":"No matching test reservation was found. Review before retrying.",
+"subject-period-conflict":"A different test reservation exists for this period. Review required.",
+"proof-conflict":"The test proof is already associated with another reservation. Review required.",
+"unavailable":"Cannot check test reservation storage now. Review before retrying.",
+"invalid-context":"Test reservation reference is not valid."},
+"th":{"observed-fixture":"พบบันทึกสิทธิ์ทดสอบ ยังไม่มีการส่งเงิน",
+"not-observed":"ไม่พบบันทึกสิทธิ์ทดสอบที่ตรงกัน โปรดตรวจสอบก่อนลองใหม่",
+"subject-period-conflict":"พบบันทึกสิทธิ์ทดสอบอื่นในรอบนี้ ต้องตรวจสอบ",
+"proof-conflict":"หลักฐานทดสอบเชื่อมกับบันทึกอื่นแล้ว ต้องตรวจสอบ",
+"unavailable":"ยังตรวจสอบที่เก็บบันทึกทดสอบไม่ได้ โปรดตรวจสอบก่อนลองใหม่",
+"invalid-context":"ข้อมูลอ้างอิงสิทธิ์ทดสอบไม่ถูกต้อง"}}
+
+def reconcile(db,*,campaign,period,subject,proof,language):
+    locale=language if isinstance(language,str) and language in MESSAGES else "en"
+    def result(state):
+        return {"state":state,"message":MESSAGES[locale][state],"locale":locale,"fallback":locale!=language,
+                "retry_authorized":False,"real_transfer":False,"identity_verified":False,"can_exit":True}
+    if not isinstance(period,str) or not period or not all(isinstance(v,str) and v.startswith(p) for v,p in (
+      (campaign,"campaign-fixture-"),(subject,"subject-fixture-"),(proof,"proof-fixture-"))):
+        return result("invalid-context")
+    try:
+        if db.execute("PRAGMA user_version").fetchone()[0]!=2:return result("unavailable")
+        rows=db.execute("""SELECT campaign,period,subject,proof FROM fixture_claims
+         WHERE (campaign=? AND period=? AND subject=?) OR proof=?""",(campaign,period,subject,proof)).fetchall()
+    except sqlite3.Error:return result("unavailable")
+    if (campaign,period,subject,proof) in rows:return result("observed-fixture")
+    if any(row[3]==proof for row in rows):return result("proof-conflict")
+    if rows:return result("subject-period-conflict")
+    return result("not-observed")

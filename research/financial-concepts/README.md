@@ -38,3 +38,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R05B](CORE_R05B_OFFLINE_FIXTURE_FLOW_2026-12-29.md) — offline synthetic adapter composition with nine tests, no provider/identity/payment; all nine lane blockers.
 
 - [CORE-R06](CORE_R06_POLICY_AND_STORAGE_FAILURE_2026-12-29.md) — synthetic policy tamper/exception handling and reconciliation-first gate.
+
+- [CORE-R06B](CORE_R06B_READONLY_RECONCILIATION_2026-12-29.md) — read-only synthetic reconciliation, nine local tests; actual identity/financial/security evidence pending.
