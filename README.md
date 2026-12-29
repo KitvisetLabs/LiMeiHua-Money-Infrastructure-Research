@@ -139,3 +139,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R11B reservation/pending marker](research/financial-concepts/CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) seven local rollback/replay checks and one file-only test; no actual delivery or financial authorization.
 
 [CORE-R12 wallet receipt dependency](research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) seven local synthetic tests; no real custody, receipt, balance, payment or provider.
+
+[CORE-R13 node status dependency](research/financial-concepts/CORE_R13_NODE_STATUS_DEPENDENCY_2026-12-29.md) seven local synthetic read-only history tests; no actual node, route, transfer or proof.

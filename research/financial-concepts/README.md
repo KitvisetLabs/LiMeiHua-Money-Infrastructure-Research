@@ -58,3 +58,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R11B](CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) — conditional atomic reservation and delivery marker tests; no actual airdrop.
 
 - [CORE-R12](CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) — original wallet source and read-only fixture receipts.
+
+- [CORE-R13](CORE_R13_NODE_STATUS_DEPENDENCY_2026-12-29.md) — original node status mutation source and deterministic fixture evidence.
