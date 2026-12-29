@@ -25,16 +25,26 @@ def render(lane,state,device_language,manual_language=None):
 
 def render_claim_evidence(lane,evidence,device_language,manual_language=None):
     """Adapt local synthetic reconciliation envelope; never infer real payment/identity."""
+    def output(state,scope="unavailable"):
+        result=render(lane,state,device_language,manual_language)
+        result["evidence_scope"]=scope
+        return result
     if lane not in ("05","08") or not isinstance(evidence,dict):
-        return render(lane,None,device_language,manual_language)
-    if any(evidence.get(k) is not False for k in ("retry_authorized","real_transfer","identity_verified")):
-        return render(lane,None,device_language,manual_language)
+        return output(None)
+    if any(evidence.get(k) is not False for k in ("retry_authorized","real_transfer","identity_verified")) or evidence.get("can_exit") is not True:
+        return output(None)
     state=evidence.get("state")
     scope=evidence.get("evidence_scope")
+    if not isinstance(state,str) or not isinstance(scope,str):
+        return output(None)
+    if scope not in ("caller-transaction","owned-read-snapshot","unavailable"):
+        return output(None)
     if state=="observed-fixture" and scope=="owned-read-snapshot":
-        state=POSITIVE[lane]
-    elif state in ("observed-fixture","provisional-fixture","legacy-context","not-observed","subject-period-conflict","proof-conflict","unavailable","invalid-context"):
-        state="unknown-review"
-    else:
-        state=None
-    return render(lane,state,device_language,manual_language)
+        return output(POSITIVE[lane],scope)
+    if state=="unavailable" or state=="invalid-context":
+        return output("unknown-review",scope)
+    if scope=="unavailable":
+        return output(None)
+    if state in ("observed-fixture","provisional-fixture","legacy-context","not-observed","subject-period-conflict","proof-conflict"):
+        return output("unknown-review",scope)
+    return output(None)

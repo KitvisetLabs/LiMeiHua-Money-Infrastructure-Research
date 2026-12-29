@@ -96,3 +96,5 @@ Research first; implement in modular components; verify in local simulation, tes
 [CORE-R30: bilingual provisional caller observation instead of confirmed snapshot; five local tests, no live identity or money.](CORE_R30_PROVISIONAL_CALLER_EVIDENCE_2026-12-29.md)
 
 [CORE-R31 scope-aware claim status adapter for nine-lane offline renderer; six local negative/synthetic tests, no actual identity/funds.](CORE_R31_CLAIM_STATUS_ADAPTER_2026-12-29.md)
+
+[CORE-R32 scope propagation and strict claim envelope shape in offline renderer; six local negative and positive tests, no real identity/funds.](CORE_R32_CLAIM_VIEW_SCOPE_VALIDATION_2026-12-29.md)
