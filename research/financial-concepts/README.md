@@ -214,3 +214,5 @@ CORE-R88 [exact synthetic purpose content](https://github.com/KitvisetLabs/LiMei
 CORE-R89 [actual adverse purpose composition](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R89_WALLET_PURPOSE_CONTENT_ADVERSE_2026-12-29.md): valid fixed bytes cannot override separate wrong context or simultaneous request. No actual auth or atomicity.
 
 CORE-R90 [synthetic purpose review window](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R90_WALLET_PURPOSE_WINDOW_SCOPE_2026-12-29.md): wrong generation/revoked/out-of-range holds; no actual consent or clock proof.
+
+CORE-R91 [actual expiry and unbound tick adverse](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R91_WALLET_PURPOSE_TICK_UNBOUND_ADVERSE_2026-12-29.md): tick19 holds, tick14 and18 review despite terminal clock18; no actual clock or authority. Next bind terminal tick.
