@@ -64,3 +64,6 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 
 ## Update — 2026-12-29: R02 synthetic ledger + core trace
 [LMH-LEDGER-R02](research/payments-custody/ledger-v2/README.md) adds transactional SQLite research code and seven methods (eight R01 vector subtests); local memory/rollback/serialized tests passed; file/locking tests explicitly skipped locally and run through CI. Application persistence, external-proof verification, security/release gates still open. [LMH-CORE-R02](research/financial-concepts/CORE_R02_REQUIREMENT_EVIDENCE_MAP_2026-12-29.md) is a pinned static matrix across nine original components, not provider or deployed-UX validation. Next R03, synthetic eligibility and evidence tests.
+
+## Update — R03: recovery/eligibility/localization research
+[CORE-R03](research/financial-concepts/CORE_R03_SYNTHETIC_ELIGIBILITY_LOCALE_2026-12-29.md) local 6/6 offline synthetic cases; no real identity or deployed UX. [LEDGER-R03](research/payments-custody/ledger-v2/RECOVERY_R03_2026-12-29.md) local one receiver test passed, two file process tests skipped in read-only local environment and run by CI. R02 CI 52476646709 passed. No change to legal/security/application integration or release gates.

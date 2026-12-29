@@ -13,3 +13,5 @@ No implementation, integration, security, or production-readiness claim is impli
 - [LMH-LEDGER-R01: synthetic journal and reconciliation reference](ledger-v1/README.md) — eight executable research vectors. Start here for R02 durable journal/concurrency implementation; this is not a persistent ledger or real-funds integration.
 
 - [LMH-LEDGER-R02](ledger-v2/README.md) — scoped transactional SQLite synthetic tests; explicit read-only local evidence and CI file/concurrency tests; R03 handoff.
+
+- [LMH-LEDGER-R03](ledger-v2/RECOVERY_R03_2026-12-29.md) — synthetic process and redelivery tests; actual provider/release proof remains blocked.

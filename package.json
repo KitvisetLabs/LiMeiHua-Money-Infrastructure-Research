@@ -8,11 +8,12 @@
   ],
   "scripts": {
     "typecheck": "tsc --noEmit",
-    "test": "vitest run && npm run test:ledger-research && npm run test:ledger-persistence",
+    "test": "vitest run && npm run test:ledger-research && npm run test:ledger-persistence && npm run test:core-boundaries",
     "test:watch": "vitest",
     "validate": "npm run typecheck && npm test",
     "test:ledger-research": "node --test research/payments-custody/ledger-v1/ledger.test.mjs",
-    "test:ledger-persistence": "python3 -m unittest discover -s research/payments-custody/ledger-v2 -p 'test_*.py' -v"
+    "test:ledger-persistence": "python3 -m unittest discover -s research/payments-custody/ledger-v2 -p 'test_*.py' -v",
+    "test:core-boundaries": "python3 -m unittest discover -s research/financial-concepts/core-r03 -p 'test_*.py' -v"
   },
   "devDependencies": {
     "typescript": "^5.7.3",

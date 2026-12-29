@@ -26,3 +26,5 @@ This register is a recovery of concepts found in accessible prior conversation c
 Research first; implement in modular components; verify in local simulation, testnet/sandbox, and only then consider a tightly controlled production pilot. A research document or interface contract is not proof that an implementation exists.
 
 - [LMH-CORE-R02](CORE_R02_REQUIREMENT_EVIDENCE_MAP_2026-12-29.md) — actual pinned source-to-test trace for all nine original components; unverified aspects and next acceptance experiments.
+
+- [CORE-R03](CORE_R03_SYNTHETIC_ELIGIBILITY_LOCALE_2026-12-29.md) — bounded synthetic entitlement and draft locale tests; current official IDKit documentation summarized, nine-component lane status and next acceptance tasks.

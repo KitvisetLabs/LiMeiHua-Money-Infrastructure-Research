@@ -52,3 +52,6 @@ Architecture and threat model reviewed; provider sandbox/testnet connected; stat
 
 ## R02 research update — 2026-12-29
 P0 synthetic journal [R02](../payments-custody/ledger-v2/README.md) adds atomic SQLite reference tests; durable application integration remains open. [Nine-component trace](../financial-concepts/CORE_R02_REQUIREMENT_EVIDENCE_MAP_2026-12-29.md) identifies exact historical source evidence and proposed component negative tests. Original owner token/UBI mission is central; do not infer real issuance or distribution from this research.
+
+## R03 research update
+[CORE-R03](../financial-concepts/CORE_R03_SYNTHETIC_ELIGIBILITY_LOCALE_2026-12-29.md) synthetic period-scoped reservation and locale fallback tests; provider proof and real UBI remain open. [LEDGER-R03](../payments-custody/ledger-v2/RECOVERY_R03_2026-12-29.md) controlled process probes and synthetic receiver idempotency; actual distributed delivery, migration and evidence validation still gated. See nine-component grid for other blockers.

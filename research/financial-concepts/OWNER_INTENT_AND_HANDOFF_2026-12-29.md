@@ -50,3 +50,6 @@ The next contributor must select a bounded task, cite source version/page and in
 
 ## R02 continuation record — 2026-12-29
 [LMH-CORE-R02](CORE_R02_REQUIREMENT_EVIDENCE_MAP_2026-12-29.md) now links all nine source requirements to inspected exact blobs and proposed tests; multilingual usability remains a real evidence gap. [LMH-LEDGER-R02](../payments-custody/ledger-v2/README.md) adds transactional synthetic journal/replay/fault tests; no real provider, proof or distribution verified. Continue R03 and token/gateway/verified-human negative fixture research.
+
+## R03 continuation
+[CORE-R03](CORE_R03_SYNTHETIC_ELIGIBILITY_LOCALE_2026-12-29.md) advances synthetic period-scoped entitlement and draft language fallback, compares vendor-described IDKit verification/uniqueness semantics, and reports nine-component evidence and blockers. No live identity or financial operation. [LEDGER-R03 recovery](../payments-custody/ledger-v2/RECOVERY_R03_2026-12-29.md) adds controlled synthetic process interruption and redelivery tests as enabling research.
