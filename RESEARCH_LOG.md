@@ -280,3 +280,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 2026-12-29 [R76 synthetic origin scope](research/financial-concepts/CORE_R76_WALLET_ORIGIN_SCOPE_GATE_2026-12-29.md); distinct files not independent provenance.
 
 2026-12-29 [R77 role origin content pins](research/financial-concepts/CORE_R77_WALLET_ROLE_ORIGIN_CONTENT_PIN_2026-12-29.md); exact row content not actual provenance.
+
+2026-12-29 [R78 captured origin read consistency](research/financial-concepts/CORE_R78_WALLET_CAPTURED_ORIGIN_READ_SCOPE_2026-12-29.md); no repeated downstream read, not atomic.
