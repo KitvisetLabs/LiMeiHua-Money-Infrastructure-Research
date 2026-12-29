@@ -190,3 +190,5 @@ Research first; implement in modular components; verify in local simulation, tes
 2026-12-29 [R77 role origin content pins](CORE_R77_WALLET_ROLE_ORIGIN_CONTENT_PIN_2026-12-29.md); exact row content not actual provenance.
 
 2026-12-29 [R78 captured origin read consistency](CORE_R78_WALLET_CAPTURED_ORIGIN_READ_SCOPE_2026-12-29.md); no repeated downstream read, not atomic.
+
+2026-12-29 [R79 equal-content path replacement control](CORE_R79_WALLET_PATH_REPLACEMENT_CONTROL_2026-12-29.md); observed identity change and empty anchor hold.

@@ -271,3 +271,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 2026-12-29 [R77 role origin content pins](research/financial-concepts/CORE_R77_WALLET_ROLE_ORIGIN_CONTENT_PIN_2026-12-29.md); exact row content not actual provenance.
 
 2026-12-29 [R78 captured origin read consistency](research/financial-concepts/CORE_R78_WALLET_CAPTURED_ORIGIN_READ_SCOPE_2026-12-29.md); no repeated downstream read, not atomic.
+
+2026-12-29 [R79 equal-content path replacement control](research/financial-concepts/CORE_R79_WALLET_PATH_REPLACEMENT_CONTROL_2026-12-29.md); observed identity change and empty anchor hold.

@@ -17,7 +17,7 @@ def captured_origin_panel(r,history,n,*,coverage,manifest_bytes,witness_bytes,cl
         states=tuple(read_original_fixture(x) for x in (p,a))
         after=tuple((st.st_dev,st.st_ino) for st in (p.stat(),a.stat()))
     except (OSError,ValueError,TypeError):return hold()
-    if before!=after or states[0] is None or states[0]!=states[1]:return hold()
+    if before[0]==before[1] or before!=after or states[0] is None or states[0]!=states[1]:return hold()
     for row,o,role,pin in zip(states,("fixture-mutable-a","fixture-anchor-b"),("mutable","anchor"),_PINS):
         if not hmac.compare_digest(content_digest(row,o,role),pin):return hold()
     return current_panel(r,history,n,coverage=coverage,manifest_bytes=manifest_bytes,witness_bytes=witness_bytes,clock_bytes=clock_bytes,current_evidence=states[1],locale=locale)

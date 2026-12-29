@@ -29,4 +29,27 @@ class CapturedOriginTests(unittest.TestCase):
                 self.assertEqual(self.panel(p,a,ORIGIN)["category"],"review");self.assertEqual(m.call_count,2)
             with closing(sqlite3.connect(a)) as db:db.execute("UPDATE fixture_current SET generation=2");db.commit()
             self.assertEqual(self.panel(p,a,ORIGIN)["category"],"hold")
+    def test_actual_replacement_with_equal_content(self):
+        from unittest.mock import patch
+        from wallet_receipt_current_file_fixture import read_original_fixture
+        try:tmp=tempfile.TemporaryDirectory()
+        except OSError:self.skipTest("local temporary filesystem not writable")
+        with tmp as d:
+            p,a,z=Path(d)/"mutable.sqlite",Path(d)/"anchor.sqlite",Path(d)/"replacement.sqlite"
+            for path in (p,a,z):write_original_fixture(path,_EXPECTED_CURRENT)
+            def replace_after_read(path):
+                row=read_original_fixture(path)
+                if path==p:z.replace(p)
+                return row
+            with patch("wallet_receipt_captured_origin.read_original_fixture",side_effect=replace_after_read):
+                self.assertEqual(self.panel(p,a,ORIGIN)["category"],"hold")
+    def test_actual_missing_row_unavailable(self):
+        try:tmp=tempfile.TemporaryDirectory()
+        except OSError:self.skipTest("local temporary filesystem not writable")
+        with tmp as d:
+            p,a=Path(d)/"mutable.sqlite",Path(d)/"anchor.sqlite"
+            for path in (p,a):write_original_fixture(path,_EXPECTED_CURRENT)
+            with closing(sqlite3.connect(a)) as db:db.execute("DELETE FROM fixture_current");db.commit()
+            self.assertEqual(self.panel(p,a,ORIGIN)["category"],"hold")
 if __name__=="__main__":unittest.main()
+
