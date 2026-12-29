@@ -226,3 +226,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 [R75 distinct synthetic anchor file](research/financial-concepts/CORE_R75_WALLET_DUAL_FILE_ANCHOR_SCOPE_2026-12-29.md); same-file alias and joint rollback hold.
 
 2026-12-29 [R76 synthetic origin scope](research/financial-concepts/CORE_R76_WALLET_ORIGIN_SCOPE_GATE_2026-12-29.md); distinct files not independent provenance.
+
+2026-12-29 [R77 role origin content pins](research/financial-concepts/CORE_R77_WALLET_ROLE_ORIGIN_CONTENT_PIN_2026-12-29.md); exact row content not actual provenance.
