@@ -202,3 +202,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 [CORE-R38 shared synthetic key grammar for reserve/read; six local tests, no actual identities or funds.](research/financial-concepts/CORE_R38_SYNTHETIC_CLAIM_KEY_BOUNDARIES_2026-12-29.md)
 
 [CORE-R39 period syntax and matched stored-row boundary; six tests, no real identity/funds.](research/financial-concepts/CORE_R39_PERIOD_AND_STORED_ROW_SHAPE_2026-12-29.md)
+
+[CORE-R40 bounded aggregate read-only synthetic claim store audit; six local tests, no identifiers or real payments.](research/financial-concepts/CORE_R40_BOUNDED_STORE_INTEGRITY_AUDIT_2026-12-29.md)

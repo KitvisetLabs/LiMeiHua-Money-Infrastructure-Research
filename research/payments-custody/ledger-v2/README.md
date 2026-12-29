@@ -99,3 +99,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R38 shared synthetic key grammar for reserve/read; six local tests, no actual identities or funds.](../../financial-concepts/CORE_R38_SYNTHETIC_CLAIM_KEY_BOUNDARIES_2026-12-29.md)
 
 [CORE-R39 period syntax and matched stored-row boundary; six tests, no real identity/funds.](../../financial-concepts/CORE_R39_PERIOD_AND_STORED_ROW_SHAPE_2026-12-29.md)
+
+[CORE-R40 bounded aggregate read-only synthetic claim store audit; six local tests, no identifiers or real payments.](../../financial-concepts/CORE_R40_BOUNDED_STORE_INTEGRITY_AUDIT_2026-12-29.md)
