@@ -294,3 +294,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R109: [isolated V2 fixture](research/financial-concepts/CORE_R109_WALLET_V2_ISOLATED_BENCHMARK_2026-12-30.md); actual temporary gen4/tick19 match does not upgrade full stack, and mutually stale files hold. Next ordinal scope; no authority.
 
 - R110 [V2 ordinal benchmark](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R110_WALLET_V2_ORDINAL_BENCHMARK_2026-12-30.md): exact gen4/tick19 fixture sequence only, duplicate/gap/wrong version hold, no full-stack authority.
+
+- [R111 isolated V2 origin/path boundary](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R111_WALLET_V2_ORIGIN_PATH_SCOPE_2026-12-30.md): actual hard link holds, distinct files not proven independent origin; no full stack authority.
