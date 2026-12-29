@@ -202,3 +202,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 [R63 exact checkpoint digest](research/financial-concepts/CORE_R63_WALLET_CHECKPOINT_CANONICAL_DIGEST_2026-12-29.md); canonical bytes and freshness independent, synthetic only.
 
 2026-12-29 [R64 independent synthetic revocation witness](research/financial-concepts/CORE_R64_WALLET_REVOCATION_WITNESS_2026-12-29.md); absent, stale or revoked holds; no authority.
+
+2026-12-29 [R65 bound synthetic revocation digest](research/financial-concepts/CORE_R65_WALLET_BOUND_REVOCATION_DIGEST_2026-12-29.md); byte equality only, no external authority.
