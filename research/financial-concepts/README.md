@@ -242,3 +242,5 @@ CORE-R102 [actual later generation with missing reference](https://github.com/Ki
 CORE-R103 [synthetic ordered receipt observations](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R103_WALLET_RECEIPT_ORDINAL_SEQUENCE_2026-12-30.md): reversed/duplicate ordinals hold zero reads even exact other evidence; no actual event finality or funds.
 
 CORE-R104 [actual same-count gap/event substitution](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R104_WALLET_RECEIPT_SEQUENCE_COVERAGE_ADVERSE_2026-12-30.md): two records with ordinal gap or substituted event still hold zero reads, no raw event or authority.
+
+CORE-R105 [independent synthetic sequence content](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R105_WALLET_RECEIPT_SEQUENCE_CONTENT_2026-12-30.md): absent unavailable/altered hold, separate ordered scope preserved; no actual receipt authority.
