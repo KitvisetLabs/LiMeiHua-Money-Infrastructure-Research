@@ -8,6 +8,13 @@ MESSAGES={
 "en":{"fixture":"Test evidence only. Nothing was transferred.","review":"Not confirmed. Review the test evidence.","unknown":"Status unavailable. No action taken."},
 "th":{"fixture":"เป็นหลักฐานทดสอบเท่านั้น ไม่มีการโอนใด ๆ","review":"ยังไม่ยืนยัน โปรดตรวจสอบหลักฐานทดสอบ","unknown":"ไม่ทราบสถานะ ยังไม่มีการดำเนินการ"}}
 REVIEW={"unverified","evidence-unavailable","provider-unavailable","scope-mismatch","context-mismatch","fixture-pending","fixture-reorged","unknown-review","pending-review","consent-required","no-consent","duplicate","explicit-demo-only","adapter-unavailable","conflicting-history","fixture-period-already-observed"}
+def resolve_locale(raw):
+    """Small offline catalog with explicit known locale aliases; no universal language claim."""
+    aliases={"th":"th","th-th":"th","en":"en","en-us":"en","en-gb":"en"}
+    if not isinstance(raw,str):return "en",True
+    locale=aliases.get(raw.lower())
+    return (locale,False) if locale else ("en",True)
+
 def render(lane,state,device_language,manual_language=None):
     if not isinstance(lane,str) or lane not in POSITIVE or not isinstance(state,str):
         kind="unknown"
@@ -18,8 +25,8 @@ def render(lane,state,device_language,manual_language=None):
     else:
         kind="unknown"
     raw=manual_language if manual_language is not None else device_language
-    locale=raw if isinstance(raw,str) and raw in MESSAGES else "en"
-    return {"category":kind,"locale":locale,"fallback":raw!=locale,
+    locale,fallback=resolve_locale(raw)
+    return {"category":kind,"locale":locale,"fallback":fallback,
             "message":MESSAGES[locale][kind],"can_exit":True,"can_retry":False,
             "actual_authorized":False,"translation_reviewed":False}
 

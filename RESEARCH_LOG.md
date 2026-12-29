@@ -194,3 +194,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 [CORE-R34 bilingual distinct fixture detail and generic no-retry review, six local tests, no actual payments/identity.](research/financial-concepts/CORE_R34_CLAIM_DETAIL_NEUTRAL_UI_2026-12-29.md)
 
 [CORE-R35 rejects impossible scope-state combinations, six local tests, owner corpus exact hierarchy; no live identity/funds.](research/financial-concepts/CORE_R35_SCOPE_STATE_CONTRADICTION_CORPUS_2026-12-29.md)
+
+[CORE-R36 actual offline locale aliases and fallback, six tests; not universal translations, no funds/identity.](research/financial-concepts/CORE_R36_OFFLINE_LOCALE_ALIAS_PORTABILITY_2026-12-29.md)
