@@ -153,3 +153,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 2026-12-29 [R65 bound synthetic revocation digest](../../financial-concepts/CORE_R65_WALLET_BOUND_REVOCATION_DIGEST_2026-12-29.md); byte equality only, no external authority.
 
 2026-12-29 [R66 independent monotone clock evidence](../../financial-concepts/CORE_R66_WALLET_MONOTONIC_CLOCK_EVIDENCE_2026-12-29.md); missing/rollback holds, synthetic only.
+
+2026-12-29 [R67 ordinal clock coverage](../../financial-concepts/CORE_R67_WALLET_CLOCK_ORDINAL_COVERAGE_2026-12-29.md); complete ordinals not complete trusted content.
