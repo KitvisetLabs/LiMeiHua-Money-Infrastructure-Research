@@ -81,3 +81,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R29 reconciler schema and rows under one owned snapshot; caller transaction preserved; four local tests and one WAL file CI test. No actual identity or money.](../../financial-concepts/CORE_R29_READ_SNAPSHOT_CONDITION_2026-12-29.md)
 
 [CORE-R30: bilingual provisional caller observation instead of confirmed snapshot; five local tests, no live identity or money.](../../financial-concepts/CORE_R30_PROVISIONAL_CALLER_EVIDENCE_2026-12-29.md)
+
+[CORE-R31 scope-aware claim status adapter for nine-lane offline renderer; six local negative/synthetic tests, no actual identity/funds.](../../financial-concepts/CORE_R31_CLAIM_STATUS_ADAPTER_2026-12-29.md)
