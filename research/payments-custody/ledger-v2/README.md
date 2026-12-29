@@ -171,3 +171,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 2026-12-29 [R74 neutral reopened file anchor](../../financial-concepts/CORE_R74_WALLET_FILE_REOPEN_NEUTRAL_ANCHOR_2026-12-29.md); mismatched or missing expectation holds.
 
 2026-12-29 [R75 distinct synthetic anchor file](../../financial-concepts/CORE_R75_WALLET_DUAL_FILE_ANCHOR_SCOPE_2026-12-29.md); same-file alias and joint rollback hold.
+
+2026-12-29 [R76 synthetic origin scope](../../financial-concepts/CORE_R76_WALLET_ORIGIN_SCOPE_GATE_2026-12-29.md); distinct files not independent provenance.
