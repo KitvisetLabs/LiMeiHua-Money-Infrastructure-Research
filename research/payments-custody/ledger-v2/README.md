@@ -159,3 +159,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 2026-12-29 [R68 clock content digest](../../financial-concepts/CORE_R68_WALLET_CLOCK_CONTENT_DIGEST_2026-12-29.md); mutation and unknown held, no authority.
 
 2026-12-29 [R69 independent synthetic current state](../../financial-concepts/CORE_R69_WALLET_INDEPENDENT_CURRENT_STATE_2026-12-29.md); old matching bytes insufficient, no authority.
+
+2026-12-29 [R70 independent snapshot reopened](../../financial-concepts/CORE_R70_WALLET_CURRENT_SNAPSHOT_REOPEN_2026-12-29.md); in-memory SQLite serialization, synthetic only.
