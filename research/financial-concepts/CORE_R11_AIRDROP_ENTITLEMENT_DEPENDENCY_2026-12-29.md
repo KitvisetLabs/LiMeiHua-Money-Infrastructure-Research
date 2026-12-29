@@ -11,3 +11,6 @@
 python3 -m unittest discover -s research/financial-concepts/core-r04 -p 'test_airdrop_claim_fixture.py' -v
 ```
 7/7 local stdin-equivalent tests passed, CI discovery existing. Nine lane handoff: 01 token/R08 stages synthetic; 02 plugin/R09 access synthetic; 03 bridge/R10 scope synthetic; 04 prior gateway marker; 05 directly tested entitlement conditions; 06 wallet actual recovery not established; 07/08 real WorldApp proof, privacy and actual funding remain blocked; 09 node controlled settlement proof/regtest pending. Keep explicit baseline/conditions/falsifier/revision/non-harm, exact source rights and evidence independently per lane.
+
+## R11B continuation
+[Reservation/marker separation](CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) tests rollback, durable duplicate and missing marker negative; no actual delivery. Next independent receipt and scope review.

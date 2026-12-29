@@ -143,3 +143,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## 16:10 ICT R11
 [Airdrop entitlement condition tests](research/financial-concepts/CORE_R11_AIRDROP_ENTITLEMENT_DEPENDENCY_2026-12-29.md) 7/7 local, original claim handler read pinned. Remove signature-presence/mock-hash assumption, retain expiry/consent/unverified/duplicate, no actual financial or identity operation.
+
+## Second 16:10 packet R11B
+[Synthetic reservation/pending delivery marker stress](research/financial-concepts/CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) 7 local pass + one file-only reopen, rollback, duplicate and missing marker detected. No actual signature, identity or delivery.

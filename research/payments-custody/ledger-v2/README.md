@@ -40,3 +40,6 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 
 ## 15:40 related standalone merchant reference
 [CORE-R07B](../../financial-concepts/CORE_R07B_GATEWAY_ATOMIC_MARKERS_2026-12-29.md) adds synthetic atomic marker tests, explicitly not integrated into this journal and no monetary posting. Next independent contract mapping.
+
+## Related ORIG-05 research
+[CORE-R11B](../../financial-concepts/CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) standalone synthetic reservation/pending marker atomicity, no monetary postings or actual ledger integration.

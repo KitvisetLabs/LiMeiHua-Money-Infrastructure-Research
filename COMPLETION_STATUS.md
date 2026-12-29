@@ -94,3 +94,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R10](research/financial-concepts/CORE_R10_BRIDGE_DEPENDENCY_FIXTURE_2026-12-29.md) offline synthetic proof-context fixture only. Actual chain, security, contract, provider and release gates unchanged.
 
 [CORE-R11](research/financial-concepts/CORE_R11_AIRDROP_ENTITLEMENT_DEPENDENCY_2026-12-29.md) offline reservation fixture only, no signature/provider or actual delivery validation.
+
+[CORE-R11B](research/financial-concepts/CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) local synthetic reservation/marker atomicity, not actual delivery or production security.
