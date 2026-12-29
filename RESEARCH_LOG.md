@@ -258,3 +258,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 2026-12-29 [R66 independent monotone clock evidence](research/financial-concepts/CORE_R66_WALLET_MONOTONIC_CLOCK_EVIDENCE_2026-12-29.md); missing/rollback holds, synthetic only.
 
 2026-12-29 [R67 ordinal clock coverage](research/financial-concepts/CORE_R67_WALLET_CLOCK_ORDINAL_COVERAGE_2026-12-29.md); complete ordinals not complete trusted content.
+
+2026-12-29 [R68 clock content digest](research/financial-concepts/CORE_R68_WALLET_CLOCK_CONTENT_DIGEST_2026-12-29.md); mutation and unknown held, no authority.
