@@ -145,3 +145,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 2026-12-29 CORE-R61 [neutral synthetic freshness status](../../financial-concepts/CORE_R61_WALLET_FRESHNESS_NEUTRAL_PANEL_2026-12-29.md), never authority.
 
 2026-12-29 [R62 independent checkpoint manifest](../../financial-concepts/CORE_R62_WALLET_CHECKPOINT_MANIFEST_2026-12-29.md); coordinated rollback and wrong commitment controls; synthetic only.
+
+2026-12-29 [R63 exact checkpoint digest](../../financial-concepts/CORE_R63_WALLET_CHECKPOINT_CANONICAL_DIGEST_2026-12-29.md); canonical bytes and freshness independent, synthetic only.
