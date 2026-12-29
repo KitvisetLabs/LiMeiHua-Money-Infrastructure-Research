@@ -18,6 +18,17 @@ MESSAGES={
 "legacy-context":"บันทึกสิทธิ์ทดสอบรุ่นเก่าต้องตรวจสอบ ยังไม่มีการส่งเงิน",
 "invalid-context":"ข้อมูลอ้างอิงสิทธิ์ทดสอบไม่ถูกต้อง"}}
 
+def _snapshot_rows(db,campaign,period,subject,proof):
+    """Own only an explicitly opened read transaction; preserve caller's transaction."""
+    owned=not db.in_transaction
+    if owned:db.execute("BEGIN")
+    try:
+        if not schema_valid(db,2):return None
+        return db.execute("""SELECT campaign,period,subject,proof,context_version FROM fixture_claims
+         WHERE (campaign=? AND period=? AND subject=?) OR proof=?""",(campaign,period,subject,proof)).fetchall()
+    finally:
+        if owned:db.rollback()
+
 def reconcile(db,*,campaign,period,subject,proof,language):
     locale=language if isinstance(language,str) and language in MESSAGES else "en"
     def result(state):
@@ -27,9 +38,8 @@ def reconcile(db,*,campaign,period,subject,proof,language):
       (campaign,"campaign-fixture-"),(subject,"subject-fixture-"),(proof,"proof-fixture-"))):
         return result("invalid-context")
     try:
-        if not schema_valid(db,2):return result("unavailable")
-        rows=db.execute("""SELECT campaign,period,subject,proof,context_version FROM fixture_claims
-         WHERE (campaign=? AND period=? AND subject=?) OR proof=?""",(campaign,period,subject,proof)).fetchall()
+        rows=_snapshot_rows(db,campaign,period,subject,proof)
+        if rows is None:return result("unavailable")
     except sqlite3.Error:return result("unavailable")
     if any(row[4] not in ("v1","v2") for row in rows):return result("unavailable")
     if (campaign,period,subject,proof,"v1") in rows:return result("legacy-context")

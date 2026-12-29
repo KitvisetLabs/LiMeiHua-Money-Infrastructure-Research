@@ -180,3 +180,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 [CORE-R27: acquire migration transaction before schema validation; five local tests including rejected entry preserving caller transaction. No actual funds or identity.](research/financial-concepts/CORE_R27_MIGRATION_LOCK_ORDER_2026-12-29.md)
 
 [CORE-R28: actual two-connection synthetic migration DDL contention, two local shared-memory tests and two file WAL CI tests; no real money or identity.](research/financial-concepts/CORE_R28_MIGRATION_CONTENTION_PROBE_2026-12-29.md)
+
+[CORE-R29 reconciler schema and rows under one owned snapshot; caller transaction preserved; four local tests and one WAL file CI test. No actual identity or money.](research/financial-concepts/CORE_R29_READ_SNAPSHOT_CONDITION_2026-12-29.md)
