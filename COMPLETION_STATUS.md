@@ -132,3 +132,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R28: actual two-connection synthetic migration DDL contention, two local shared-memory tests and two file WAL CI tests; no real money or identity.](research/financial-concepts/CORE_R28_MIGRATION_CONTENTION_PROBE_2026-12-29.md)
 
 [CORE-R29 reconciler schema and rows under one owned snapshot; caller transaction preserved; four local tests and one WAL file CI test. No actual identity or money.](research/financial-concepts/CORE_R29_READ_SNAPSHOT_CONDITION_2026-12-29.md)
+
+[CORE-R30: bilingual provisional caller observation instead of confirmed snapshot; five local tests, no live identity or money.](research/financial-concepts/CORE_R30_PROVISIONAL_CALLER_EVIDENCE_2026-12-29.md)

@@ -14,7 +14,7 @@ class SnapshotConditionTests(unittest.TestCase):
         self.assertEqual(reconcile(db,**PARAMS)["state"],"not-observed");self.assertFalse(db.in_transaction)
     def test_caller_uncommitted_preserved(self):
         db=sqlite3.connect(":memory:");self.addCleanup(db.close);self.setup_db(db);self.insert(db)
-        self.assertEqual(reconcile(db,**PARAMS)["state"],"observed-fixture");self.assertTrue(db.in_transaction)
+        self.assertEqual(reconcile(db,**PARAMS)["state"],"provisional-fixture");self.assertTrue(db.in_transaction)
         db.rollback();self.assertEqual(reconcile(db,**PARAMS)["state"],"not-observed")
     def test_query_only(self):
         db=sqlite3.connect(":memory:");self.addCleanup(db.close);self.setup_db(db)

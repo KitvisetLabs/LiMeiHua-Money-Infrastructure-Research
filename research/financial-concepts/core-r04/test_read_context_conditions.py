@@ -10,7 +10,7 @@ class ReadConditionsTests(unittest.TestCase):
     def test_legacy(self):
         r=self.query(language="th");self.assertEqual(r["state"],"legacy-context");self.assertFalse(r["retry_authorized"]);self.assertFalse(r["identity_verified"])
     def test_current(self):
-        self.db.execute("UPDATE fixture_claims SET context_version='v2'");self.assertEqual(self.query()["state"],"observed-fixture")
+        self.db.execute("UPDATE fixture_claims SET context_version='v2'");self.db.commit();self.assertEqual(self.query()["state"],"observed-fixture")
     def test_unknown(self):
         self.db.execute("UPDATE fixture_claims SET context_version='v3'");self.assertEqual(self.query()["state"],"unavailable")
     def test_malformed_schema(self):
