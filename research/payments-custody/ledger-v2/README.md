@@ -249,3 +249,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R113 actual local paired V2 snapshot](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R113_WALLET_V2_LOCAL_PAIRED_SNAPSHOT_2026-12-30.md): one query same generated DB, mixed/duplicate holds; no external origin or authority.
 
 - [R114 actual local V2 commit/recovery](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R114_WALLET_V2_LOCAL_COMMIT_RECOVERY_2026-12-30.md): uncommitted rollback stays hold after committed mixed state; committed restoration local match only, both stale hold.
+
+- [R115 exact local paired V2 content](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R115_WALLET_V2_PAIRED_CONTENT_SCOPE_2026-12-30.md): same gen/tick wrong version, scope or marker fails; local benchmark only.
