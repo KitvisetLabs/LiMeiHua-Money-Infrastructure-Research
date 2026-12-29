@@ -324,3 +324,5 @@ CORE-R97 [actual stale receipt generation](https://github.com/KitvisetLabs/LiMei
 CORE-R98 [independent synthetic receipt phase bytes](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R98_WALLET_RECEIPT_PHASE_CONTENT_2026-12-29.md): exact observed phase and independent matching generation required; actual wrong phase/generation zero reads, no actual finality or authority.
 
 CORE-R99 [repeated same-generation scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R99_WALLET_REPEATED_OBSERVATION_FRESHNESS_SCOPE_2026-12-29.md): repeated sequential fixture review is not fresh generation; actual fresh request hold zero reads, no authority.
+
+CORE-R100 [actual later generation vs old reference](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R100_WALLET_REPEATED_REFERENCE_LATER_GENERATION_2026-12-29.md): both files update generation4 yet old pinned review holds; no actual authority.
