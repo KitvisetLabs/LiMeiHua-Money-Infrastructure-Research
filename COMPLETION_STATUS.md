@@ -154,3 +154,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R39 period syntax and matched stored-row boundary; six tests, no real identity/funds.](research/financial-concepts/CORE_R39_PERIOD_AND_STORED_ROW_SHAPE_2026-12-29.md)
 
 [CORE-R40 bounded aggregate read-only synthetic claim store audit; six local tests, no identifiers or real payments.](research/financial-concepts/CORE_R40_BOUNDED_STORE_INTEGRITY_AUDIT_2026-12-29.md)
+
+[CORE-R41 explicit empty fixture store vs reviewed caller state, three local tests and one WAL file CI, no real IDs/funds.](research/financial-concepts/CORE_R41_EMPTY_STORE_SNAPSHOT_CONDITION_2026-12-29.md)

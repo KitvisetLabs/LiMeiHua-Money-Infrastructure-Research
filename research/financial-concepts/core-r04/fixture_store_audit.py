@@ -17,7 +17,7 @@ def audit_fixture_store(db,*,max_rows=1000):
             truncated=len(rows)>max_rows;rows=rows[:max_rows]
             bad=sum(not fixture_claim_keys(r[0],r[2],r[3]) or not fixture_period_key(r[1]) or r[4] not in ("v1","v2") for r in rows)
             legacy=sum(r[4]=="v1" for r in rows)
-            state="incomplete" if truncated else "review" if bad or legacy or not owned else "fixture-shape-consistent"
+            state="incomplete" if truncated else "review" if bad or legacy or not owned else "fixture-shape-consistent" if rows else "empty-fixture-store"
             return report(state,scope,len(rows),bad,legacy)
         finally:
             if owned:db.rollback()
