@@ -120,3 +120,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R22 airdrop WAL snapshot](research/financial-concepts/CORE_R22_AIRDROP_WAL_SNAPSHOT_PROBE_2026-12-29.md) three local tests and two CI file-only probes; no actual transfer or retry authority.
 
 [CORE-R23 synthetic process exit](research/financial-concepts/CORE_R23_AIRDROP_PROCESS_EXIT_PROBE_2026-12-29.md) two local tests and two CI-only subprocess probes, no actual delivery or retry.
+
+[CORE-R24 merchant process exit](research/financial-concepts/CORE_R24_MERCHANT_PROCESS_EXIT_PROBE_2026-12-29.md) two local tests and two file CI probes; no actual payment/webhook or retry.

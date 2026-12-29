@@ -80,3 +80,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R22](CORE_R22_AIRDROP_WAL_SNAPSHOT_PROBE_2026-12-29.md) — airdrop old snapshot versus committed fixture state.
 
 - [CORE-R23](CORE_R23_AIRDROP_PROCESS_EXIT_PROBE_2026-12-29.md) — synthetic airdrop process before/after commit.
+
+- [CORE-R24](CORE_R24_MERCHANT_PROCESS_EXIT_PROBE_2026-12-29.md) — isolated merchant fixture interruption.
