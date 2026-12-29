@@ -26,11 +26,11 @@ class GatewayJournal:
             self.db.rollback()
             raise
     def summary(self):
-        accepted=self.db.execute("SELECT count(*) FROM fixture_gateway").fetchone()[0]
-        pending=self.db.execute("SELECT count(*) FROM fixture_outbox").fetchone()[0]
-        missing=self.db.execute("""SELECT count(*) FROM fixture_gateway g LEFT JOIN fixture_outbox o
-                           ON g.event=o.event WHERE o.event IS NULL""").fetchone()[0]
-        orphan=self.db.execute("""SELECT count(*) FROM fixture_outbox o LEFT JOIN fixture_gateway g
-                           ON g.event=o.event WHERE g.event IS NULL""").fetchone()[0]
-        return {"accepted":accepted,"pending":pending,"missing":missing,"orphan":orphan,
+        accepted,pending,missing,orphan,invalid=self.db.execute("""SELECT
+            (SELECT count(*) FROM fixture_gateway),
+            (SELECT count(*) FROM fixture_outbox),
+            (SELECT count(*) FROM fixture_gateway g LEFT JOIN fixture_outbox o ON g.event=o.event WHERE o.event IS NULL),
+            (SELECT count(*) FROM fixture_outbox o LEFT JOIN fixture_gateway g ON o.event=g.event WHERE g.event IS NULL),
+            (SELECT count(*) FROM fixture_outbox WHERE marker!='synthetic-pending')""").fetchone()
+        return {"accepted":accepted,"pending":pending,"missing":missing,"orphan":orphan,"invalid_marker":invalid,
                 "actual_payment_verified":False,"actual_webhook_sent":False}

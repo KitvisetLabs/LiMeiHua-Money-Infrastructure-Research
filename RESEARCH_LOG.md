@@ -160,3 +160,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 [CORE-R17 malformed fixture revision](research/financial-concepts/CORE_R17_MALFORMED_FIXTURE_REVISION_2026-12-29.md) actual ORIG06–09 shape guards, six local regressions, no real identity/funds or security claims.
 
 [CORE-R18 fixture key scope revision](research/financial-concepts/CORE_R18_FIXTURE_KEY_SCOPE_REVISION_2026-12-29.md) seven tests, actual bridge/gateway/airdrop shape and key guard; no real financial operation.
+
+[CORE-R19 synthetic marker reader](research/financial-concepts/CORE_R19_MARKER_READ_CONSISTENCY_2026-12-29.md) six local tests for one-statement view and wrong marker, no actual delivery/payment.

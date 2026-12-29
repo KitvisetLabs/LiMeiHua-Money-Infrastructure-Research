@@ -22,11 +22,11 @@ class ReservationStore:
         except BaseException:
             self.db.rollback();raise
     def state(self):
-        reserved=self.db.execute("SELECT count(*) FROM fixture_reservations").fetchone()[0]
-        pending=self.db.execute("SELECT count(*) FROM fixture_pending_delivery").fetchone()[0]
-        missing=self.db.execute("""SELECT count(*) FROM fixture_reservations r LEFT JOIN fixture_pending_delivery p
-                                 ON r.proof=p.proof WHERE p.proof IS NULL""").fetchone()[0]
-        orphan=self.db.execute("""SELECT count(*) FROM fixture_pending_delivery p LEFT JOIN fixture_reservations r
-                                 ON p.proof=r.proof WHERE r.proof IS NULL""").fetchone()[0]
-        return {"reserved":reserved,"pending":pending,"missing":missing,"orphan":orphan,
+        reserved,pending,missing,orphan,invalid=self.db.execute("""SELECT
+            (SELECT count(*) FROM fixture_reservations),
+            (SELECT count(*) FROM fixture_pending_delivery),
+            (SELECT count(*) FROM fixture_reservations r LEFT JOIN fixture_pending_delivery p ON r.proof=p.proof WHERE p.proof IS NULL),
+            (SELECT count(*) FROM fixture_pending_delivery p LEFT JOIN fixture_reservations r ON p.proof=r.proof WHERE r.proof IS NULL),
+            (SELECT count(*) FROM fixture_pending_delivery WHERE marker!='synthetic-pending')""").fetchone()
+        return {"reserved":reserved,"pending":pending,"missing":missing,"orphan":orphan,"invalid_marker":invalid,
                 "actual_signature_verified":False,"actual_delivery_verified":False,"actual_distribution_authorized":False}

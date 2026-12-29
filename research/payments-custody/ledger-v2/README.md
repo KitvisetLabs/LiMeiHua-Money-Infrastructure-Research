@@ -57,3 +57,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R17](../../financial-concepts/CORE_R17_MALFORMED_FIXTURE_REVISION_2026-12-29.md) fixture boundary correction, not actual ledger migration.
 
 [CORE-R18](../../financial-concepts/CORE_R18_FIXTURE_KEY_SCOPE_REVISION_2026-12-29.md) synthetic key scope revision, no actual posting.
+
+[CORE-R19](../../financial-concepts/CORE_R19_MARKER_READ_CONSISTENCY_2026-12-29.md) standalone marker readers, not actual ledger integration.
