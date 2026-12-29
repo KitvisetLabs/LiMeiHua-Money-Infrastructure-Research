@@ -150,3 +150,5 @@ Research first; implement in modular components; verify in local simulation, tes
 2026-12-29 CORE-R57 [fixed synthetic candidate commitment](CORE_R57_WALLET_CANDIDATE_COMMITMENT_2026-12-29.md), no authority.
 
 2026-12-29 CORE-R58 [versioned synthetic dual commitments](CORE_R58_WALLET_VERSIONED_COMMITMENTS_2026-12-29.md), review-only.
+
+2026-12-29 CORE-R59 [neutral versioned receipt panel](CORE_R59_WALLET_VERSIONED_NEUTRAL_PANEL_2026-12-29.md), no authorization.
