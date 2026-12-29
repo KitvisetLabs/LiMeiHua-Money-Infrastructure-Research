@@ -95,3 +95,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R36 actual offline locale aliases and fallback, six tests; not universal translations, no funds/identity.](../../financial-concepts/CORE_R36_OFFLINE_LOCALE_ALIAS_PORTABILITY_2026-12-29.md)
 
 [CORE-R37 shared explicit locale resolver across three offline views, six local tests; not all languages or actual payments.](../../financial-concepts/CORE_R37_SHARED_LOCALE_CATALOG_2026-12-29.md)
+
+[CORE-R38 shared synthetic key grammar for reserve/read; six local tests, no actual identities or funds.](../../financial-concepts/CORE_R38_SYNTHETIC_CLAIM_KEY_BOUNDARIES_2026-12-29.md)

@@ -1,5 +1,6 @@
 """Read-only synthetic reconciliation after uncertain storage outcome; no retry or transfer."""
 import sqlite3
+from fixture_claim_keys import fixture_claim_keys
 from locale_catalog import resolve_locale
 from migration_period import schema_valid
 
@@ -38,8 +39,7 @@ def reconcile(db,*,campaign,period,subject,proof,language):
     def result(state):
         return {"state":state,"message":MESSAGES[locale][state],"locale":locale,"fallback":fallback,
                 "evidence_scope":scope,"retry_authorized":False,"real_transfer":False,"identity_verified":False,"can_exit":True}
-    if not isinstance(period,str) or not period or not all(isinstance(v,str) and v.startswith(p) for v,p in (
-      (campaign,"campaign-fixture-"),(subject,"subject-fixture-"),(proof,"proof-fixture-"))):
+    if not isinstance(period,str) or not period or not fixture_claim_keys(campaign,subject,proof):
         return result("invalid-context")
     try:
         scope="caller-transaction" if db.in_transaction else "owned-read-snapshot"

@@ -1,6 +1,7 @@
 """Synthetic SQLite schema migration and cadence binding; no real proof or financial use."""
 from datetime import date,timedelta
 import sqlite3
+from fixture_claim_keys import fixture_claim_keys
 
 def create_v1(db):
     db.execute("""CREATE TABLE fixture_claims(
@@ -55,8 +56,7 @@ def reserve_v2(db,*,campaign,cadence,start,end,day,asserted_period,subject,proof
     """Only synthetic IDs; asserted period accepted iff derived from explicit calendar policy."""
     if not schema_valid(db,2):
         return "schema-unavailable"
-    if context_version!="v2" or not all(isinstance(x,str) and x.startswith(prefix) for x,prefix in (
-      (campaign,"campaign-fixture-"),(subject,"subject-fixture-"),(proof,"proof-fixture-"))):
+    if context_version!="v2" or not fixture_claim_keys(campaign,subject,proof):
         return "unverified-context"
     try:period=derive_period(cadence,start,end,day)
     except ValueError:return "outside-window-or-policy"
