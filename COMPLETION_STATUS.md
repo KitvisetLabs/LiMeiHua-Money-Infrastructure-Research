@@ -170,3 +170,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 CORE-R47 [main fixture schema scope](research/financial-concepts/CORE_R47_MAIN_SCHEMA_BINDING_2026-12-29.md), synthetic only.
 
 2026-12-29 CORE-R48 [offline cross-project review evidence](research/financial-concepts/CORE_R48_CROSS_EVIDENCE_REVIEW_2026-12-29.md), no authorization.
+
+2026-12-29 CORE-R49 [cross-evidence source role scope](research/financial-concepts/CORE_R49_CROSS_EVIDENCE_ROLE_SCOPE_2026-12-29.md), review only.
