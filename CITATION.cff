@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this original owner-led research workspace and the exact commit used. Cite upstream snapshots and third-party authors separately under their original terms."
+authors:
+  - given-names: Kanutsanan
+    family-names: Pongpanna
+title: "LiMeiHua Money Infrastructure Research: original owner-led research workspace"
+repository-code: https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research
+type: software

@@ -273,3 +273,7 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 2026-12-29 [R78 captured origin read consistency](research/financial-concepts/CORE_R78_WALLET_CAPTURED_ORIGIN_READ_SCOPE_2026-12-29.md); no repeated downstream read, not atomic.
 
 2026-12-29 [R79 equal-content path replacement control](research/financial-concepts/CORE_R79_WALLET_PATH_REPLACEMENT_CONTROL_2026-12-29.md); observed identity change and empty anchor hold.
+
+## Citation and reuse
+
+Use [CITATION.cff](CITATION.cff) for original owner-led workspace research/software, with exact commit SHA. This does not assign authorship or rights of upstream snapshots, external sources, or subsequent independent contributors to the research owner. Cite original authors, project/edition and applicable license separately. Existing [upstream import manifest](research/repository-audits/UPSTREAM_IMPORT_MANIFEST.md) and source-specific license terms remain intact. [CFF 1.2.0 schema](https://github.com/citation-file-format/citation-file-format/blob/1.2.0/schema.json) validated locally with PyYAML and jsonschema. No release, DOI, version or date invented.
