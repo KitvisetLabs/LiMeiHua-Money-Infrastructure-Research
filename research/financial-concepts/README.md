@@ -128,3 +128,5 @@ Research first; implement in modular components; verify in local simulation, tes
 2026-12-29 CORE-R46 [hidden column and trigger condition](CORE_R46_HIDDEN_COLUMN_TRIGGER_CONDITION_2026-12-29.md), synthetic only.
 
 2026-12-29 CORE-R47 [main fixture schema scope](CORE_R47_MAIN_SCHEMA_BINDING_2026-12-29.md), synthetic only.
+
+2026-12-29 CORE-R48 [offline cross-project review evidence](CORE_R48_CROSS_EVIDENCE_REVIEW_2026-12-29.md), no authorization.
