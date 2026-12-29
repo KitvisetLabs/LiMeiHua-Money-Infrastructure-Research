@@ -241,3 +241,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 2026-12-29 [R62 independent checkpoint manifest](research/financial-concepts/CORE_R62_WALLET_CHECKPOINT_MANIFEST_2026-12-29.md); coordinated rollback and wrong commitment controls; synthetic only.
 
 2026-12-29 [R63 exact checkpoint digest](research/financial-concepts/CORE_R63_WALLET_CHECKPOINT_CANONICAL_DIGEST_2026-12-29.md); canonical bytes and freshness independent, synthetic only.
+
+2026-12-29 [R64 independent synthetic revocation witness](research/financial-concepts/CORE_R64_WALLET_REVOCATION_WITNESS_2026-12-29.md); absent, stale or revoked holds; no authority.
