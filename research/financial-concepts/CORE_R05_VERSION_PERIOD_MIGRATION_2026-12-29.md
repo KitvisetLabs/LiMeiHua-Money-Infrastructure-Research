@@ -36,3 +36,6 @@ Local stdin equivalent: 8 passed, one disk test explicitly skipped; existing CI 
 | 09 Node | Synthetic recovery pattern only; reorg/restart and regtest capability evidence pending |
 
 Next independent task: define an explicit synthetic fixture schema fingerprint and migration provenance; integrate R03/R04 period, availability, consent and R04B display through non-network test adapter after review, and simulate prefix/unknown version, duplicate and failure cases. Document input contract/source rights, empirical boundaries, all nine lane updates and exact commit. No live actions.
+
+## Next packet
+[CORE-R05B](CORE_R05B_OFFLINE_FIXTURE_FLOW_2026-12-29.md) composes period/schema, R04 fixtures and R04B draft status/consent in one offline adapter. Actual proof, trusted policy and error handling remain open.

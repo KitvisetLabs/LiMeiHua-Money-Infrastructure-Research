@@ -34,3 +34,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R04B](CORE_R04B_SYNTHETIC_STATUS_UX_2026-12-29.md) — six deterministic tests of two draft locale status views, voluntary exit and no false completion; next independent UX review.
 
 - [CORE-R05](CORE_R05_VERSION_PERIOD_MIGRATION_2026-12-29.md) — synthetic version rollback, period and replay gate, evidence boundary and nine-lane handoff.
+
+- [CORE-R05B](CORE_R05B_OFFLINE_FIXTURE_FLOW_2026-12-29.md) — offline synthetic adapter composition with nine tests, no provider/identity/payment; all nine lane blockers.
