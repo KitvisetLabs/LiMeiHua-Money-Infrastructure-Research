@@ -230,3 +230,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 2026-12-29 CORE-R52 [synthetic wallet receipt scope dedup](research/financial-concepts/CORE_R52_WALLET_RECEIPT_SCOPE_DEDUP_2026-12-29.md), review only.
 
 2026-12-29 CORE-R53 [bounded synthetic receipt chronology](research/financial-concepts/CORE_R53_WALLET_RECEIPT_CHRONOLOGY_2026-12-29.md), review-only.
+
+2026-12-29 CORE-R54 [complete and partial synthetic receipt chronology](research/financial-concepts/CORE_R54_WALLET_RECEIPT_HISTORY_COVERAGE_2026-12-29.md), review-only.
