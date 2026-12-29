@@ -225,3 +225,5 @@ CORE-R100 [actual later generation vs old reference](https://github.com/Kitviset
 CORE-R101 [synthetic observation reference availability](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R101_WALLET_OBSERVATION_REFERENCE_AVAILABILITY_2026-12-29.md): missing independent reference unavailable, mismatched hold; exact repeat not fresh authority.
 
 CORE-R102 [actual later generation with missing reference](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R102_WALLET_LATER_GENERATION_REFERENCE_ACTUAL_2026-12-29.md): gen4 files alone cannot establish new review authority; unavailable/hold distinguished.
+
+CORE-R103 [synthetic ordered receipt observations](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R103_WALLET_RECEIPT_ORDINAL_SEQUENCE_2026-12-30.md): reversed/duplicate ordinals hold zero reads even exact other evidence; no actual event finality or funds.
