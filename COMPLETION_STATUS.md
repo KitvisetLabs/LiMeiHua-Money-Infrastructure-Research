@@ -276,3 +276,5 @@ CORE-R99 [repeated same-generation scope](https://github.com/KitvisetLabs/LiMeiH
 CORE-R100 [actual later generation vs old reference](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R100_WALLET_REPEATED_REFERENCE_LATER_GENERATION_2026-12-29.md): both files update generation4 yet old pinned review holds; no actual authority.
 
 CORE-R101 [synthetic observation reference availability](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R101_WALLET_OBSERVATION_REFERENCE_AVAILABILITY_2026-12-29.md): missing independent reference unavailable, mismatched hold; exact repeat not fresh authority.
+
+CORE-R102 [actual later generation with missing reference](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R102_WALLET_LATER_GENERATION_REFERENCE_ACTUAL_2026-12-29.md): gen4 files alone cannot establish new review authority; unavailable/hold distinguished.
