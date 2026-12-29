@@ -246,3 +246,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 [R85 staged adverse public scope](research/financial-concepts/CORE_R85_WALLET_PUBLIC_ADVERSE_SCOPE_CONTROL_2026-12-29.md); simultaneous hold before reads.
 
 CORE-R86: [local synthetic purpose scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R86_WALLET_LOCAL_PURPOSE_SCOPE_2026-12-29.md) requires exact purpose/reviewer/endpoint before sequential review; neutral holds, no actual auth or concurrency. Next actual composition.
+
+CORE-R87 [actual purpose composition](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R87_WALLET_PURPOSE_ACTUAL_FIXTURE_2026-12-29.md): wrong recipient zero reads, exact purpose sequential only; no actual auth or atomicity. Next independent content binding.
