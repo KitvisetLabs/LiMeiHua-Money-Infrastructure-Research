@@ -35,3 +35,6 @@ Prior [CORE-R02 snapshot inspection](CORE_R02_REQUIREMENT_EVIDENCE_MAP_2026-12-2
 | 09 Lightning node | Synthetic journal recovery test reference; no real node | Authenticated controlled regtest capabilities, independently verified settlement, replay/restart |
 
 Next **CORE-R04:** design machine-readable synthetic provider evidence adapter contract binding expected network/environment/credential/action to a versioned period, local persistent uniqueness and reorg/delivery recovery; test wrong proof context and provider failure before any sandbox verification plan. Build locale coverage matrix with explicit reviewed/unreviewed messages and accessibility/usability plan for independently operated apps. No real identity data, funds, orders, or authorization to run live actions. Read owner scope and prior source trace before work; update source/version, tests, limitations and next tasks at commit.
+
+## Next round completed — R04
+[R04](CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) evaluates independent synthetic proof context and separate consent/unavailable states, plus nine-lane Abhidhamma crosswalk. Period clock integration, authentication, locale coverage/review and production evidence remain open.

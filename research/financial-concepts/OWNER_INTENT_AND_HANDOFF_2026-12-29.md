@@ -53,3 +53,6 @@ The next contributor must select a bounded task, cite source version/page and in
 
 ## R03 continuation
 [CORE-R03](CORE_R03_SYNTHETIC_ELIGIBILITY_LOCALE_2026-12-29.md) advances synthetic period-scoped entitlement and draft language fallback, compares vendor-described IDKit verification/uniqueness semantics, and reports nine-component evidence and blockers. No live identity or financial operation. [LEDGER-R03 recovery](../payments-custody/ledger-v2/RECOVERY_R03_2026-12-29.md) adds controlled synthetic process interruption and redelivery tests as enabling research.
+
+## 15:10 ICT owner direction — all-lane Abhidhamma integration
+[CORE-R04](CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) distinguishes canonical doctrine, investigator interpretation and independent domain evidence; all nine original components have ethical/dependency questions and falsifiers. No mandatory belief, spiritual ranking or causal claims. Next period/version migration and proof evidence contract with offline negatives; cite primary texts and actual component evidence in each future round.

@@ -55,3 +55,6 @@ P0 synthetic journal [R02](../payments-custody/ledger-v2/README.md) adds atomic 
 
 ## R03 research update
 [CORE-R03](../financial-concepts/CORE_R03_SYNTHETIC_ELIGIBILITY_LOCALE_2026-12-29.md) synthetic period-scoped reservation and locale fallback tests; provider proof and real UBI remain open. [LEDGER-R03](../payments-custody/ledger-v2/RECOVERY_R03_2026-12-29.md) controlled process probes and synthetic receiver idempotency; actual distributed delivery, migration and evidence validation still gated. See nine-component grid for other blockers.
+
+## CORE-R04
+[Abhidhamma-informed questions and context-gate tests](../financial-concepts/CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md). Use explicit separate consent and provider-unavailable/nonverified states. P0 next offline period/version migration and replay tests; actual provider proof, sandbox and release remain gated. All nine deliverables retained.

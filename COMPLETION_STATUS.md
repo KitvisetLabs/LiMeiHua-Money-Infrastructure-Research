@@ -67,3 +67,6 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 
 ## Update — R03: recovery/eligibility/localization research
 [CORE-R03](research/financial-concepts/CORE_R03_SYNTHETIC_ELIGIBILITY_LOCALE_2026-12-29.md) local 6/6 offline synthetic cases; no real identity or deployed UX. [LEDGER-R03](research/payments-custody/ledger-v2/RECOVERY_R03_2026-12-29.md) local one receiver test passed, two file process tests skipped in read-only local environment and run by CI. R02 CI 52476646709 passed. No change to legal/security/application integration or release gates.
+
+## 15:10 ICT CORE-R04
+[Source-grounded nine-lane Abhidhamma lens and synthetic context gate](research/financial-concepts/CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) — 9 local pass/1 file-only skip. It does not authenticate proof or establish real identity, funds, causality or release readiness. All existing technical and safety gates intact.

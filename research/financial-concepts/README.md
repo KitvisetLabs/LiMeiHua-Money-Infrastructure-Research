@@ -28,3 +28,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [LMH-CORE-R02](CORE_R02_REQUIREMENT_EVIDENCE_MAP_2026-12-29.md) — actual pinned source-to-test trace for all nine original components; unverified aspects and next acceptance experiments.
 
 - [CORE-R03](CORE_R03_SYNTHETIC_ELIGIBILITY_LOCALE_2026-12-29.md) — bounded synthetic entitlement and draft locale tests; current official IDKit documentation summarized, nine-component lane status and next acceptance tasks.
+
+- [CORE-R04](CORE_R04_ABHIDHAMMA_EVIDENCE_BOUNDARIES_2026-12-29.md) — source-cited Abhidhamma lens across nine deliverables; ten synthetic context/consent/replay methods, explicitly distinct from doctrine and production proof.
