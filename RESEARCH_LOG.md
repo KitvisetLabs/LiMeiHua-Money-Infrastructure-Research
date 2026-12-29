@@ -254,3 +254,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 2026-12-29 [R64 independent synthetic revocation witness](research/financial-concepts/CORE_R64_WALLET_REVOCATION_WITNESS_2026-12-29.md); absent, stale or revoked holds; no authority.
 
 2026-12-29 [R65 bound synthetic revocation digest](research/financial-concepts/CORE_R65_WALLET_BOUND_REVOCATION_DIGEST_2026-12-29.md); byte equality only, no external authority.
+
+2026-12-29 [R66 independent monotone clock evidence](research/financial-concepts/CORE_R66_WALLET_MONOTONIC_CLOCK_EVIDENCE_2026-12-29.md); missing/rollback holds, synthetic only.
