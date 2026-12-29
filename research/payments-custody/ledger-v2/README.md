@@ -104,4 +104,6 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 
 [CORE-R41 explicit empty fixture store vs reviewed caller state, three local tests and one WAL file CI, no real IDs/funds.](../../financial-concepts/CORE_R41_EMPTY_STORE_SNAPSHOT_CONDITION_2026-12-29.md)
 
-2026-12-29 CORE-R42: [neutral store status](../../CORE_R42_NEUTRAL_STORE_STATUS_CONDITION_2026-12-29.md), offline only; contradictory states fail closed. No live payment or identity.
+2026-12-29 CORE-R42: [neutral store status](../../financial-concepts/CORE_R42_NEUTRAL_STORE_STATUS_CONDITION_2026-12-29.md), offline only; contradictory states fail closed. No live payment or identity.
+
+2026-12-29 CORE-R43 [integrated fixture aggregate status](../../financial-concepts/CORE_R43_INTEGRATED_AGGREGATE_STATUS_2026-12-29.md): actual local in-memory synthetic negative cases, no authorization.
