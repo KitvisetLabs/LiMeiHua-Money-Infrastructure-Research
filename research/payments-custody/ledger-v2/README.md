@@ -69,3 +69,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R23](../../financial-concepts/CORE_R23_AIRDROP_PROCESS_EXIT_PROBE_2026-12-29.md) standalone synthetic schema process exit, no actual ledger posting.
 
 [CORE-R24](../../financial-concepts/CORE_R24_MERCHANT_PROCESS_EXIT_PROBE_2026-12-29.md) standalone synthetic process test, not actual posting.
+
+[CORE-R25](../../financial-concepts/CORE_R25_SCHEMA_CONDITION_REVISION_2026-12-29.md) standalone synthetic claim-schema structural checks, not ledger integration.

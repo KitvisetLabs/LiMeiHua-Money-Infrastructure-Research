@@ -122,3 +122,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R23 synthetic process exit](research/financial-concepts/CORE_R23_AIRDROP_PROCESS_EXIT_PROBE_2026-12-29.md) two local tests and two CI-only subprocess probes, no actual delivery or retry.
 
 [CORE-R24 merchant process exit](research/financial-concepts/CORE_R24_MERCHANT_PROCESS_EXIT_PROBE_2026-12-29.md) two local tests and two file CI probes; no actual payment/webhook or retry.
+
+[CORE-R25 synthetic schema condition revision](research/financial-concepts/CORE_R25_SCHEMA_CONDITION_REVISION_2026-12-29.md) six local tests, validates shape and uniqueness before migration/write, no actual identity or funds.

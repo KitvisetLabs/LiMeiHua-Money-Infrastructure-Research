@@ -82,3 +82,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R23](CORE_R23_AIRDROP_PROCESS_EXIT_PROBE_2026-12-29.md) — synthetic airdrop process before/after commit.
 
 - [CORE-R24](CORE_R24_MERCHANT_PROCESS_EXIT_PROBE_2026-12-29.md) — isolated merchant fixture interruption.
+
+- [CORE-R25](CORE_R25_SCHEMA_CONDITION_REVISION_2026-12-29.md) — actual fictional period schema guard revision.
