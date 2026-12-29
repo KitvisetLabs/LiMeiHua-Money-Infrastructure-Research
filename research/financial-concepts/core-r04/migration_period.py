@@ -1,7 +1,7 @@
 """Synthetic SQLite schema migration and cadence binding; no real proof or financial use."""
 from datetime import date,timedelta
 import sqlite3
-from fixture_claim_keys import fixture_claim_keys
+from fixture_claim_keys import fixture_claim_keys,fixture_period_key
 
 def create_v1(db):
     db.execute("""CREATE TABLE fixture_claims(
@@ -46,7 +46,7 @@ def derive_period(cadence,start,end,day):
         raise ValueError("outside-window")
     if cadence=="once":return "once"
     if cadence=="daily":return day.isoformat()
-    if cadence=="monthly":return day.strftime("%Y-%m")
+    if cadence=="monthly":return day.isoformat()[:7]
     if cadence in ("weekly","biweekly"):
         n=7 if cadence=="weekly" else 14
         return f"{cadence}:{(start+timedelta(days=((day-start).days//n)*n)).isoformat()}"
@@ -60,7 +60,7 @@ def reserve_v2(db,*,campaign,cadence,start,end,day,asserted_period,subject,proof
         return "unverified-context"
     try:period=derive_period(cadence,start,end,day)
     except ValueError:return "outside-window-or-policy"
-    if asserted_period!=period:return "wrong-period"
+    if not fixture_period_key(asserted_period) or asserted_period!=period:return "wrong-period"
     with db:
         cur=db.execute("INSERT OR IGNORE INTO fixture_claims(campaign,period,subject,proof,context_version) VALUES(?,?,?,?,?)",
          (campaign,period,subject,proof,context_version))

@@ -1,6 +1,6 @@
 """Read-only synthetic reconciliation after uncertain storage outcome; no retry or transfer."""
 import sqlite3
-from fixture_claim_keys import fixture_claim_keys
+from fixture_claim_keys import fixture_claim_keys,fixture_period_key
 from locale_catalog import resolve_locale
 from migration_period import schema_valid
 
@@ -39,14 +39,14 @@ def reconcile(db,*,campaign,period,subject,proof,language):
     def result(state):
         return {"state":state,"message":MESSAGES[locale][state],"locale":locale,"fallback":fallback,
                 "evidence_scope":scope,"retry_authorized":False,"real_transfer":False,"identity_verified":False,"can_exit":True}
-    if not isinstance(period,str) or not period or not fixture_claim_keys(campaign,subject,proof):
+    if not fixture_period_key(period) or not fixture_claim_keys(campaign,subject,proof):
         return result("invalid-context")
     try:
         scope="caller-transaction" if db.in_transaction else "owned-read-snapshot"
         rows=_snapshot_rows(db,campaign,period,subject,proof)
         if rows is None:return result("unavailable")
     except sqlite3.Error:return result("unavailable")
-    if any(row[4] not in ("v1","v2") for row in rows):return result("unavailable")
+    if any(row[4] not in ("v1","v2") or not fixture_claim_keys(row[0],row[2],row[3]) or not fixture_period_key(row[1]) for row in rows):return result("unavailable")
     if (campaign,period,subject,proof,"v1") in rows:return result("legacy-context")
     if (campaign,period,subject,proof,"v2") in rows:return result("provisional-fixture" if scope=="caller-transaction" else "observed-fixture")
     if any(row[3]==proof for row in rows):return result("proof-conflict")

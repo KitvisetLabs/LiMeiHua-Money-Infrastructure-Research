@@ -110,3 +110,5 @@ Research first; implement in modular components; verify in local simulation, tes
 [CORE-R37 shared explicit locale resolver across three offline views, six local tests; not all languages or actual payments.](CORE_R37_SHARED_LOCALE_CATALOG_2026-12-29.md)
 
 [CORE-R38 shared synthetic key grammar for reserve/read; six local tests, no actual identities or funds.](CORE_R38_SYNTHETIC_CLAIM_KEY_BOUNDARIES_2026-12-29.md)
+
+[CORE-R39 period syntax and matched stored-row boundary; six tests, no real identity/funds.](CORE_R39_PERIOD_AND_STORED_ROW_SHAPE_2026-12-29.md)

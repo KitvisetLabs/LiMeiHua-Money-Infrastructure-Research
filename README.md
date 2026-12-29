@@ -191,3 +191,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R37 shared explicit locale resolver across three offline views, six local tests; not all languages or actual payments.](research/financial-concepts/CORE_R37_SHARED_LOCALE_CATALOG_2026-12-29.md)
 
 [CORE-R38 shared synthetic key grammar for reserve/read; six local tests, no actual identities or funds.](research/financial-concepts/CORE_R38_SYNTHETIC_CLAIM_KEY_BOUNDARIES_2026-12-29.md)
+
+[CORE-R39 period syntax and matched stored-row boundary; six tests, no real identity/funds.](research/financial-concepts/CORE_R39_PERIOD_AND_STORED_ROW_SHAPE_2026-12-29.md)
