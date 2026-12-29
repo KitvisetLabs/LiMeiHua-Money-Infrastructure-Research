@@ -1,4 +1,6 @@
-import tempfile,unittest,os
+import tempfile,unittest,os,shutil,sqlite3
+from contextlib import closing
+from wallet_receipt_current_file_fixture import read_original_fixture
 from pathlib import Path
 from unittest.mock import patch
 from wallet_receipt_current_file_fixture import write_original_fixture
@@ -29,4 +31,30 @@ class V2OriginTests(unittest.TestCase):
             self.check(self.call(None,None,b"wrong"),"hold")
             self.check(self.call(None,None),"unavailable")
             read.assert_not_called()
+    def test_distinct_actual_copy_is_not_independent_origin(self):
+        with tempfile.TemporaryDirectory() as d:
+            p,a=Path(d)/"candidate.sqlite",Path(d)/"copied.sqlite"
+            write_original_fixture(p,ROW);shutil.copyfile(p,a)
+            self.assertFalse(p.samefile(a))
+            self.assertEqual(p.read_bytes(),a.read_bytes())
+            self.check(self.call(p,a),"isolated-fixture-match")
+    def test_actual_nonatomic_recovery_never_joint(self):
+        with tempfile.TemporaryDirectory() as d:
+            p,a=Path(d)/"candidate.sqlite",Path(d)/"anchor.sqlite"
+            old=ROW[:2]+(3,18)+ROW[4:]
+            write_original_fixture(p,ROW);write_original_fixture(a,old)
+            pairs=[(read_original_fixture(p)[2],read_original_fixture(a)[2])]
+            def staged_read(path):
+                row=read_original_fixture(path)
+                if path==p:
+                    with closing(sqlite3.connect(p)) as db:
+                        db.execute("UPDATE fixture_current SET generation=3,tick=18");db.commit()
+                    pairs.append((read_original_fixture(p)[2],read_original_fixture(a)[2]))
+                    with closing(sqlite3.connect(a)) as db:
+                        db.execute("UPDATE fixture_current SET generation=4,tick=19");db.commit()
+                    pairs.append((read_original_fixture(p)[2],read_original_fixture(a)[2]))
+                return row
+            with patch("wallet_receipt_v2_benchmark.read_original_fixture",side_effect=staged_read):
+                self.check(self.call(p,a),"isolated-fixture-match")
+            self.assertEqual(pairs,[(4,3),(3,3),(3,4)])
 if __name__=="__main__":unittest.main()
