@@ -65,3 +65,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R21](../../financial-concepts/CORE_R21_INTEGRATED_MARKER_READER_PROBE_2026-12-29.md) standalone file WAL and reader test, no actual posting.
 
 [CORE-R22](../../financial-concepts/CORE_R22_AIRDROP_WAL_SNAPSHOT_PROBE_2026-12-29.md) fixture WAL snapshot tests, not ledger integration.
+
+[CORE-R23](../../financial-concepts/CORE_R23_AIRDROP_PROCESS_EXIT_PROBE_2026-12-29.md) standalone synthetic schema process exit, no actual ledger posting.
