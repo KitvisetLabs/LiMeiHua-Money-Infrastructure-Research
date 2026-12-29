@@ -29,9 +29,9 @@ class OrderedReceiptTests(unittest.TestCase):
             h=[(1,"fixture-wallet","TEST","fixture-context","fixture-old")]
             kwargs=dict(coverage="synthetic-complete",manifest_bytes=f.m,witness_bytes=f.w,clock_bytes=f.a,fixture_path=p,anchor_path=a,origin_evidence=ORIGIN,claimed_pins=_PINS,window_bytes=f.fixture(),locale="th",purpose_bytes=expected,purpose_scope=_SCOPE,requested_scope="synthetic-sequential-review",purpose_window=WINDOW,review_tick=18,receiver_context=RECEIVER,phase_bytes=PHASE,receipt_generation=GEN,observations=OBS,review_kind="synthetic-repeated-review",reference=REFERENCE)
             with patch("wallet_receipt_captured_origin.read_original_fixture") as read:
-                for seq in (SEQ[::-1],(SEQ[0],SEQ[0])):
+                for seq in (SEQ[::-1],(SEQ[0],SEQ[0]),(SEQ[0],(3,"fixture-event",3,18)),(SEQ[0],(2,"fixture-other",3,18))):
                     out=ordered_receipt_panel(R,h,2,receipt_sequence=seq,**kwargs)
-                    self.assertEqual(out["category"],"hold");read.assert_not_called()
+                    self.assertEqual(out["category"],"hold");read.assert_not_called();self.assertNotIn("fixture-other",out["message"])
             out=ordered_receipt_panel(R,h,2,receipt_sequence=SEQ,**kwargs)
             self.assertEqual(out["category"],"review");self.assertFalse(out["fresh_generation_verified"]);self.assertFalse(out["simultaneous_state_verified"]);self.assertFalse(out["real_transfer"])
 if __name__=="__main__":unittest.main()
