@@ -23,4 +23,20 @@ class V2PairedContentTests(unittest.TestCase):
     def test_wrong_content_contract(self):
         self.assertEqual(paired_content(None,content_bytes=b"wrong")["category"],"hold")
         self.assertEqual(paired_content(None)["category"],"unavailable")
+    def test_actual_committed_both_version_rollback_and_restore(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"pair.sqlite"
+            with closing(sqlite3.connect(p)) as db:
+                db.execute(SCHEMA);db.executemany("INSERT INTO fixture_pair_content VALUES (?,?,?,?,?,?)",ROWS);db.commit()
+                self.assertEqual(paired_content(p,content_bytes=PIN)["category"],"local-paired-content-match")
+                db.execute("UPDATE fixture_pair_content SET version=1,digest='fixture-content-v1'");db.commit()
+                self.assertEqual(paired_content(p,content_bytes=PIN)["category"],"hold")
+                db.execute("UPDATE fixture_pair_content SET version=2,digest='fixture-content-v2'")
+                self.assertEqual(paired_content(p,content_bytes=PIN)["category"],"hold")
+                db.rollback()
+                self.assertEqual(paired_content(p,content_bytes=PIN)["category"],"hold")
+                db.execute("UPDATE fixture_pair_content SET version=2,digest='fixture-content-v2'");db.commit()
+                out=paired_content(p,content_bytes=PIN)
+                self.assertEqual(out["category"],"local-paired-content-match")
+                self.assertTrue(all(v is False for k,v in out.items() if k not in ("category","local_paired_content_matched","local_paired_snapshot_matched")))
 if __name__=="__main__":unittest.main()
