@@ -96,3 +96,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R11](research/financial-concepts/CORE_R11_AIRDROP_ENTITLEMENT_DEPENDENCY_2026-12-29.md) offline reservation fixture only, no signature/provider or actual delivery validation.
 
 [CORE-R11B](research/financial-concepts/CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) local synthetic reservation/marker atomicity, not actual delivery or production security.
+
+[CORE-R12 wallet receipt dependency](research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) seven local synthetic tests; no real custody, receipt, balance, payment or provider.

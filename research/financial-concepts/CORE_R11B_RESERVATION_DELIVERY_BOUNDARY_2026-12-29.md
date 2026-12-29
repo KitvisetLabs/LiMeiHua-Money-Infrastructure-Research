@@ -9,4 +9,6 @@
 ```sh
 python3 -m unittest discover -s research/financial-concepts/core-r04 -p 'test_airdrop_reservation_store.py' -v
 ```
-7 local stdin-equivalent tests passed, one file-only probe skipped locally; CI discovery runs all eight. All nine lanes: 01 token history; 02 plugin fallback; 03 bridge gate; 04 gateway markers remain prior synthetic; 05 this reservation/pending separation; 06 wallet actual custody/recovery blocked; 07/08 actual WorldApp proof/consent/privacy/UBI delivery not verified; 09 node provider/chain actual proof pending. Next separately scoped synthetic delivery receipt, conflict/reconciliation and versioned entitlement checks; report negative cases and source rights, no actual distribution. 
+7 local stdin-equivalent tests passed, one file-only probe skipped locally; CI discovery runs all eight. All nine lanes: 01 token history; 02 plugin fallback; 03 bridge gate; 04 gateway markers remain prior synthetic; 05 this reservation/pending separation; 06 wallet actual custody/recovery blocked; 07/08 actual WorldApp proof/consent/privacy/UBI delivery not verified; 09 node provider/chain actual proof pending. Next separately scoped synthetic delivery receipt, conflict/reconciliation and versioned entitlement checks; report negative cases and source rights, no actual distribution.
+
+Independent follow-on lane: [CORE-R12](CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) synthetic wallet receipt classification is not an airdrop delivery receipt.

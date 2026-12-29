@@ -137,3 +137,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R11 Airdrop entitlement conditions](research/financial-concepts/CORE_R11_AIRDROP_ENTITLEMENT_DEPENDENCY_2026-12-29.md) seven fixture tests, consent/expiry/proof scope/duplicate; no actual signature or distribution.
 
 [CORE-R11B reservation/pending marker](research/financial-concepts/CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) seven local rollback/replay checks and one file-only test; no actual delivery or financial authorization.
+
+[CORE-R12 wallet receipt dependency](research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) seven local synthetic tests; no real custody, receipt, balance, payment or provider.

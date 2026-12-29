@@ -146,3 +146,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## Second 16:10 packet R11B
 [Synthetic reservation/pending delivery marker stress](research/financial-concepts/CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) 7 local pass + one file-only reopen, rollback, duplicate and missing marker detected. No actual signature, identity or delivery.
+
+[CORE-R12 wallet receipt dependency](research/financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) seven local synthetic tests; no real custody, receipt, balance, payment or provider.

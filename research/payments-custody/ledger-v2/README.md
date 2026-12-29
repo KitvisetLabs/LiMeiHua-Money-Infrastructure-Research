@@ -43,3 +43,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 
 ## Related ORIG-05 research
 [CORE-R11B](../../financial-concepts/CORE_R11B_RESERVATION_DELIVERY_BOUNDARY_2026-12-29.md) standalone synthetic reservation/pending marker atomicity, no monetary postings or actual ledger integration.
+
+[CORE-R12](../../financial-concepts/CORE_R12_WALLET_RECEIPT_DEPENDENCY_2026-12-29.md) standalone read-only fixture receipt classification, no monetary posting or actual integration.
