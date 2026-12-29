@@ -238,3 +238,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 2026-12-29 [R81 window evidence availability](research/financial-concepts/CORE_R81_WALLET_WINDOW_AVAILABILITY_GATE_2026-12-29.md); static declaration not atomicity proof.
 
 2026-12-29 [R82 window content pin](research/financial-concepts/CORE_R82_WALLET_WINDOW_CONTENT_PIN_2026-12-29.md); static scope not concurrent state proof.
+
+2026-12-29 [R83 static-window adverse result](research/financial-concepts/CORE_R83_WALLET_STATIC_WINDOW_NONATOMIC_ADVERSE_2026-12-29.md); correct pin cannot establish simultaneous state.
