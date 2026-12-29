@@ -210,3 +210,5 @@ CORE-R86: [local synthetic purpose scope](https://github.com/KitvisetLabs/LiMeiH
 CORE-R87 [actual purpose composition](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R87_WALLET_PURPOSE_ACTUAL_FIXTURE_2026-12-29.md): wrong recipient zero reads, exact purpose sequential only; no actual auth or atomicity. Next independent content binding.
 
 CORE-R88 [exact synthetic purpose content](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R88_WALLET_PURPOSE_CONTENT_PIN_2026-12-29.md): independent fixed bytes hold mismatches before review, not consent or concurrent proof. Next actual composition.
+
+CORE-R89 [actual adverse purpose composition](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R89_WALLET_PURPOSE_CONTENT_ADVERSE_2026-12-29.md): valid fixed bytes cannot override separate wrong context or simultaneous request. No actual auth or atomicity.
