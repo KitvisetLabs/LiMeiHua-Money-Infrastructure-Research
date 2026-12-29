@@ -86,3 +86,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R07B](research/financial-concepts/CORE_R07B_GATEWAY_ATOMIC_MARKERS_2026-12-29.md) synthetic two-table atomicity test only, not double-entry settlement or production validation.
 
 [CORE-R08](research/financial-concepts/CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) offline synthetic token status only; daemon, actual proof, persistence and security release gates unchanged.
+
+[CORE-R08B](research/financial-concepts/CORE_R08B_TOKEN_OBSERVATION_HISTORY_2026-12-29.md) synthetic chronology only, no actual token issuance, reorg or provider proof; original nine lane gates unchanged.

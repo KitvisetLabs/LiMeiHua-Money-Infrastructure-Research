@@ -127,3 +127,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 [CORE-R07B atomic gateway marker experiment](research/financial-concepts/CORE_R07B_GATEWAY_ATOMIC_MARKERS_2026-12-29.md) — seven local tests pass, one file-only probe; injected rollback and duplicate/outbox evidence, no real payment.
 
 [CORE-R08 token stage evidence](research/financial-concepts/CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md) eight fixture tests distinguish pending/broadcast/inclusion asserted/reorg, no actual token issuance.
+
+[CORE-R08B](research/financial-concepts/CORE_R08B_TOKEN_OBSERVATION_HISTORY_2026-12-29.md) eight offline token-history sequence tests, reorg invalidates fixture inclusion and no automatic resubmission.

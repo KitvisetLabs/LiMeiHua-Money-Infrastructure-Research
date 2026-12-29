@@ -131,3 +131,6 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 
 ## 15:50 ICT CORE-R08
 [Token stage conditionality](research/financial-concepts/CORE_R08_TOKEN_STAGE_CONDITIONS_2026-12-29.md): inspected exact owner snapshot lines, eight local tests classify pending/broadcast/inclusion asserted/reorg and rejected scope/amount/production. No actual issuance.
+
+## Second 15:50 packet R08B
+[Token fixture observation history](research/financial-concepts/CORE_R08B_TOKEN_OBSERVATION_HISTORY_2026-12-29.md) eight local tests pass; direct skip/reinclude, gaps/conflicting sequence, unavailable and reorg revoke only fixture inclusion, no actual chain or retry authorization.

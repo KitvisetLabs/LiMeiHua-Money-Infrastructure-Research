@@ -13,3 +13,6 @@ python3 -m unittest discover -s research/financial-concepts/core-r04 -p 'test_to
 8/8 local stdin-equivalent checks passed; CI discovery existing. Actual implementation claim remains blocked.
 ## All nine lane handoff
 01 token: direct original source/stage negative tests. 02 WP: simulator separation pattern relevant, actual role/daemon/locale review. 03 bridge: reorg conditionality pattern only, no bridge proof. 04 gateway: R07/B synthetic marker tests retained. 05 airdrop: no issuance/distribution; evidence-state/uniqueness pattern only. 06 wallet actual recovery pending. 07 WorldApp actual proof/privacy gated. 08 UBI R06B synthetic readback/period retained, actual consent/accessibility pending. 09 node controlled proof/settlement/replay pending. Keep all nine, document baseline→conditions→falsifier→revision→non-harm, independent evidence and rights each turn.
+
+## Next bounded packet
+[CORE-R08B](CORE_R08B_TOKEN_OBSERVATION_HISTORY_2026-12-29.md) tests sequencing and fixture reorg with explicit negative cases, no actual reorg or issuance. Next durable synthetic checkpoint.
