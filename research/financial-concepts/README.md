@@ -226,3 +226,5 @@ CORE-R94 [independent synthetic receiver context](https://github.com/KitvisetLab
 CORE-R95 [actual separate receiver adverse](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R95_WALLET_RECEIVER_CONTEXT_ACTUAL_2026-12-29.md): valid clock/purpose cannot override wrong receiver label, receipt context or generation. No actual identity or authority.
 
 CORE-R96 [separate receipt generation scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R96_WALLET_RECEIPT_GENERATION_SCOPE_2026-12-29.md): independent wallet/event/context/gen/tick mismatches hold before receiver, no actual auth/funds.
+
+CORE-R97 [actual stale receipt generation](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R97_WALLET_RECEIPT_GENERATION_ACTUAL_ADVERSE_2026-12-29.md): valid current receiver/clock cannot override old receipt generation/tick/wrong event; no actual funds or authority.
