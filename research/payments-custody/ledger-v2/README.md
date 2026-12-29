@@ -205,3 +205,5 @@ CORE-R90 [synthetic purpose review window](https://github.com/KitvisetLabs/LiMei
 CORE-R91 [actual expiry and unbound tick adverse](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R91_WALLET_PURPOSE_TICK_UNBOUND_ADVERSE_2026-12-29.md): tick19 holds, tick14 and18 review despite terminal clock18; no actual clock or authority. Next bind terminal tick.
 
 CORE-R92 [independent terminal fixture tick](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R92_WALLET_PURPOSE_TERMINAL_TICK_BINDING_2026-12-29.md): prior tick14 holds before review when expected terminal tick18 and exact clock bytes required; no actual clock/authority.
+
+CORE-R93 [actual before/after tick control](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R93_WALLET_PURPOSE_BOUND_TICK_ACTUAL_2026-12-29.md): prior tick14 review, bound tick14 hold zero reads, exact18 review; not real clock or authority.
