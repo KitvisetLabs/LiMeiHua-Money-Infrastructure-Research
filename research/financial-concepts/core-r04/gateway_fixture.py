@@ -23,8 +23,9 @@ class GatewayFixture:
         self.invoices=dict(invoices);self.evidence=dict(evidence);self.accepted={};self.events=set()
     def evaluate(self,invoice_id,event_id,*,provider_available):
         if provider_available is not True:return "evidence-unavailable"
+        if not isinstance(invoice_id,str) or not isinstance(event_id,str):return "unknown-invoice"
         invoice=self.invoices.get(invoice_id);proof=self.evidence.get(event_id)
-        if not isinstance(invoice,Invoice) or not invoice.invoice_id.startswith("invoice-fixture-") or invoice.network!="fixture-network":
+        if not isinstance(invoice,Invoice) or not isinstance(invoice.invoice_id,str) or invoice.invoice_id!=invoice_id or not invoice.invoice_id.startswith("invoice-fixture-") or invoice.network!="fixture-network":
             return "unknown-invoice"
         if not isinstance(proof,FixtureEvidence) or proof.assertion!="synthetic-asserted" or proof.event_id!=event_id or not proof.event_id.startswith("event-fixture-"):
             return "unverified"
@@ -37,4 +38,4 @@ class GatewayFixture:
         self.events.add(event_id);self.accepted[invoice_id]=event_id
         return "fixture-reconciled"
     def view(self,invoice_id):
-        return {"fixture_reconciled":invoice_id in self.accepted,"actual_payment_verified":False,"actual_webhook_sent":False}
+        return {"fixture_reconciled":isinstance(invoice_id,str) and invoice_id in self.accepted,"actual_payment_verified":False,"actual_webhook_sent":False}

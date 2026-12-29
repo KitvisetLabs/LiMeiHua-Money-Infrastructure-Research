@@ -108,3 +108,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R16 nine-lane draft bilingual view](research/financial-concepts/CORE_R16_NINE_LANE_STATUS_LOCALE_2026-12-29.md) seven local tests, manual override, neutral test labels and no action authorization.
 
 [CORE-R17 malformed fixture revision](research/financial-concepts/CORE_R17_MALFORMED_FIXTURE_REVISION_2026-12-29.md) actual ORIG06–09 shape guards, six local regressions, no real identity/funds or security claims.
+
+[CORE-R18 fixture key scope revision](research/financial-concepts/CORE_R18_FIXTURE_KEY_SCOPE_REVISION_2026-12-29.md) seven tests, actual bridge/gateway/airdrop shape and key guard; no real financial operation.

@@ -33,5 +33,5 @@ class AirdropFixture:
         self.reservations[key]=proof_id;self.used.add(proof_id)
         return "reserved-fixture"
     def view(self,campaign,recipient):
-        return {"fixture_reserved":(campaign,recipient) in self.reservations,
+        return {"fixture_reserved":all(isinstance(v,str) for v in (campaign,recipient)) and (campaign,recipient) in self.reservations,
                 "actual_signature_verified":False,"actual_distribution_authorized":False}
