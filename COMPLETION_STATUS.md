@@ -104,3 +104,5 @@ A deterministic synthetic reference and eight machine-readable journal/reconcili
 [CORE-R14 WorldApp context](research/financial-concepts/CORE_R14_WORLDAPP_CONTEXT_DEPENDENCY_2026-12-29.md) seven synthetic dependency tests, no actual identity/credential/account or wallet.
 
 [CORE-R15 conceptual UBI period fixture](research/financial-concepts/CORE_R15_UBI_PERIOD_DEPENDENCY_2026-12-29.md) seven synthetic dependency tests; no actual identity, entitlement or distribution.
+
+[CORE-R16 nine-lane draft bilingual view](research/financial-concepts/CORE_R16_NINE_LANE_STATUS_LOCALE_2026-12-29.md) seven local tests, manual override, neutral test labels and no action authorization.

@@ -64,3 +64,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R14](CORE_R14_WORLDAPP_CONTEXT_DEPENDENCY_2026-12-29.md) — ORIG-07 source and fixture context dependency.
 
 - [CORE-R15](CORE_R15_UBI_PERIOD_DEPENDENCY_2026-12-29.md) — ORIG-08 source and period dependency conditions.
+
+- [CORE-R16](CORE_R16_NINE_LANE_STATUS_LOCALE_2026-12-29.md) — nine component fixture UI status and locale boundary.
