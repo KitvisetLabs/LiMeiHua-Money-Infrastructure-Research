@@ -203,3 +203,5 @@ The controlling completion plan is [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION
 2026-12-29 CORE-R43 [integrated fixture aggregate status](research/financial-concepts/CORE_R43_INTEGRATED_AGGREGATE_STATUS_2026-12-29.md): actual local in-memory synthetic negative cases, no authorization.
 
 2026-12-29 CORE-R44 [binary key/schema condition](research/financial-concepts/CORE_R44_BINARY_COLLATION_CONDITION_2026-12-29.md): synthetic only, bounded ordering and collation, no authorization.
+
+2026-12-29 CORE-R45 [unexpected synthetic schema conditions](research/financial-concepts/CORE_R45_SCHEMA_EXTRA_CONDITION_2026-12-29.md), local only.

@@ -14,6 +14,7 @@ def schema_valid(db,version):
     """Check intended fixture-column nullability and nonpartial uniqueness, not a security boundary."""
     if version not in (1,2) or db.execute("PRAGMA user_version").fetchone()[0]!=version:
         return False
+    if db.execute("SELECT 1 FROM sqlite_temp_master WHERE name=? COLLATE NOCASE",("fixture_claims",)).fetchone():return False
     expected=["campaign","period","subject","proof"]+(["context_version"] if version==2 else [])
     cols=db.execute("PRAGMA table_info(fixture_claims)").fetchall()
     if [r[1] for r in cols]!=expected or any(r[2].upper()!="TEXT" or r[3]!=1 for r in cols):
@@ -22,11 +23,12 @@ def schema_valid(db,version):
         return False
     unique=[]
     for idx in db.execute("PRAGMA index_list(fixture_claims)").fetchall():
-        if idx[2] and not idx[4]:
+        if idx[2]:
+            if idx[4]:return False
             fields=db.execute("SELECT name,coll FROM pragma_index_xinfo(?) WHERE key=1 ORDER BY seqno",(idx[1],)).fetchall()
-            if all(name is not None and coll=="BINARY" for name,coll in fields):
-                unique.append(tuple(name for name,coll in fields))
-    return ("proof",) in unique and ("campaign","period","subject") in unique
+            if not all(name is not None and coll=="BINARY" for name,coll in fields):return False
+            unique.append(tuple(name for name,coll in fields))
+    return sorted(unique)==sorted([("proof",),("campaign","period","subject")])
 
 def migrate_v1_to_v2(db,*,fault=False):
     db.execute("BEGIN IMMEDIATE")
