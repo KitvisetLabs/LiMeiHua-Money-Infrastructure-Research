@@ -366,3 +366,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R119 exact observation-reference V2 public scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R119_WALLET_V2_PUBLIC_OBSERVATION_REFERENCE_2026-12-30.md): repeated same ref local-only, stale tick/ordinal pre-read hold; no fresh or real authority.
 
 - [R120 two ordered local V2 references](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R120_WALLET_V2_TWO_OBSERVATION_SCOPE_2026-12-30.md): exact 1→2 same generation/tick local-only, reversed/duplicate hold, no actual independent observations.
+
+- [R121 actual two-capture V2 scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R121_WALLET_V2_TWO_CAPTURE_SCOPE_2026-12-30.md): both local exact, changed/missing second hold/unavailable, no external independence or authority.
