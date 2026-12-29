@@ -27,4 +27,20 @@ class V2DistinctCaptureTests(unittest.TestCase):
             for scope,cat in [(None,"unavailable"),(b"wrong","hold"),(SCOPE,"unavailable")]:
                 self.assertEqual(self.call(None,None,scope)["category"],cat)
             read.assert_not_called()
+    def test_actual_replacement_after_content_capture(self):
+        from wallet_receipt_v2_two_capture import two_capture_public
+        with tempfile.TemporaryDirectory() as d:
+            p,a,new=Path(d)/"p.sqlite",Path(d)/"a.sqlite",Path(d)/"new.sqlite"
+            with closing(sqlite3.connect(p)) as db:
+                db.execute(SCHEMA);db.executemany("INSERT INTO fixture_pair_content VALUES (?,?,?,?,?,?)",ROWS);db.commit()
+            shutil.copyfile(p,a);shutil.copyfile(p,new)
+            old=a.stat().st_ino
+            def staged(*args,**kwargs):
+                result=two_capture_public(*args,**kwargs)
+                self.assertEqual(result["category"],"local-only")
+                os.replace(new,a);return result
+            with patch("wallet_receipt_v2_distinct_capture.two_capture_public",side_effect=staged):
+                result=self.call(p,a)
+            self.assertNotEqual(old,a.stat().st_ino)
+            self.assertEqual(result["category"],"hold");self.assertFalse(result["origin_independence_verified"])
 if __name__=="__main__":unittest.main()
