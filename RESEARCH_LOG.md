@@ -270,3 +270,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 2026-12-29 [R72 neutral public peer status](research/financial-concepts/CORE_R72_WALLET_PUBLIC_PEER_NEUTRAL_STATUS_2026-12-29.md); private diagnostics not exported.
 
 2026-12-29 [R73 temporary-file reopen boundary](research/financial-concepts/CORE_R73_WALLET_TEMP_FILE_REOPEN_BOUNDARY_2026-12-29.md); read-only reader not global immutable storage.
+
+2026-12-29 follow-up: exact CI52540498051 ran all three file tests successfully; Python3.14 reported SQLite ResourceWarning. Explicit connection closing added to synthetic fixture writer/reader, independent snapshot and peer readers, and test actors. No new security claim.

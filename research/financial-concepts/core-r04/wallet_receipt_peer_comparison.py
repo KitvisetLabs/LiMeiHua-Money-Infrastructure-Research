@@ -1,10 +1,11 @@
 """Inert local synthetic comparison: matching peers cannot authorize action."""
+from contextlib import closing
 import sqlite3
 from wallet_receipt_current_snapshot import snapshot_panel,_SCHEMA
 def read_fixture_snapshot(snapshot):
     if type(snapshot) is not bytes or len(snapshot)>65536:return None
     try:
-        with sqlite3.connect(":memory:") as db:
+        with closing(sqlite3.connect(":memory:")) as db:
             db.deserialize(snapshot)
             db.execute("PRAGMA trusted_schema=OFF")
             if db.execute("SELECT sql FROM sqlite_schema WHERE type='table' AND name='fixture_current'").fetchall()!=[(_SCHEMA,)]:return None

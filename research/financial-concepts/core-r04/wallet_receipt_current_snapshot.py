@@ -1,11 +1,12 @@
 """Synthetic independent current oracle SQLite snapshot and re-opened evidence."""
+from contextlib import closing
 import sqlite3
 from wallet_receipt_current_evidence import current_panel,_EXPECTED_CURRENT
 from wallet_receipt_versioned_panel import render_versioned_status
 _SCHEMA="CREATE TABLE fixture_current (state TEXT, scope TEXT, generation INTEGER, tick INTEGER, revocation TEXT, digest TEXT)"
 def fixture_snapshot(evidence):
     # Only original synthetic fixtures; not a general persistence API.
-    with sqlite3.connect(":memory:") as db:
+    with closing(sqlite3.connect(":memory:")) as db:
         db.execute(_SCHEMA)
         db.execute("INSERT INTO fixture_current VALUES (?,?,?,?,?,?)",evidence)
         db.commit()
@@ -14,7 +15,7 @@ def snapshot_panel(r,history,n,*,coverage,manifest_bytes,witness_bytes,clock_byt
     def hold():return render_versioned_status({"state":"freshness-hold","real_transfer":False,"credit_authorized":False,"identity_verified":False,"retry_authorized":False},locale)
     if type(independent_snapshot) is not bytes or len(independent_snapshot)>65536:return hold()
     try:
-        with sqlite3.connect(":memory:") as db:
+        with closing(sqlite3.connect(":memory:")) as db:
             db.deserialize(independent_snapshot)
             db.execute("PRAGMA trusted_schema=OFF")
             if db.execute("SELECT sql FROM sqlite_schema WHERE type='table' AND name='fixture_current'").fetchall()!=[(_SCHEMA,)]:return hold()

@@ -1,3 +1,4 @@
+from contextlib import closing
 import sqlite3,tempfile,unittest
 from pathlib import Path
 from wallet_receipt_current_evidence import _EXPECTED_CURRENT
@@ -11,9 +12,9 @@ class FileBoundaryTests(unittest.TestCase):
         write_original_fixture(self.p,_EXPECTED_CURRENT)
     def test_reopen(self):self.assertEqual(read_original_fixture(self.p),_EXPECTED_CURRENT)
     def test_readonly_not_global_immutable(self):
-        with sqlite3.connect(self.p.resolve().as_uri()+"?mode=ro",uri=True) as readonly:
+        with closing(sqlite3.connect(self.p.resolve().as_uri()+"?mode=ro",uri=True)) as readonly:
             with self.assertRaises(sqlite3.OperationalError):readonly.execute("UPDATE fixture_current SET generation=2")
-        with sqlite3.connect(self.p) as writer:
+        with closing(sqlite3.connect(self.p)) as writer:
             writer.execute("UPDATE fixture_current SET generation=2");writer.commit()
         actual=read_original_fixture(self.p)
         self.assertNotEqual(actual,_EXPECTED_CURRENT);self.assertEqual(actual[2],2)
