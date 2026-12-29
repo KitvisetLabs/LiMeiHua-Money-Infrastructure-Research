@@ -102,3 +102,5 @@ Research first; implement in modular components; verify in local simulation, tes
 [CORE-R33 fresh local reconciliation-to-render fixture path; six tests against stale display, rollback, legacy and wrong lane. No actual identity/payments.](CORE_R33_FRESH_CLAIM_VIEW_PATH_2026-12-29.md)
 
 [CORE-R34 bilingual distinct fixture detail and generic no-retry review, six local tests, no actual payments/identity.](CORE_R34_CLAIM_DETAIL_NEUTRAL_UI_2026-12-29.md)
+
+[CORE-R35 rejects impossible scope-state combinations, six local tests, owner corpus exact hierarchy; no live identity/funds.](CORE_R35_SCOPE_STATE_CONTRADICTION_CORPUS_2026-12-29.md)

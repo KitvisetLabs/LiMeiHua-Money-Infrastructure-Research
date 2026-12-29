@@ -44,9 +44,13 @@ def render_claim_evidence(lane,evidence,device_language,manual_language=None):
         return output(None)
     if state=="observed-fixture" and scope=="owned-read-snapshot":
         return output(POSITIVE[lane],scope,state)
-    if state=="unavailable" or state=="invalid-context":
+    if state=="unavailable":
         return output("unknown-review",scope,state)
+    if state=="invalid-context":
+        return output("unknown-review",scope,state) if scope=="unavailable" else output(None)
     if scope=="unavailable":
+        return output(None)
+    if state=="provisional-fixture" and scope!="caller-transaction":
         return output(None)
     if state in ("observed-fixture","provisional-fixture","legacy-context","not-observed","subject-period-conflict","proof-conflict"):
         return output("unknown-review",scope,"provisional-fixture" if state=="observed-fixture" else state)
