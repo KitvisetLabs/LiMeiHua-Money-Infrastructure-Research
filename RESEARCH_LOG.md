@@ -164,3 +164,5 @@ Record dated decisions and evidence here. Correct historical mistakes with a new
 [CORE-R19 synthetic marker reader](research/financial-concepts/CORE_R19_MARKER_READ_CONSISTENCY_2026-12-29.md) six local tests for one-statement view and wrong marker, no actual delivery/payment.
 
 [CORE-R20 marker reconciliation view](research/financial-concepts/CORE_R20_MARKER_RECONCILIATION_GATE_2026-12-29.md) seven tests, malformed/locked/wrong marker review, no action or real verification.
+
+[CORE-R21 integrated marker probes](research/financial-concepts/CORE_R21_INTEGRATED_MARKER_READER_PROBE_2026-12-29.md) five local pass and one file-only CI test; no real transfer/delivery.

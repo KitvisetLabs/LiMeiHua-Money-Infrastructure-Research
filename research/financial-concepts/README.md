@@ -74,3 +74,5 @@ Research first; implement in modular components; verify in local simulation, tes
 - [CORE-R19](CORE_R19_MARKER_READ_CONSISTENCY_2026-12-29.md) — revised read consistency in two fixture journals.
 
 - [CORE-R20](CORE_R20_MARKER_RECONCILIATION_GATE_2026-12-29.md) — synthetic aggregate reader interpretation.
+
+- [CORE-R21](CORE_R21_INTEGRATED_MARKER_READER_PROBE_2026-12-29.md) — actual synthetic reader/reviewer integration tests.

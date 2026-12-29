@@ -61,3 +61,5 @@ This is a standalone synthetic experiment on SQLite, not an application datastor
 [CORE-R19](../../financial-concepts/CORE_R19_MARKER_READ_CONSISTENCY_2026-12-29.md) standalone marker readers, not actual ledger integration.
 
 [CORE-R20](../../financial-concepts/CORE_R20_MARKER_RECONCILIATION_GATE_2026-12-29.md) standalone aggregate classification only, no actual posting.
+
+[CORE-R21](../../financial-concepts/CORE_R21_INTEGRATED_MARKER_READER_PROBE_2026-12-29.md) standalone file WAL and reader test, no actual posting.
