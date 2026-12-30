@@ -323,3 +323,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R141: [actual metadata integrity vs unavailable eligibility](CORE_R141_WALLET_MODEL_OBSERVED_METADATA_INTEGRITY_2026-12-30.md); exact raw digest recognized, cochange rejects, no model run/funds.
 
 - 2026-12-30 CORE R142: [actual observed metadata reopen/cochange](CORE_R142_WALLET_MODEL_OBSERVED_METADATA_REOPEN_2026-12-30.md); self-consistent local digest not independent proof; no eligibility or model execution.
+
+- 2026-12-30 CORE R143: [actual publisher metadata refresh](CORE_R143_WALLET_MODEL_PUBLISHER_METADATA_REFRESH_2026-12-30.md); publisher API fields match registry, no actual model artifact/eligibility/execution.
