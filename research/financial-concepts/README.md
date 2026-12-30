@@ -599,3 +599,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R279: [durable review mode scope](CORE_R279_WALLET_GTE_DURABLE_REVIEW_MODE_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R280: [durable review mode restore scope](CORE_R280_WALLET_GTE_DURABLE_REVIEW_MODE_RESTORE_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R281: [durable mode generation scope](CORE_R281_WALLET_GTE_DURABLE_MODE_GENERATION_SCOPE_2026-12-30.md), synthetic local only.
