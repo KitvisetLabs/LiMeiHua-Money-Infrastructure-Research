@@ -575,3 +575,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R267: [transition log scope](CORE_R267_WALLET_GTE_TRANSITION_LOG_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R268: [unsampled transition scope](CORE_R268_WALLET_GTE_UNSAMPLED_TRANSITION_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R269: [trace coverage declaration scope](CORE_R269_WALLET_GTE_TRACE_COVERAGE_DECLARATION_SCOPE_2026-12-30.md), synthetic local only.
