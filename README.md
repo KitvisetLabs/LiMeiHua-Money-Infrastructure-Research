@@ -440,3 +440,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R157: [separately declared expected receipt digest](research/financial-concepts/CORE_R157_WALLET_RETRIEVAL_RECEIPT_EXPECTATION_SCOPE_2026-12-30.md); actual reopen mutation changes observation, not expectation; no authority.
 
 - 2026-12-30 CORE R158: [single captured synthetic receipt row validation](research/financial-concepts/CORE_R158_WALLET_RETRIEVAL_SINGLE_CAPTURE_SCOPE_2026-12-30.md); old capture still passes after mutation, fresh capture holds; no current authority.
+
+- 2026-12-30 CORE R159: [neutral synthetic historical vs observed read](research/financial-concepts/CORE_R159_WALLET_RETRIEVAL_NEUTRAL_OBSERVATION_SCOPE_2026-12-30.md); no source IDs/query terms, all current-state/authority/model flags false.
