@@ -583,3 +583,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R271: [trace receiver context scope](CORE_R271_WALLET_GTE_TRACE_RECEIVER_CONTEXT_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R272: [actual receiver context scope](CORE_R272_WALLET_GTE_ACTUAL_RECEIVER_CONTEXT_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R273: [sample artifact validity scope](CORE_R273_WALLET_GTE_SAMPLE_ARTIFACT_VALIDITY_SCOPE_2026-12-30.md), synthetic local only.
