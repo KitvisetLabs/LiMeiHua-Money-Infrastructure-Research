@@ -551,3 +551,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R209: [actual mixed-state reread adverse](research/financial-concepts/CORE_R209_WALLET_GTE_REREAD_MIXED_STATE_ADVERSE_2026-12-30.md), fresh sequential comparison not joint state.
 
 - 2026-12-30 CORE R210: [single local full-scope SQLite snapshot](research/financial-concepts/CORE_R210_WALLET_GTE_SINGLE_SQLITE_SCOPE_SNAPSHOT_2026-12-30.md), actual WAL prior snapshot persists after writer, no global current authority.
+
+- 2026-12-30 CORE R211: [Single DB cardinality and semantic domain adverse](research/financial-concepts/CORE_R211_WALLET_GTE_SINGLE_DB_DUPLICATE_DOMAIN_SCOPE_2026-12-30.md), local synthetic only.
