@@ -1,0 +1,67 @@
+import unittest,tempfile,sqlite3
+from pathlib import Path
+from contextlib import closing
+from unittest.mock import patch
+from hashlib import sha256
+from wallet_gte_local_pair_capture import write_pair
+from wallet_gte_versioned_anchor import write_versioned_anchor
+from wallet_gte_selector_content import write_selector_content
+from wallet_gte_durable_declaration import write_declaration
+from wallet_gte_declared_trigger_identity import SQL
+from wallet_gte_endpoint_phase_receipt import receipt,inspect_receipt
+from wallet_gte_receipt_expected_artifact import inspect_expected_artifact
+from wallet_gte_sequential_artifact_public import public_observation
+from wallet_gte_declared_observation_purpose import observe,PURPOSE
+from wallet_gte_purpose_receipt import purpose_bytes,observe_receipt
+from wallet_gte_declaration_epoch import epoch_bytes,observe_epoch
+from wallet_gte_persisted_epoch import read_epoch
+from wallet_gte_epoch_endpoint_linkage import observe_linkage
+from wallet_gte_complete_expectation import scope_bytes,observe_complete
+from wallet_gte_durable_complete_expectation import observe_durable
+class GteActualDurableCompleteRestoreTests(unittest.TestCase):
+    def test_noncoexisting_observations_match(self):
+        with tempfile.TemporaryDirectory() as d:
+            p=Path(d)/"single.sqlite";a=Path(d)/"expected.txt";write_pair(p)
+            for w in (write_versioned_anchor,write_selector_content,write_declaration):self.assertTrue(w(p,2))
+            with closing(sqlite3.connect(p)) as db:
+                with db:db.execute("CREATE TABLE generation(value)");db.execute("INSERT INTO generation VALUES(2)");db.execute("CREATE TABLE unrelated(value)");db.execute("INSERT INTO unrelated VALUES(2)");db.execute("CREATE TABLE audit(value)");db.execute(SQL)
+            declaration=epoch_bytes(2);declared_pin=sha256(declaration).hexdigest();e=Path(d)/"epoch";e.write_bytes(declaration)
+            raw=receipt("later");a.write_bytes(sha256(raw).hexdigest().encode());pin=sha256(a.read_bytes()).hexdigest()
+            complete_pin=sha256(scope_bytes(pin,declared_pin,raw,'later',2)).hexdigest();f=Path(d)/'complete';f.write_bytes(complete_pin.encode());file_pin=sha256(f.read_bytes()).hexdigest()
+            self.assertEqual(public_observation(p,a,pin,raw,"later"),{"observation":"hold","simultaneous_state":None,"authority":False})
+            def advance_after_artifact_read(*args):
+                a.unlink()
+                with closing(sqlite3.connect(p)) as db:
+                    with db:db.execute("UPDATE unrelated SET value=3")
+                return inspect_receipt(*args)
+            with patch("wallet_gte_receipt_expected_artifact.inspect_receipt",side_effect=advance_after_artifact_read):
+                self.assertEqual(observe_durable(p,a,pin,raw,"later",e,declared_pin,2,f,file_pin),{"observation":"sequential-local-match","simultaneous_state":None,"authority":False})
+            self.assertFalse(a.exists())
+            self.assertEqual(inspect_expected_artifact(p,a,pin,raw,"later"),"hold")
+            a.write_bytes(sha256(raw).hexdigest().encode())
+            self.assertEqual(observe_durable(p,a,pin,raw,"later",e,declared_pin,2,f,file_pin),{"observation":"sequential-local-match","simultaneous_state":None,"authority":False})
+            for wrong in ("simultaneous-state",None,"authority"):
+                self.assertEqual(observe_epoch(p,a,pin,raw,"later",str(wrong).encode(),declared_pin,2),{"observation":"hold","simultaneous_state":None,"authority":False})
+            e.unlink();self.assertEqual(observe_durable(p,a,pin,raw,"later",e,declared_pin,2,f,file_pin),{"observation":"hold","simultaneous_state":None,"authority":False})
+            old=epoch_bytes(1);e.write_bytes(old)
+            self.assertEqual(observe_linkage(p,a,pin,raw,"later",e,declared_pin,1),{"observation":"hold","simultaneous_state":None,"authority":False})
+            self.assertEqual(observe_linkage(p,a,pin,raw,"later",e,sha256(old).hexdigest(),1),{"observation":"hold","simultaneous_state":None,"authority":False})
+            e.write_bytes(declaration)
+            self.assertEqual(observe_durable(p,a,pin,raw,"later",e,declared_pin,2,f,file_pin),{"observation":"sequential-local-match","simultaneous_state":None,"authority":False})
+            # Restore earlier endpoint, receipt artifact and epoch together.
+            with closing(sqlite3.connect(p)) as db:
+                with db:db.execute("UPDATE unrelated SET value=2");db.execute("DELETE FROM audit")
+            old_raw=receipt("initial");a.write_bytes(sha256(old_raw).hexdigest().encode());e.write_bytes(old)
+            old_pin=sha256(a.read_bytes()).hexdigest();old_epoch_pin=sha256(old).hexdigest()
+            neutral={"observation":"hold","simultaneous_state":None,"authority":False}
+            self.assertEqual(observe_linkage(p,a,pin,old_raw,"initial",e,declared_pin,1),neutral)
+            self.assertEqual(observe_linkage(p,a,old_pin,old_raw,"initial",e,declared_pin,1),neutral)
+            self.assertEqual(observe_linkage(p,a,old_pin,old_raw,"initial",e,old_epoch_pin,1),{"observation":"sequential-local-match","simultaneous_state":None,"authority":False})
+            self.assertEqual(observe_complete(p,a,old_pin,old_raw,"initial",e,old_epoch_pin,1,complete_pin),neutral)
+            changed_pin=sha256(scope_bytes(old_pin,old_epoch_pin,old_raw,"initial",1)).hexdigest()
+            self.assertEqual(observe_complete(p,a,old_pin,old_raw,"initial",e,old_epoch_pin,1,changed_pin),{"observation":"sequential-local-match","simultaneous_state":None,"authority":False})
+            f.unlink()
+            self.assertEqual(observe_durable(p,a,old_pin,old_raw,"initial",e,old_epoch_pin,1,f,file_pin),neutral)
+            f.write_bytes(changed_pin.encode())
+            self.assertEqual(observe_durable(p,a,old_pin,old_raw,"initial",e,old_epoch_pin,1,f,file_pin),neutral)
+            self.assertEqual(observe_durable(p,a,old_pin,old_raw,"initial",e,old_epoch_pin,1,f,sha256(f.read_bytes()).hexdigest()),{"observation":"sequential-local-match","simultaneous_state":None,"authority":False})
