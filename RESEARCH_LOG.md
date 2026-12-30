@@ -457,3 +457,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R162: [synthetic fixture path restriction](research/financial-concepts/CORE_R162_WALLET_RETRIEVAL_PATH_SCOPE_2026-12-30.md); valid external symlink still held, no missing-file creation, race-safe authority not proven.
 
 - 2026-12-30 CORE R163: [actual synthetic path replacement adverse](research/financial-concepts/CORE_R163_WALLET_RETRIEVAL_PATH_REPLACEMENT_ADVERSE_2026-12-30.md); checked path later replaced by valid different object still matches, not object continuity.
+
+- 2026-12-30 CORE R164: [separately captured local file metadata comparison](research/financial-concepts/CORE_R164_WALLET_RETRIEVAL_FILE_OBSERVATION_SCOPE_2026-12-30.md); old expected replacement held, refreshed expectation still matches, no atomic continuity or authority.
