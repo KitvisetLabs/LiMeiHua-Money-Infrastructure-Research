@@ -437,3 +437,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R152: [raw synthetic retrieval manifest byte and duplicate-key gate](research/financial-concepts/CORE_R152_WALLET_RETRIEVAL_RAW_MANIFEST_SCOPE_2026-12-30.md); matching recomputed hash cannot admit duplicate JSON keys; no provenance/model/authority.
 
 - 2026-12-30 CORE R153: [frozen synthetic retrieval manifest pointer](research/financial-concepts/CORE_R153_WALLET_RETRIEVAL_FROZEN_MANIFEST_PIN_2026-12-30.md); retained raw co-change acceptance but frozen independent-at-read pin rejects; no model or authority.
+
+- 2026-12-30 CORE R154: [separate synthetic declared request/outcome gate](research/financial-concepts/CORE_R154_WALLET_RETRIEVAL_DECLARED_OUTCOME_SCOPE_2026-12-30.md); wrong case/scope/source/authority flags hold; no model or authority.
