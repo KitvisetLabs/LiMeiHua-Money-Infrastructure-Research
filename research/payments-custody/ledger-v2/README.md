@@ -493,3 +493,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R235: [predeclared endpoint receipt scope](../../financial-concepts/CORE_R235_WALLET_GTE_ENDPOINT_PHASE_RECEIPT_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R236: [expected-artifact reopen](../../financial-concepts/CORE_R236_WALLET_GTE_RECEIPT_EXPECTED_ARTIFACT_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R237: [sequential noncoexistence adverse](../../financial-concepts/CORE_R237_WALLET_GTE_SEQUENTIAL_ARTIFACT_STATE_ADVERSE_2026-12-30.md), synthetic local only.
