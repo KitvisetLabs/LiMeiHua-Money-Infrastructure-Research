@@ -371,3 +371,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R165: [exact GTE model/tokenizer pointer metadata](CORE_R165_WALLET_GTE_EXACT_ARTIFACT_POINTER_SCOPE_2026-12-30.md); publisher raw pointer bytes+SHA labels verified, no actual artifact/rights or runtime claim.
 
 - 2026-12-30 CORE R166: [local exact GTE pointer metadata pair gate](CORE_R166_WALLET_GTE_POINTER_PAIR_GATE_2026-12-30.md); duplicate/swap/Xet hash/revision mismatch held, artifact/rights/model/authority all false.
+
+- 2026-12-30 CORE R167: [GTE exact README license label and artifact availability](CORE_R167_WALLET_GTE_LICENSE_METADATA_AVAILABILITY_2026-12-30.md); standalone LICENSE/NOTICE not listed and direct paths unavailable, no rights verification or run.
