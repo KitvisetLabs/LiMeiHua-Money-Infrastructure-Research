@@ -438,3 +438,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R156: [pinned GTE multilingual comparator metadata](research/financial-concepts/CORE_R156_WALLET_GTE_EMBEDDING_COMPARATOR_METADATA_2026-12-30.md); direct exact config/tree/diff, rounded smaller listing not runtime fit, rights independently gated; no execution.
 
 - 2026-12-30 CORE R157: [separately declared expected receipt digest](research/financial-concepts/CORE_R157_WALLET_RETRIEVAL_RECEIPT_EXPECTATION_SCOPE_2026-12-30.md); actual reopen mutation changes observation, not expectation; no authority.
+
+- 2026-12-30 CORE R158: [single captured synthetic receipt row validation](research/financial-concepts/CORE_R158_WALLET_RETRIEVAL_SINGLE_CAPTURE_SCOPE_2026-12-30.md); old capture still passes after mutation, fresh capture holds; no current authority.
