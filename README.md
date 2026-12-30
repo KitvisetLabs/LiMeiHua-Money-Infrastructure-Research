@@ -424,3 +424,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R149: [small embedding retrieval reference](research/financial-concepts/CORE_R149_WALLET_MODEL_EMBEDDING_REFERENCE_SCOPE_2026-12-30.md); exact pinned metadata, no exact license body/weights/model run or financial authority.
 
 - 2026-12-30 CORE R150: [synthetic retrieval scope baseline](research/financial-concepts/CORE_R150_WALLET_MODEL_RETRIEVAL_FIXTURE_BASELINE_2026-12-30.md); deterministic four cases and adverse distractor/tie, no model execution or authority.
+
+- 2026-12-30 CORE R151: [strict synthetic source manifest admission](research/financial-concepts/CORE_R151_WALLET_RETRIEVAL_STRICT_SOURCE_SCOPE_2026-12-30.md); duplicate IDs including irrelevant scope and malformed records hold; no model or authority.
