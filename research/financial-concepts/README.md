@@ -379,3 +379,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R169: [frozen metadata selection digest](CORE_R169_WALLET_GTE_SELECTION_FROZEN_DIGEST_SCOPE_2026-12-30.md); actual read-only receipt mismatch held, source/rights/run authority not proven.
 
 - 2026-12-30 CORE R170: [synthetic recipient-purpose metadata presentation](CORE_R170_WALLET_GTE_SELECTION_RECIPIENT_SCOPE_2026-12-30.md); valid context not authenticated recipient or authority, invalid held.
+
+- 2026-12-30 CORE R171: [persisted synthetic recipient envelope digest](CORE_R171_WALLET_GTE_RECIPIENT_ENVELOPE_DIGEST_SCOPE_2026-12-30.md); cochanged recipient/digest held, no authentication/authority.
