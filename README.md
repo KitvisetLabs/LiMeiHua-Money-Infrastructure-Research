@@ -616,3 +616,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R245: [persisted epoch artifact](research/financial-concepts/CORE_R245_WALLET_GTE_PERSISTED_EPOCH_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R246: [actual persisted epoch cochange](research/financial-concepts/CORE_R246_WALLET_GTE_ACTUAL_PERSISTED_EPOCH_COCHANGE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R247: [epoch endpoint linkage scope](research/financial-concepts/CORE_R247_WALLET_GTE_EPOCH_ENDPOINT_LINKAGE_SCOPE_2026-12-30.md), synthetic local only.
