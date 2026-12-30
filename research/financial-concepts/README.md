@@ -349,3 +349,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R154: [separate synthetic declared request/outcome gate](CORE_R154_WALLET_RETRIEVAL_DECLARED_OUTCOME_SCOPE_2026-12-30.md); wrong case/scope/source/authority flags hold; no model or authority.
 
 - 2026-12-30 CORE R155: [synthetic persisted retrieval receipt](CORE_R155_WALLET_RETRIEVAL_PERSISTED_RECEIPT_SCOPE_2026-12-30.md); actual close/reopen binds exact context and source pointer, mutated/duplicate hold; no model or authority.
+
+- 2026-12-30 CORE R156: [pinned GTE multilingual comparator metadata](CORE_R156_WALLET_GTE_EMBEDDING_COMPARATOR_METADATA_2026-12-30.md); direct exact config/tree/diff, rounded smaller listing not runtime fit, rights independently gated; no execution.
