@@ -679,3 +679,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R273: [sample artifact validity scope](research/financial-concepts/CORE_R273_WALLET_GTE_SAMPLE_ARTIFACT_VALIDITY_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R274: [actual sample validity restore scope](research/financial-concepts/CORE_R274_WALLET_GTE_ACTUAL_SAMPLE_VALIDITY_RESTORE_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R275: [neutral sample label scope](research/financial-concepts/CORE_R275_WALLET_GTE_NEUTRAL_SAMPLE_LABEL_SCOPE_2026-12-30.md), synthetic local only.
