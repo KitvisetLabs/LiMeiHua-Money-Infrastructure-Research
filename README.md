@@ -528,3 +528,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R201: [independent exact manifest digest](research/financial-concepts/CORE_R201_WALLET_GTE_MANIFEST_DIGEST_SCOPE_2026-12-30.md), sequential only; no trusted origin.
 
 - 2026-12-30 CORE R202: [ordered observation intervals](research/financial-concepts/CORE_R202_WALLET_GTE_ORDINAL_OBSERVATION_INTERVAL_2026-12-30.md), ordinal not trusted time or joint current state.
+
+- 2026-12-30 CORE R203: [exact ordinal trace capsule digest](research/financial-concepts/CORE_R203_WALLET_GTE_TRACE_CAPSULE_DIGEST_2026-12-30.md), cochanged content denied, no trusted time or anti-replay.
