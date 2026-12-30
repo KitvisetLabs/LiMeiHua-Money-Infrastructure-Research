@@ -510,3 +510,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R192: [neutral selector availability](research/financial-concepts/CORE_R192_WALLET_GTE_SELECTOR_NEUTRAL_UNAVAILABILITY_2026-12-30.md), malformed/absent same marker, no creation or authority.
 
 - 2026-12-30 CORE R193: [exact selector content scope](research/financial-concepts/CORE_R193_WALLET_GTE_SELECTOR_CONTENT_SCOPE_2026-12-30.md), cohashed wrong scope denied, valid replacement remains adverse.
+
+- 2026-12-30 CORE R194: [independent selector content gate](research/financial-concepts/CORE_R194_WALLET_GTE_INDEPENDENT_SELECTOR_CONTENT_GATE_2026-12-30.md), valid record replacement cannot change independently selected scope alone.
