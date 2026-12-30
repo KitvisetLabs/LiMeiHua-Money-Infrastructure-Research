@@ -455,3 +455,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R216: [Local schema substitution adverse](../../financial-concepts/CORE_R216_WALLET_GTE_LOCAL_SCHEMA_SUBSTITUTION_BOUNDARY_2026-12-30.md), local content only, not schema attestation.
 
 - 2026-12-30 CORE R217: [Selected local schema type gate](../../financial-concepts/CORE_R217_WALLET_GTE_LOCAL_SCHEMA_TYPE_GATE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R218: [Fixed local declaration schema definition](../../financial-concepts/CORE_R218_WALLET_GTE_DECLARATION_SCHEMA_DEFINITION_2026-12-30.md), synthetic local only.
