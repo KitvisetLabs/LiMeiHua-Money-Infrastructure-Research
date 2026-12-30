@@ -355,3 +355,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R138: [persisted admission record exact reopen](research/financial-concepts/CORE_R138_WALLET_MODEL_ADMISSION_RECORD_REOPEN_2026-12-30.md); actual local SQLite record mutation model execution rejected, no model run or authorization.
 
 - 2026-12-30 CORE R139: [synthetic model preflight evidence scope](research/financial-concepts/CORE_R139_WALLET_MODEL_PREFLIGHT_EVIDENCE_SCOPE_2026-12-30.md); actual host record, mock evidence complete still no actual eligibility/model run/funds.
+
+- 2026-12-30 CORE R140: [observed metadata vs unavailable model preflight](research/financial-concepts/CORE_R140_WALLET_MODEL_OBSERVED_PREFLIGHT_REGISTER_2026-12-30.md); exact pinned candidate, actual evidence null, rejects fabricated model-run flag; no inference.

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "coverage": "actual metadata observed in pinned research registry; not run",
+  "model_id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "metadata_revision": "1589ebaad349c28fa53ee02584ff0b48c1728522",
+  "declared_license_label": "mit",
+  "source_card": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214/tree/1589ebaad349c28fa53ee02584ff0b48c1728522",
+  "registry_source": "https://github.com/KitvisetLabs/Kitviset-AI-App/blob/f51ee233c3d51a89a8e41ed2b2051900441af4d3/docs/model-registry/open-model-registry-2026-12-30.json",
+  "metadata_observed": "2026-12-14T15:00:11.000Z",
+  "actual_evidence": {
+    "artifact_revision_bytes": null,
+    "license_scope_verified": null,
+    "local_resource_verified": null,
+    "offline_execution_scope_verified": null,
+    "privacy_scope_verified": null
+  },
+  "actual_model_run_eligible": false,
+  "model_executed": false
+}
