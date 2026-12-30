@@ -365,3 +365,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R171: [persisted synthetic recipient envelope digest](../../financial-concepts/CORE_R171_WALLET_GTE_RECIPIENT_ENVELOPE_DIGEST_SCOPE_2026-12-30.md); cochanged recipient/digest held, no authentication/authority.
 
 - 2026-12-30 CORE R172: [separate metadata envelope/selection observations](../../financial-concepts/CORE_R172_WALLET_GTE_SEPARATE_READ_SCOPE_2026-12-30.md); actual intervening mutation retains adverse old/later match, no simultaneous/current proof.
+
+- 2026-12-30 CORE R173: [single local synthetic metadata pair transaction capture](../../financial-concepts/CORE_R173_WALLET_GTE_LOCAL_PAIR_CAPTURE_SCOPE_2026-12-30.md); later mutation old capture still matches, fresh holds, no global current proof.
