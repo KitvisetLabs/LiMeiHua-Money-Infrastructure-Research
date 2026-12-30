@@ -363,3 +363,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R170: [synthetic recipient-purpose metadata presentation](../../financial-concepts/CORE_R170_WALLET_GTE_SELECTION_RECIPIENT_SCOPE_2026-12-30.md); valid context not authenticated recipient or authority, invalid held.
 
 - 2026-12-30 CORE R171: [persisted synthetic recipient envelope digest](../../financial-concepts/CORE_R171_WALLET_GTE_RECIPIENT_ENVELOPE_DIGEST_SCOPE_2026-12-30.md); cochanged recipient/digest held, no authentication/authority.
+
+- 2026-12-30 CORE R172: [separate metadata envelope/selection observations](../../financial-concepts/CORE_R172_WALLET_GTE_SEPARATE_READ_SCOPE_2026-12-30.md); actual intervening mutation retains adverse old/later match, no simultaneous/current proof.
