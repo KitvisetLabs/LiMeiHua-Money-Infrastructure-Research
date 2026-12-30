@@ -543,3 +543,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R251: [durable complete expectation](CORE_R251_WALLET_GTE_DURABLE_COMPLETE_EXPECTATION_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R252: [actual durable complete restore](CORE_R252_WALLET_GTE_ACTUAL_DURABLE_COMPLETE_RESTORE_2026-12-30.md), synthetic only.
+
+- 2026-12-30 CORE R253: [complete expected purpose and version](CORE_R253_WALLET_GTE_COMPLETE_PURPOSE_VERSION_SCOPE_2026-12-30.md), synthetic only.
