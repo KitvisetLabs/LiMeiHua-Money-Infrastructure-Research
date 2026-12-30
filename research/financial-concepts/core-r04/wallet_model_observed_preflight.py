@@ -4,10 +4,10 @@ from pathlib import Path
 FIELDS={"artifact_revision_bytes","license_scope_verified","local_resource_verified","offline_execution_scope_verified","privacy_scope_verified"}
 def observed():
     return json.loads(Path(__file__).with_name("observed_model_preflight_v1.json").read_text())
-def assess(snapshot):
+def assess(snapshot,*,expected_snapshot=None):
     out=dict(category="hold",actual_model_run_eligible=False,model_executed=False,real_transfer=False)
     if type(snapshot) is not dict:return out
-    expected=observed()
+    expected=observed() if expected_snapshot is None else expected_snapshot
     if set(snapshot)!=set(expected):return out
     for k in set(expected)-{"actual_evidence","actual_model_run_eligible","model_executed"}:
         if snapshot[k]!=expected[k]:return out
