@@ -34,4 +34,21 @@ class V2RecheckTests(unittest.TestCase):
     def test_no_recheck_when_unavailable(self):
         with patch("wallet_receipt_v2_rechecked_capture.distinct_capture_public",return_value={"category":"unavailable"}) as m:
             self.assertEqual(self.call(None,None)["category"],"unavailable");m.assert_called_once()
+    def test_actual_mutation_after_final_capture_remains_historical_match(self):
+        from wallet_receipt_v2_distinct_capture import distinct_capture_public
+        from wallet_receipt_v2_paired_public import paired_public
+        with tempfile.TemporaryDirectory() as d:
+            p,a=Path(d)/"p.sqlite",Path(d)/"a.sqlite";self.make(p,a);seen=[]
+            def staged(*args,**kwargs):
+                out=distinct_capture_public(*args,**kwargs);seen.append(out["category"])
+                if len(seen)==2:
+                    with closing(sqlite3.connect(a)) as db:db.execute("UPDATE fixture_pair_content SET digest='changed-after-final'");db.commit()
+                return out
+            with patch("wallet_receipt_v2_rechecked_capture.distinct_capture_public",side_effect=staged):
+                out=self.call(p,a)
+            self.assertEqual(seen,["local-only","local-only"])
+            self.assertEqual(out["category"],"local-only")
+            self.assertEqual(paired_public(a,content_bytes=PIN)["category"],"hold")
+            self.assertFalse(out["fresh_generation_verified"]);self.assertFalse(out["full_stack_verified"])
+            self.assertFalse(out["origin_independence_verified"])
 if __name__=="__main__":unittest.main()

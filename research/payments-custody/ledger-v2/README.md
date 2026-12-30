@@ -273,3 +273,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R125 actual same-inode mutation adverse](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R125_WALLET_V2_SAME_INODE_CONTENT_ADVERSE_2026-12-30.md): R124 local-only persists after same-inode content commit; immediate read detects hold, no authority.
 
 - [R126 bounded V2 content recheck](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R126_WALLET_V2_BOUNDED_CONTENT_RECHECK_2026-12-30.md): actual same-inode mutation between rounds holds; no future-state guarantee.
+
+- [R127 actual post-final local V2 mutation](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R127_WALLET_V2_POST_FINAL_CAPTURE_ADVERSE_2026-12-30.md): both samples match, post-final commit changes content and reread holds; no enduring/current authority, model evaluation unrun.
