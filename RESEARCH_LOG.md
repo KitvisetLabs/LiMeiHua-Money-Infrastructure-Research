@@ -413,3 +413,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R140: [observed metadata vs unavailable model preflight](research/financial-concepts/CORE_R140_WALLET_MODEL_OBSERVED_PREFLIGHT_REGISTER_2026-12-30.md); exact pinned candidate, actual evidence null, rejects fabricated model-run flag; no inference.
 
 - 2026-12-30 CORE R141: [actual metadata integrity vs unavailable eligibility](research/financial-concepts/CORE_R141_WALLET_MODEL_OBSERVED_METADATA_INTEGRITY_2026-12-30.md); exact raw digest recognized, cochange rejects, no model run/funds.
+
+- 2026-12-30 CORE R142: [actual observed metadata reopen/cochange](research/financial-concepts/CORE_R142_WALLET_MODEL_OBSERVED_METADATA_REOPEN_2026-12-30.md); self-consistent local digest not independent proof; no eligibility or model execution.
