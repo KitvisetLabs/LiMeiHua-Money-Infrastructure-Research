@@ -481,3 +481,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R220: [Literal schema false hold and unrelated-object limitation](CORE_R220_WALLET_GTE_SCHEMA_LITERAL_EQUIVALENCE_LIMIT_2026-12-30.md), local synthetic only.
 
 - 2026-12-30 CORE R221: [Selected local column structure gate](CORE_R221_WALLET_GTE_LOCAL_COLUMN_STRUCTURE_GATE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R222: [CHECK and trigger behavior outside selected metadata](CORE_R222_WALLET_GTE_COLUMN_METADATA_CONSTRAINT_LIMIT_2026-12-30.md), synthetic local only.
