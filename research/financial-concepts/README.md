@@ -555,3 +555,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R257: [localized neutral stage renderer](CORE_R257_WALLET_GTE_LOCALIZED_NEUTRAL_STAGE_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R258: [actual localized neutral hold](CORE_R258_WALLET_GTE_ACTUAL_LOCALIZED_HOLD_SCOPE_2026-12-30.md), synthetic only.
+
+- 2026-12-30 CORE R259: [canonical public serialization](CORE_R259_WALLET_GTE_PUBLIC_SERIALIZATION_DUPLICATE_SCOPE_2026-12-30.md), synthetic only.
