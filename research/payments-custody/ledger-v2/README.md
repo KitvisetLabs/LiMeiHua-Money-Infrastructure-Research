@@ -535,3 +535,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R256: [actual neutral diagnostic scope](../../financial-concepts/CORE_R256_WALLET_GTE_ACTUAL_NEUTRAL_DIAGNOSTIC_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R257: [localized neutral stage renderer](../../financial-concepts/CORE_R257_WALLET_GTE_LOCALIZED_NEUTRAL_STAGE_SCOPE_2026-12-30.md), synthetic only.
+
+- 2026-12-30 CORE R258: [actual localized neutral hold](../../financial-concepts/CORE_R258_WALLET_GTE_ACTUAL_LOCALIZED_HOLD_SCOPE_2026-12-30.md), synthetic only.
