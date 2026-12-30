@@ -594,3 +594,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R234: [Independent local endpoint phase scope](research/financial-concepts/CORE_R234_WALLET_GTE_INDEPENDENT_ENDPOINT_PHASE_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R235: [predeclared endpoint receipt scope](research/financial-concepts/CORE_R235_WALLET_GTE_ENDPOINT_PHASE_RECEIPT_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R236: [expected-artifact reopen](research/financial-concepts/CORE_R236_WALLET_GTE_RECEIPT_EXPECTED_ARTIFACT_SCOPE_2026-12-30.md), synthetic local only.
