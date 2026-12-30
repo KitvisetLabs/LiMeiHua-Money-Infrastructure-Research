@@ -465,3 +465,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R212: [Atomic local transition commit and rollback](CORE_R212_WALLET_GTE_LOCAL_ATOMIC_TRANSITION_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R213: [Actual local database snapshot co-restore adverse](CORE_R213_WALLET_GTE_LOCAL_SNAPSHOT_CORESTORE_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R214: [Read-only local evidence and neutral adverse status](CORE_R214_WALLET_GTE_LOCAL_SNAPSHOT_READ_BOUNDARY_2026-12-30.md), synthetic local only.
