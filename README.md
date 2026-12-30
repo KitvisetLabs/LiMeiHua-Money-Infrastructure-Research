@@ -540,3 +540,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R207: [challenge byte evidence vs freshness](research/financial-concepts/CORE_R207_WALLET_GTE_CHALLENGE_PROOF_FRESHNESS_SCOPE_2026-12-30.md), freshness/auth always false even matching replay.
 
 - 2026-12-30 CORE R208: [actual local sequential reread comparison](research/financial-concepts/CORE_R208_WALLET_GTE_CHALLENGE_CURRENT_REREAD_SCOPE_2026-12-30.md), mutation held, restore matches; no history/freshness authority.
+
+- 2026-12-30 CORE R209: [actual mixed-state reread adverse](research/financial-concepts/CORE_R209_WALLET_GTE_REREAD_MIXED_STATE_ADVERSE_2026-12-30.md), fresh sequential comparison not joint state.
