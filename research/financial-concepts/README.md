@@ -605,3 +605,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R282: [durable mode generation restore scope](CORE_R282_WALLET_GTE_DURABLE_MODE_GENERATION_CORESTORE_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R283: [current generation continuity scope](CORE_R283_WALLET_GTE_CURRENT_GENERATION_CONTINUITY_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R284: [continuity unavailable public scope](CORE_R284_WALLET_GTE_CONTINUITY_UNAVAILABLE_PUBLIC_SCOPE_2026-12-30.md), synthetic local only.
