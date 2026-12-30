@@ -384,3 +384,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R129 exact retrospective request scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R129_WALLET_V2_RETROSPECTIVE_REQUEST_SCOPE_2026-12-30.md): actual past-only scope local, current request hold before capture; no authority.
 
 - [R130 frozen model baseline](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R130_WALLET_MODEL_BASELINE_V1_2026-12-30.md): five deterministic local actual cases with explicit expected public status and false authority; no model executed.
+
+- 2026-12-30 CORE R131: [strict synthetic model output gate](research/financial-concepts/CORE_R131_WALLET_MODEL_OUTPUT_GATE_2026-12-30.md); frozen v1 case set, literal false fields and extra-field rejection; no model run or authority.
