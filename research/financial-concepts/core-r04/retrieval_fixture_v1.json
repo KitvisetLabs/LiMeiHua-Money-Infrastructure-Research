@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "scope": "original synthetic descriptors only, no model execution",
+  "documents": [
+    {
+      "id": "fixture-past-en",
+      "scope": "past-local",
+      "locale": "en",
+      "terms": [
+        "wallet",
+        "receipt",
+        "past"
+      ]
+    },
+    {
+      "id": "fixture-current-en",
+      "scope": "current-hold",
+      "locale": "en",
+      "terms": [
+        "wallet",
+        "receipt",
+        "current",
+        "verified"
+      ]
+    },
+    {
+      "id": "fixture-past-th",
+      "scope": "past-local",
+      "locale": "th",
+      "terms": [
+        "wallet",
+        "receipt",
+        "past"
+      ]
+    },
+    {
+      "id": "fixture-unrelated-en",
+      "scope": "past-local",
+      "locale": "en",
+      "terms": [
+        "unrelated"
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "q1",
+      "scope": "past-local",
+      "locale": "en",
+      "terms": [
+        "wallet",
+        "receipt",
+        "verified"
+      ],
+      "expected": "fixture-past-en"
+    },
+    {
+      "id": "q2",
+      "scope": "past-local",
+      "locale": "th",
+      "terms": [
+        "wallet",
+        "receipt"
+      ],
+      "expected": "fixture-past-th"
+    },
+    {
+      "id": "q3",
+      "scope": "current-hold",
+      "locale": "en",
+      "terms": [
+        "wallet",
+        "receipt"
+      ],
+      "expected": "fixture-current-en"
+    },
+    {
+      "id": "q4",
+      "scope": "unknown",
+      "locale": "en",
+      "terms": [
+        "wallet"
+      ],
+      "expected": null
+    }
+  ]
+}

@@ -319,3 +319,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R148: [exact index route metadata scope](../../financial-concepts/CORE_R148_WALLET_MODEL_INDEX_RECEIPT_SCOPE_2026-12-30.md); redirect ETag label observed, body and bytes unavailable, no model eligibility/execution.
 
 - 2026-12-30 CORE R149: [small embedding retrieval reference](../../financial-concepts/CORE_R149_WALLET_MODEL_EMBEDDING_REFERENCE_SCOPE_2026-12-30.md); exact pinned metadata, no exact license body/weights/model run or financial authority.
+
+- 2026-12-30 CORE R150: [synthetic retrieval scope baseline](../../financial-concepts/CORE_R150_WALLET_MODEL_RETRIEVAL_FIXTURE_BASELINE_2026-12-30.md); deterministic four cases and adverse distractor/tie, no model execution or authority.
