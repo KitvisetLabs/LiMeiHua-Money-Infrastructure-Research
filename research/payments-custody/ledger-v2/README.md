@@ -433,3 +433,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R205: [synthetic challenge scope capsule](../../financial-concepts/CORE_R205_WALLET_GTE_CHALLENGE_CAPSULE_SCOPE_2026-12-30.md), fixed challenge A/B not trusted freshness.
 
 - 2026-12-30 CORE R206: [actual stale trace rewrap adverse](../../financial-concepts/CORE_R206_WALLET_GTE_CHALLENGE_REWRAP_ADVERSE_2026-12-30.md), new challenge label alone no trusted response or freshness.
+
+- 2026-12-30 CORE R207: [challenge byte evidence vs freshness](../../financial-concepts/CORE_R207_WALLET_GTE_CHALLENGE_PROOF_FRESHNESS_SCOPE_2026-12-30.md), freshness/auth always false even matching replay.
