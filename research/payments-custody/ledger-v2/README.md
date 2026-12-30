@@ -405,3 +405,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R191: [persisted selector co-restore adverse](../../financial-concepts/CORE_R191_WALLET_GTE_PERSISTED_SELECTOR_RESTORE_2026-12-30.md), no trusted current state.
 
 - 2026-12-30 CORE R192: [neutral selector availability](../../financial-concepts/CORE_R192_WALLET_GTE_SELECTOR_NEUTRAL_UNAVAILABILITY_2026-12-30.md), malformed/absent same marker, no creation or authority.
+
+- 2026-12-30 CORE R193: [exact selector content scope](../../financial-concepts/CORE_R193_WALLET_GTE_SELECTOR_CONTENT_SCOPE_2026-12-30.md), cohashed wrong scope denied, valid replacement remains adverse.
