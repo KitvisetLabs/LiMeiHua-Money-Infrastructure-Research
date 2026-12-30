@@ -467,3 +467,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R222: [CHECK and trigger behavior outside selected metadata](../../financial-concepts/CORE_R222_WALLET_GTE_COLUMN_METADATA_CONSTRAINT_LIMIT_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R223: [Selected attached-object inventory](../../financial-concepts/CORE_R223_WALLET_GTE_ATTACHED_OBJECT_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R224: [Selected explicit index and implicit autoindex boundary](../../financial-concepts/CORE_R224_WALLET_GTE_ATTACHED_INDEX_AUTOINDEX_SCOPE_2026-12-30.md), local synthetic only.
