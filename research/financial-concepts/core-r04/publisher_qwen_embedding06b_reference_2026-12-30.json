@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "model": "Qwen/Qwen3-Embedding-0.6B",
+  "revision": "97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "source_tree": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/tree/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3",
+  "source_license_attempt": "https://huggingface.co/Qwen/Qwen3-Embedding-0.6B/blob/97b0c614be4d77ee51c0cef4e5f07c00f9eb65b3/LICENSE",
+  "observed_date_utc": "2026-12-30",
+  "modality_label": "feature-extraction",
+  "license_label": "apache-2.0",
+  "exact_license_text_viewed": null,
+  "repository_display_gb": "1.21",
+  "listed_weight_display_gb": "1.19",
+  "actual_weight_bytes_verified": null,
+  "local_runtime_fit_verified": null,
+  "actual_model_run_eligible": false
+}
