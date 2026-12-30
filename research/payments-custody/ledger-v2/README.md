@@ -345,3 +345,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R161: [neutral localized synthetic retrieval labels](../../financial-concepts/CORE_R161_WALLET_RETRIEVAL_LOCALIZED_NEUTRAL_SCOPE_2026-12-30.md); Thai/English draft, invalid marker or unknown locale holds; no current proof or authority.
 
 - 2026-12-30 CORE R162: [synthetic fixture path restriction](../../financial-concepts/CORE_R162_WALLET_RETRIEVAL_PATH_SCOPE_2026-12-30.md); valid external symlink still held, no missing-file creation, race-safe authority not proven.
+
+- 2026-12-30 CORE R163: [actual synthetic path replacement adverse](../../financial-concepts/CORE_R163_WALLET_RETRIEVAL_PATH_REPLACEMENT_ADVERSE_2026-12-30.md); checked path later replaced by valid different object still matches, not object continuity.
