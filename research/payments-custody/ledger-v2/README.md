@@ -375,3 +375,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R176: [expected local synthetic generation](../../financial-concepts/CORE_R176_WALLET_GTE_LOCAL_GENERATION_SCOPE_2026-12-30.md); unchanged receipt contents with changed generation held against stale expectation, no global current proof.
 
 - 2026-12-30 CORE R177: [separately persisted synthetic generation anchor](../../financial-concepts/CORE_R177_WALLET_GTE_INDEPENDENT_GENERATION_ANCHOR_SCOPE_2026-12-30.md); pair rollback held but co-rollback passes, no trusted origin/global state.
+
+- 2026-12-30 CORE R178: [synthetic receiver generation expectation](../../financial-concepts/CORE_R178_WALLET_GTE_RECEIVER_GENERATION_EXPECTATION_SCOPE_2026-12-30.md); fixed expected holds co-rollback, changed receiver passes; no trusted clock/authority.
