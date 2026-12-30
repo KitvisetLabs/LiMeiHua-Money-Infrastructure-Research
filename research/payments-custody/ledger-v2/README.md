@@ -503,3 +503,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R240: [purpose no-read control](../../financial-concepts/CORE_R240_WALLET_GTE_PURPOSE_NO_READ_CONTROL_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R241: [canonical declared purpose receipt](../../financial-concepts/CORE_R241_WALLET_GTE_PURPOSE_RECEIPT_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R242: [actual purpose receipt control](../../financial-concepts/CORE_R242_WALLET_GTE_ACTUAL_PURPOSE_RECEIPT_CONTROL_2026-12-30.md), synthetic local only.
