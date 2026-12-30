@@ -465,3 +465,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R193: [exact selector content scope](research/financial-concepts/CORE_R193_WALLET_GTE_SELECTOR_CONTENT_SCOPE_2026-12-30.md), cohashed wrong scope denied, valid replacement remains adverse.
 
 - 2026-12-30 CORE R194: [independent selector content gate](research/financial-concepts/CORE_R194_WALLET_GTE_INDEPENDENT_SELECTOR_CONTENT_GATE_2026-12-30.md), valid record replacement cannot change independently selected scope alone.
+
+- 2026-12-30 CORE R195: [actual content selector restore boundary](research/financial-concepts/CORE_R195_WALLET_GTE_CONTENT_SELECTOR_RESTORE_2026-12-30.md), independent3 rejects restored2, cochanged declaration adverse.
