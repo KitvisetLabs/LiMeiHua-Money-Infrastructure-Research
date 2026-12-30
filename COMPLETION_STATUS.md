@@ -345,3 +345,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R133: [raw strict JSON gate](research/financial-concepts/CORE_R133_WALLET_MODEL_RAW_JSON_GATE_2026-12-30.md); actual fixture serialized, duplicate keys and malformed/oversize inputs rejected; no model run or authority.
 
 - 2026-12-30 CORE R134: [independent response envelope scope](research/financial-concepts/CORE_R134_WALLET_MODEL_RESPONSE_ENVELOPE_2026-12-30.md); actual local fixture rows, wrong version/purpose/duplicate/authority rejected; no external auth/inference.
+
+- 2026-12-30 CORE R135: [independent baseline digest](research/financial-concepts/CORE_R135_WALLET_MODEL_BASELINE_DIGEST_2026-12-30.md); exact bytes evaluated without reread; changed manifest+digest fail local pin; no model inference or authority.
