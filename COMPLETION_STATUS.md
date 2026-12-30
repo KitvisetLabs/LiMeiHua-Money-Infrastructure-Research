@@ -469,3 +469,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R195: [actual content selector restore boundary](research/financial-concepts/CORE_R195_WALLET_GTE_CONTENT_SELECTOR_RESTORE_2026-12-30.md), independent3 rejects restored2, cochanged declaration adverse.
 
 - 2026-12-30 CORE R196: [durable declaration co-restore adverse](research/financial-concepts/CORE_R196_WALLET_GTE_DURABLE_DECLARATION_CORESTORE_2026-12-30.md), exact domain and all four restored files still not trusted freshness.
+
+- 2026-12-30 CORE R197: [complete independent local scope manifest](research/financial-concepts/CORE_R197_WALLET_GTE_FULL_SCOPE_MANIFEST_2026-12-30.md), four sequential observations only, no authority.
