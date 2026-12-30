@@ -495,3 +495,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R227: [Explicit local trigger identity purpose](CORE_R227_WALLET_GTE_DECLARED_TRIGGER_IDENTITY_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R228: [Actual trigger destination affinity adverse](CORE_R228_WALLET_GTE_TRIGGER_DESTINATION_BEHAVIOR_ADVERSE_2026-12-30.md), local synthetic only.
+
+- 2026-12-30 CORE R229: [Explicit local trigger source/destination schema](CORE_R229_WALLET_GTE_TRIGGER_ENDPOINT_SCHEMA_SCOPE_2026-12-30.md), synthetic only.
