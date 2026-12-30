@@ -662,3 +662,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R268: [unsampled transition scope](research/financial-concepts/CORE_R268_WALLET_GTE_UNSAMPLED_TRANSITION_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R269: [trace coverage declaration scope](research/financial-concepts/CORE_R269_WALLET_GTE_TRACE_COVERAGE_DECLARATION_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R270: [actual sample coverage scope](research/financial-concepts/CORE_R270_WALLET_GTE_ACTUAL_SAMPLE_COVERAGE_SCOPE_2026-12-30.md), synthetic local only.
