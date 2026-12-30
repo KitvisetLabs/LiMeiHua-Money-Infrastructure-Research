@@ -689,3 +689,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R278: [actual review mode cochange scope](research/financial-concepts/CORE_R278_WALLET_GTE_ACTUAL_REVIEW_MODE_COCHANGE_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R279: [durable review mode scope](research/financial-concepts/CORE_R279_WALLET_GTE_DURABLE_REVIEW_MODE_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R280: [durable review mode restore scope](research/financial-concepts/CORE_R280_WALLET_GTE_DURABLE_REVIEW_MODE_RESTORE_SCOPE_2026-12-30.md), synthetic local only.
