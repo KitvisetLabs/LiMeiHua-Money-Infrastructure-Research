@@ -524,3 +524,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R199: [explicit sequential neutral marker](research/financial-concepts/CORE_R199_WALLET_GTE_SEQUENTIAL_NEUTRAL_STATUS_2026-12-30.md), simultaneous proof false even mixed capture.
 
 - 2026-12-30 CORE R200: [strict localized sequential status](research/financial-concepts/CORE_R200_WALLET_GTE_SEQUENTIAL_LOCALIZED_SCOPE_2026-12-30.md), forged simultaneous state denied, no authority.
+
+- 2026-12-30 CORE R201: [independent exact manifest digest](research/financial-concepts/CORE_R201_WALLET_GTE_MANIFEST_DIGEST_SCOPE_2026-12-30.md), sequential only; no trusted origin.
