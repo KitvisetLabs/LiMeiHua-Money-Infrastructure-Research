@@ -359,3 +359,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R168: [persisted GTE metadata selection context](../../financial-concepts/CORE_R168_WALLET_GTE_SELECTION_RECEIPT_SCOPE_2026-12-30.md); actual reopen, rights flag mutation or run-purpose request held; no artifact or authority.
 
 - 2026-12-30 CORE R169: [frozen metadata selection digest](../../financial-concepts/CORE_R169_WALLET_GTE_SELECTION_FROZEN_DIGEST_SCOPE_2026-12-30.md); actual read-only receipt mismatch held, source/rights/run authority not proven.
+
+- 2026-12-30 CORE R170: [synthetic recipient-purpose metadata presentation](../../financial-concepts/CORE_R170_WALLET_GTE_SELECTION_RECIPIENT_SCOPE_2026-12-30.md); valid context not authenticated recipient or authority, invalid held.
