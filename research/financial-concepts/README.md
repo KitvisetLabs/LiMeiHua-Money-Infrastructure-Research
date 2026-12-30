@@ -533,3 +533,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R246: [actual persisted epoch cochange](CORE_R246_WALLET_GTE_ACTUAL_PERSISTED_EPOCH_COCHANGE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R247: [epoch endpoint linkage scope](CORE_R247_WALLET_GTE_EPOCH_ENDPOINT_LINKAGE_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R248: [actual epoch phase mismatch](CORE_R248_WALLET_GTE_ACTUAL_EPOCH_PHASE_LINKAGE_2026-12-30.md), synthetic local only.
