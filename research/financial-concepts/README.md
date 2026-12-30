@@ -343,3 +343,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R151: [strict synthetic source manifest admission](CORE_R151_WALLET_RETRIEVAL_STRICT_SOURCE_SCOPE_2026-12-30.md); duplicate IDs including irrelevant scope and malformed records hold; no model or authority.
 
 - 2026-12-30 CORE R152: [raw synthetic retrieval manifest byte and duplicate-key gate](CORE_R152_WALLET_RETRIEVAL_RAW_MANIFEST_SCOPE_2026-12-30.md); matching recomputed hash cannot admit duplicate JSON keys; no provenance/model/authority.
+
+- 2026-12-30 CORE R153: [frozen synthetic retrieval manifest pointer](CORE_R153_WALLET_RETRIEVAL_FROZEN_MANIFEST_PIN_2026-12-30.md); retained raw co-change acceptance but frozen independent-at-read pin rejects; no model or authority.
