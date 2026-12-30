@@ -620,3 +620,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R247: [epoch endpoint linkage scope](research/financial-concepts/CORE_R247_WALLET_GTE_EPOCH_ENDPOINT_LINKAGE_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R248: [actual epoch phase mismatch](research/financial-concepts/CORE_R248_WALLET_GTE_ACTUAL_EPOCH_PHASE_LINKAGE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R249: [actual all-state restore adverse](research/financial-concepts/CORE_R249_WALLET_GTE_ALL_STATE_RESTORE_ADVERSE_2026-12-30.md), synthetic only.
