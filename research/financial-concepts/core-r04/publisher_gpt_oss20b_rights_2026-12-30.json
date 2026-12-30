@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "model": "openai/gpt-oss-20b",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "observed_date_utc": "2026-12-30",
+  "license_url": "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/LICENSE",
+  "usage_policy_url": "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/USAGE_POLICY",
+  "index_url": "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/model.safetensors.index.json",
+  "exact_license_text_viewed": true,
+  "exact_usage_policy_text_viewed": true,
+  "index_filename_page_viewed": true,
+  "index_mapping_body_verified": null,
+  "actual_weight_bytes_verified": null,
+  "actual_dependency_rights_verified": null,
+  "actual_use_compliance_verified": null,
+  "actual_model_run_eligible": false
+}
