@@ -581,3 +581,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R224: [Selected explicit index and implicit autoindex boundary](research/financial-concepts/CORE_R224_WALLET_GTE_ATTACHED_INDEX_AUTOINDEX_SCOPE_2026-12-30.md), local synthetic only.
 
 - 2026-12-30 CORE R225: [Indirect local trigger dependency adverse](research/financial-concepts/CORE_R225_WALLET_GTE_INDIRECT_TRIGGER_DEPENDENCY_ADVERSE_2026-12-30.md), local synthetic only.
+
+- 2026-12-30 CORE R226: [Main trigger inventory explicit local purpose](research/financial-concepts/CORE_R226_WALLET_GTE_ALL_TRIGGER_INVENTORY_SCOPE_2026-12-30.md), synthetic only.
