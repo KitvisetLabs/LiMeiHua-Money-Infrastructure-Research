@@ -457,3 +457,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R189: [actual closed-file restore adverse](research/financial-concepts/CORE_R189_WALLET_GTE_CONTENT_ANCHOR_RESTORE_2026-12-30.md), generation2 restored match not fresh authority.
 
 - 2026-12-30 CORE R190: [versioned local restore scope](research/financial-concepts/CORE_R190_WALLET_GTE_VERSIONED_ANCHOR_RESTORE_SCOPE_2026-12-30.md), selected generation3 denies old pair+anchor2, old selector adverse.
+
+- 2026-12-30 CORE R191: [persisted selector co-restore adverse](research/financial-concepts/CORE_R191_WALLET_GTE_PERSISTED_SELECTOR_RESTORE_2026-12-30.md), no trusted current state.
