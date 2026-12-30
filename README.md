@@ -656,3 +656,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R265: [same descriptor rewrite scope](research/financial-concepts/CORE_R265_WALLET_GTE_SAME_DESCRIPTOR_REWRITE_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R266: [same descriptor restore scope](research/financial-concepts/CORE_R266_WALLET_GTE_SAME_DESCRIPTOR_RESTORE_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R267: [transition log scope](research/financial-concepts/CORE_R267_WALLET_GTE_TRANSITION_LOG_SCOPE_2026-12-30.md), synthetic local only.
