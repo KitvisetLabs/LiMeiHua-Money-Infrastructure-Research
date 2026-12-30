@@ -381,3 +381,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R179: [synthetic receiver scope/generation context](../../financial-concepts/CORE_R179_WALLET_GTE_RECEIVER_SCOPE_GENERATION_2026-12-30.md); exact context required, no authenticated recipient/global proof.
 
 - 2026-12-30 CORE R180: [neutral local metadata availability](../../financial-concepts/CORE_R180_WALLET_GTE_NEUTRAL_AVAILABILITY_SCOPE_2026-12-30.md); unavailable vs stale hold, no identifiers or global/current proof.
+
+- 2026-12-30 CORE R181: [strict localized neutral availability](../../financial-concepts/CORE_R181_WALLET_GTE_LOCALIZED_AVAILABILITY_2026-12-30.md), no authority; next minimize absent/corrupt diagnostics.
