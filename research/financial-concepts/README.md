@@ -461,3 +461,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R210: [single local full-scope SQLite snapshot](CORE_R210_WALLET_GTE_SINGLE_SQLITE_SCOPE_SNAPSHOT_2026-12-30.md), actual WAL prior snapshot persists after writer, no global current authority.
 
 - 2026-12-30 CORE R211: [Single DB cardinality and semantic domain adverse](CORE_R211_WALLET_GTE_SINGLE_DB_DUPLICATE_DOMAIN_SCOPE_2026-12-30.md), local synthetic only.
+
+- 2026-12-30 CORE R212: [Atomic local transition commit and rollback](CORE_R212_WALLET_GTE_LOCAL_ATOMIC_TRANSITION_SCOPE_2026-12-30.md), synthetic local only.
