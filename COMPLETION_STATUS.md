@@ -441,3 +441,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R181: [strict localized neutral availability](research/financial-concepts/CORE_R181_WALLET_GTE_LOCALIZED_AVAILABILITY_2026-12-30.md), no authority; next minimize absent/corrupt diagnostics.
 
 - 2026-12-30 CORE R182: [actual error-minimization controls](research/financial-concepts/CORE_R182_WALLET_GTE_ERROR_MINIMIZATION_2026-12-30.md), equal public label across six unavailable causes, no authority or timing protection.
+
+- 2026-12-30 CORE R183: [actual SQLite generation type and coercion boundary](research/financial-concepts/CORE_R183_WALLET_GTE_SQLITE_GENERATION_STORAGE_CLASS_2026-12-30.md), no original type attestation; next distinct wrong-type vs stale classification.
