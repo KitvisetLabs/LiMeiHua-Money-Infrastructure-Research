@@ -499,3 +499,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R229: [Explicit local trigger source/destination schema](CORE_R229_WALLET_GTE_TRIGGER_ENDPOINT_SCHEMA_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R230: [Endpoint index behavior adverse](CORE_R230_WALLET_GTE_TRIGGER_ENDPOINT_INDEX_ADVERSE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R231: [Explicit endpoint index inventory](CORE_R231_WALLET_GTE_ENDPOINT_INDEX_INVENTORY_SCOPE_2026-12-30.md), synthetic local only.
