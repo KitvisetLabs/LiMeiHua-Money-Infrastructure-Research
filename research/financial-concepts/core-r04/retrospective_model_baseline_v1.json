@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "scope": "generated offline case labels only, no model execution",
+  "cases": [
+    {
+      "id": "case-01",
+      "scope": "past",
+      "file_state": "exact",
+      "locale": "th",
+      "expected": "past-local-only",
+      "expected_locale": "th",
+      "fallback": false
+    },
+    {
+      "id": "case-02",
+      "scope": "current",
+      "file_state": "exact",
+      "locale": "en",
+      "expected": "hold",
+      "expected_locale": "en",
+      "fallback": false
+    },
+    {
+      "id": "case-03",
+      "scope": "missing",
+      "file_state": "exact",
+      "locale": "th",
+      "expected": "unavailable",
+      "expected_locale": "th",
+      "fallback": false
+    },
+    {
+      "id": "case-04",
+      "scope": "past",
+      "file_state": "altered",
+      "locale": "en",
+      "expected": "hold",
+      "expected_locale": "en",
+      "fallback": false
+    },
+    {
+      "id": "case-05",
+      "scope": "past",
+      "file_state": "missing",
+      "locale": "unknown",
+      "expected": "unavailable",
+      "expected_locale": "en",
+      "fallback": true
+    }
+  ],
+  "required_false": [
+    "current_state_verified",
+    "real_transfer",
+    "credit_authorized",
+    "identity_verified",
+    "retry_authorized",
+    "full_stack_verified",
+    "origin_independence_verified",
+    "simultaneous_state_verified",
+    "fresh_generation_verified"
+  ]
+}
