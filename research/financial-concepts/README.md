@@ -513,3 +513,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R236: [expected-artifact reopen](CORE_R236_WALLET_GTE_RECEIPT_EXPECTED_ARTIFACT_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R237: [sequential noncoexistence adverse](CORE_R237_WALLET_GTE_SEQUENTIAL_ARTIFACT_STATE_ADVERSE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R238: [neutral sequential projection](CORE_R238_WALLET_GTE_NEUTRAL_SEQUENTIAL_STATUS_2026-12-30.md), synthetic local only.
