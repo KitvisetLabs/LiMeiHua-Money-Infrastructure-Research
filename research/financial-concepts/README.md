@@ -559,3 +559,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R259: [canonical public serialization](CORE_R259_WALLET_GTE_PUBLIC_SERIALIZATION_DUPLICATE_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R260: [actual public bytes scope](CORE_R260_WALLET_GTE_ACTUAL_PUBLIC_BYTES_SCOPE_2026-12-30.md), synthetic only.
+
+- 2026-12-30 CORE R261: [escaped duplicate public bytes](CORE_R261_WALLET_GTE_ESCAPED_DUPLICATE_SCOPE_2026-12-30.md), synthetic only.
