@@ -657,3 +657,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R262: [declared source and content pin scope](research/financial-concepts/CORE_R262_WALLET_GTE_SOURCE_CONTENT_PIN_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R263: [identical file content scope](research/financial-concepts/CORE_R263_WALLET_GTE_IDENTICAL_FILE_CONTENT_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R264: [local file identity scope](research/financial-concepts/CORE_R264_WALLET_GTE_LOCAL_FILE_IDENTITY_SCOPE_2026-12-30.md), synthetic local only.
