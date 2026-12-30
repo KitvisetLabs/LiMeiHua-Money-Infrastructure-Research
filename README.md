@@ -446,3 +446,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R160: [actual local read-only receipt capture](research/financial-concepts/CORE_R160_WALLET_RETRIEVAL_READ_ONLY_SCOPE_2026-12-30.md); old ordinary read creates absent file, read-only doesn't in fixture; no general authority/current proof.
 
 - 2026-12-30 CORE R161: [neutral localized synthetic retrieval labels](research/financial-concepts/CORE_R161_WALLET_RETRIEVAL_LOCALIZED_NEUTRAL_SCOPE_2026-12-30.md); Thai/English draft, invalid marker or unknown locale holds; no current proof or authority.
+
+- 2026-12-30 CORE R162: [synthetic fixture path restriction](research/financial-concepts/CORE_R162_WALLET_RETRIEVAL_PATH_SCOPE_2026-12-30.md); valid external symlink still held, no missing-file creation, race-safe authority not proven.
