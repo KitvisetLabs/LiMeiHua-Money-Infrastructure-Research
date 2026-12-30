@@ -405,3 +405,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R136: [receiver response digest and co-change limit](research/financial-concepts/CORE_R136_WALLET_MODEL_RECEIVER_RESPONSE_DIGEST_2026-12-30.md); actual SQLite output independently oracle-matched; recomputed whitespace digest passes, authority change fails; no provenance/inference.
 
 - 2026-12-30 CORE R137: [local fixture origin admission scope](research/financial-concepts/CORE_R137_WALLET_MODEL_ORIGIN_ADMISSION_SCOPE_2026-12-30.md); actual host response local only; origin label not authenticated/model execution or authority.
+
+- 2026-12-30 CORE R138: [persisted admission record exact reopen](research/financial-concepts/CORE_R138_WALLET_MODEL_ADMISSION_RECORD_REOPEN_2026-12-30.md); actual local SQLite record mutation model execution rejected, no model run or authorization.
