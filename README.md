@@ -678,3 +678,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R276: [actual sample label no downgrade scope](research/financial-concepts/CORE_R276_WALLET_GTE_ACTUAL_SAMPLE_LABEL_NO_DOWNGRADE_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R277: [independent review mode scope](research/financial-concepts/CORE_R277_WALLET_GTE_INDEPENDENT_REVIEW_MODE_PIN_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R278: [actual review mode cochange scope](research/financial-concepts/CORE_R278_WALLET_GTE_ACTUAL_REVIEW_MODE_COCHANGE_SCOPE_2026-12-30.md), synthetic local only.
