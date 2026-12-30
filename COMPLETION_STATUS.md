@@ -333,3 +333,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R127 actual post-final local V2 mutation](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R127_WALLET_V2_POST_FINAL_CAPTURE_ADVERSE_2026-12-30.md): both samples match, post-final commit changes content and reread holds; no enduring/current authority, model evaluation unrun.
 
 - [R128 retrospective V2 public status](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R128_WALLET_V2_RETROSPECTIVE_PUBLIC_SCOPE_2026-12-30.md): actual post-final mutation still historical-only status, independent current read holds, no authority.
+
+- [R129 exact retrospective request scope](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research/blob/main/research/financial-concepts/CORE_R129_WALLET_V2_RETROSPECTIVE_REQUEST_SCOPE_2026-12-30.md): actual past-only scope local, current request hold before capture; no authority.
