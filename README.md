@@ -494,3 +494,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R184: [separate strict generation status V2](research/financial-concepts/CORE_R184_WALLET_GTE_STRICT_GENERATION_STATUS_2026-12-30.md), wrong storage types generic hold before mismatch; no authority.
 
 - 2026-12-30 CORE R185: [actual malformed anchor/pair asymmetry](research/financial-concepts/CORE_R185_WALLET_GTE_ANCHOR_TYPE_ASYMMETRY_2026-12-30.md), local status only, no authority.
+
+- 2026-12-30 CORE R186: [separate V3 validated local mismatch](research/financial-concepts/CORE_R186_WALLET_GTE_VALIDATED_MISMATCH_SCOPE_2026-12-30.md), malformed content no longer classified as meaningful generation mismatch.
