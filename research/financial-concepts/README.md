@@ -547,3 +547,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R253: [complete expected purpose and version](CORE_R253_WALLET_GTE_COMPLETE_PURPOSE_VERSION_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R254: [actual purpose/version restore](CORE_R254_WALLET_GTE_ACTUAL_PURPOSE_VERSION_RESTORE_2026-12-30.md), synthetic only.
+
+- 2026-12-30 CORE R255: [neutral public purpose-stage diagnostic](CORE_R255_WALLET_GTE_NEUTRAL_PURPOSE_STAGE_SCOPE_2026-12-30.md), synthetic only.
