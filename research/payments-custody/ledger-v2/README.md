@@ -459,3 +459,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R218: [Fixed local declaration schema definition](../../financial-concepts/CORE_R218_WALLET_GTE_DECLARATION_SCHEMA_DEFINITION_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R219: [Selected six local schema definitions](../../financial-concepts/CORE_R219_WALLET_GTE_SELECTED_SIX_SCHEMA_DEFINITIONS_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R220: [Literal schema false hold and unrelated-object limitation](../../financial-concepts/CORE_R220_WALLET_GTE_SCHEMA_LITERAL_EQUIVALENCE_LIMIT_2026-12-30.md), local synthetic only.
