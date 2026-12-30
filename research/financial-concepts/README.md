@@ -333,3 +333,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R146: [smaller candidate exact rights text observation](CORE_R146_WALLET_MODEL_SMALLER_CANDIDATE_RIGHTS_SCOPE_2026-12-30.md); exact license/policy read, index mapping unavailable, no compliance/eligibility or execution.
 
 - 2026-12-30 CORE R147: [Qwen9B pinned tree reference](CORE_R147_WALLET_MODEL_QWEN9B_PINNED_REFERENCE_SCOPE_2026-12-30.md); rounded displayed file sizes and exact rights text, no local fit/eligibility/execution.
+
+- 2026-12-30 CORE R148: [exact index route metadata scope](CORE_R148_WALLET_MODEL_INDEX_RECEIPT_SCOPE_2026-12-30.md); redirect ETag label observed, body and bytes unavailable, no model eligibility/execution.

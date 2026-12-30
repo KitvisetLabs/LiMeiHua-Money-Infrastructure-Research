@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "model": "openai/gpt-oss-20b",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "observation_date_utc": "2026-12-30",
+  "source": "https://huggingface.co/openai/gpt-oss-20b/resolve/6cee5e81ee83917806bbde320786a8fb61efebee/model.safetensors.index.json?download=true",
+  "observed_redirect_etag_label": "ae08521471ab125be4af84d0e51ecfc245830119",
+  "observed_media_type": "text/plain",
+  "accessible_mapping_body": null,
+  "actual_index_bytes_verified": null,
+  "actual_weight_bytes_verified": null,
+  "actual_model_run_eligible": false
+}
