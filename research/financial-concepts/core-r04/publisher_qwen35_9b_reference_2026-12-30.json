@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "model": "Qwen/Qwen3.5-9B",
+  "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "source_tree": "https://huggingface.co/Qwen/Qwen3.5-9B/tree/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "source_license": "https://huggingface.co/Qwen/Qwen3.5-9B/blob/c202236235762e1c871ad0ccb60c8ee5ba337b9a/LICENSE",
+  "observed_date_utc": "2026-12-30",
+  "modality_label": "image-text-to-text",
+  "license_label": "apache-2.0",
+  "exact_license_text_viewed": true,
+  "repository_display_gb": "19.3",
+  "listed_shard_display_gb": [
+    "5.28",
+    "5.34",
+    "5.37",
+    "3.33"
+  ],
+  "index_filename_listed": true,
+  "actual_weight_bytes_verified": null,
+  "actual_dependency_rights_verified": null,
+  "local_runtime_fit_verified": null,
+  "actual_model_run_eligible": false
+}

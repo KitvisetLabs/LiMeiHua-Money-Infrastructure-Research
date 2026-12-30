@@ -423,3 +423,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R145: [smaller candidate publisher resource scope](research/financial-concepts/CORE_R145_WALLET_MODEL_SMALLER_CANDIDATE_RESOURCE_SCOPE_2026-12-30.md); observed gpt-oss20b metadata size/variants, no local fit/eligibility/execution.
 
 - 2026-12-30 CORE R146: [smaller candidate exact rights text observation](research/financial-concepts/CORE_R146_WALLET_MODEL_SMALLER_CANDIDATE_RIGHTS_SCOPE_2026-12-30.md); exact license/policy read, index mapping unavailable, no compliance/eligibility or execution.
+
+- 2026-12-30 CORE R147: [Qwen9B pinned tree reference](research/financial-concepts/CORE_R147_WALLET_MODEL_QWEN9B_PINNED_REFERENCE_SCOPE_2026-12-30.md); rounded displayed file sizes and exact rights text, no local fit/eligibility/execution.
