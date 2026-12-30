@@ -476,3 +476,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R175: [actual two-connection WAL snapshot](research/financial-concepts/CORE_R175_WALLET_GTE_LOCAL_WAL_SNAPSHOT_SCOPE_2026-12-30.md); writer commits, existing reader sees older content while fresh read holds, no global proof.
 
 - 2026-12-30 CORE R176: [expected local synthetic generation](research/financial-concepts/CORE_R176_WALLET_GTE_LOCAL_GENERATION_SCOPE_2026-12-30.md); unchanged receipt contents with changed generation held against stale expectation, no global current proof.
+
+- 2026-12-30 CORE R177: [separately persisted synthetic generation anchor](research/financial-concepts/CORE_R177_WALLET_GTE_INDEPENDENT_GENERATION_ANCHOR_SCOPE_2026-12-30.md); pair rollback held but co-rollback passes, no trusted origin/global state.
