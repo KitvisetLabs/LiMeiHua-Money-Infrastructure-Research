@@ -507,3 +507,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R187: [separate anchor content/digest](research/financial-concepts/CORE_R187_WALLET_GTE_ANCHOR_CONTENT_DIGEST_2026-12-30.md), actual co-change adverse controls, no authority.
 
 - 2026-12-30 CORE R188: [composed neutral content anchor projection](research/financial-concepts/CORE_R188_WALLET_GTE_CONTENT_ANCHOR_PROJECTION_2026-12-30.md), integer-only/cochanged denied; no authority.
+
+- 2026-12-30 CORE R189: [actual closed-file restore adverse](research/financial-concepts/CORE_R189_WALLET_GTE_CONTENT_ANCHOR_RESTORE_2026-12-30.md), generation2 restored match not fresh authority.
