@@ -472,3 +472,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R173: [single local synthetic metadata pair transaction capture](research/financial-concepts/CORE_R173_WALLET_GTE_LOCAL_PAIR_CAPTURE_SCOPE_2026-12-30.md); later mutation old capture still matches, fresh holds, no global current proof.
 
 - 2026-12-30 CORE R174: [actual local pair rollback/reopen](research/financial-concepts/CORE_R174_WALLET_GTE_LOCAL_PAIR_ROLLBACK_SCOPE_2026-12-30.md); graceful rollback restores pair, committed partial invalid state holds, no crash/global guarantee.
+
+- 2026-12-30 CORE R175: [actual two-connection WAL snapshot](research/financial-concepts/CORE_R175_WALLET_GTE_LOCAL_WAL_SNAPSHOT_SCOPE_2026-12-30.md); writer commits, existing reader sees older content while fresh read holds, no global proof.
