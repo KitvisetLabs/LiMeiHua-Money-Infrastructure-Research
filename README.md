@@ -548,3 +548,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R211: [Single DB cardinality and semantic domain adverse](research/financial-concepts/CORE_R211_WALLET_GTE_SINGLE_DB_DUPLICATE_DOMAIN_SCOPE_2026-12-30.md), local synthetic only.
 
 - 2026-12-30 CORE R212: [Atomic local transition commit and rollback](research/financial-concepts/CORE_R212_WALLET_GTE_LOCAL_ATOMIC_TRANSITION_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R213: [Actual local database snapshot co-restore adverse](research/financial-concepts/CORE_R213_WALLET_GTE_LOCAL_SNAPSHOT_CORESTORE_SCOPE_2026-12-30.md), synthetic local only.
