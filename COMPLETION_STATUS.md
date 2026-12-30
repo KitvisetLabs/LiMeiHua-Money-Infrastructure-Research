@@ -557,3 +557,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R239: [declared sequential observation purpose](research/financial-concepts/CORE_R239_WALLET_GTE_DECLARED_OBSERVATION_PURPOSE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R240: [purpose no-read control](research/financial-concepts/CORE_R240_WALLET_GTE_PURPOSE_NO_READ_CONTROL_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R241: [canonical declared purpose receipt](research/financial-concepts/CORE_R241_WALLET_GTE_PURPOSE_RECEIPT_SCOPE_2026-12-30.md), synthetic local only.
