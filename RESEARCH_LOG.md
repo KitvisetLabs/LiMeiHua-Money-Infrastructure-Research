@@ -419,3 +419,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R143: [actual publisher metadata refresh](research/financial-concepts/CORE_R143_WALLET_MODEL_PUBLISHER_METADATA_REFRESH_2026-12-30.md); publisher API fields match registry, no actual model artifact/eligibility/execution.
 
 - 2026-12-30 CORE R144: [publisher artifact listing vs actual resource/rights](research/financial-concepts/CORE_R144_WALLET_MODEL_PUBLISHER_ARTIFACT_SCOPE_2026-12-30.md); metadata size units and license path unavailable, no actual fit/model run.
+
+- 2026-12-30 CORE R145: [smaller candidate publisher resource scope](research/financial-concepts/CORE_R145_WALLET_MODEL_SMALLER_CANDIDATE_RESOURCE_SCOPE_2026-12-30.md); observed gpt-oss20b metadata size/variants, no local fit/eligibility/execution.
