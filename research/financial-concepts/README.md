@@ -475,3 +475,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R217: [Selected local schema type gate](CORE_R217_WALLET_GTE_LOCAL_SCHEMA_TYPE_GATE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R218: [Fixed local declaration schema definition](CORE_R218_WALLET_GTE_DECLARATION_SCHEMA_DEFINITION_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R219: [Selected six local schema definitions](CORE_R219_WALLET_GTE_SELECTED_SIX_SCHEMA_DEFINITIONS_2026-12-30.md), synthetic local only.
