@@ -507,3 +507,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R214: [Read-only local evidence and neutral adverse status](research/financial-concepts/CORE_R214_WALLET_GTE_LOCAL_SNAPSHOT_READ_BOUNDARY_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R215: [Same-generation changed content and restored match](research/financial-concepts/CORE_R215_WALLET_GTE_SAME_GENERATION_CONTENT_REPLACEMENT_2026-12-30.md), synthetic local only.
+
+- 2026-12-30 CORE R216: [Local schema substitution adverse](research/financial-concepts/CORE_R216_WALLET_GTE_LOCAL_SCHEMA_SUBSTITUTION_BOUNDARY_2026-12-30.md), local content only, not schema attestation.
