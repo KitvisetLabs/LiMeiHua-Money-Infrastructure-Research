@@ -543,3 +543,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R260: [actual public bytes scope](../../financial-concepts/CORE_R260_WALLET_GTE_ACTUAL_PUBLIC_BYTES_SCOPE_2026-12-30.md), synthetic only.
 
 - 2026-12-30 CORE R261: [escaped duplicate public bytes](../../financial-concepts/CORE_R261_WALLET_GTE_ESCAPED_DUPLICATE_SCOPE_2026-12-30.md), synthetic only.
+
+- 2026-12-30 CORE R262: [declared source and content pin scope](../../financial-concepts/CORE_R262_WALLET_GTE_SOURCE_CONTENT_PIN_SCOPE_2026-12-30.md), synthetic only.
