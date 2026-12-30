@@ -522,3 +522,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R198: [actual sequential manifest adverse](research/financial-concepts/CORE_R198_WALLET_GTE_SEQUENTIAL_MANIFEST_ADVERSE_2026-12-30.md), four matching reads without joint state; no authority.
 
 - 2026-12-30 CORE R199: [explicit sequential neutral marker](research/financial-concepts/CORE_R199_WALLET_GTE_SEQUENTIAL_NEUTRAL_STATUS_2026-12-30.md), simultaneous proof false even mixed capture.
+
+- 2026-12-30 CORE R200: [strict localized sequential status](research/financial-concepts/CORE_R200_WALLET_GTE_SEQUENTIAL_LOCALIZED_SCOPE_2026-12-30.md), forged simultaneous state denied, no authority.
