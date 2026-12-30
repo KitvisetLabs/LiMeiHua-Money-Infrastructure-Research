@@ -549,3 +549,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R208: [actual local sequential reread comparison](research/financial-concepts/CORE_R208_WALLET_GTE_CHALLENGE_CURRENT_REREAD_SCOPE_2026-12-30.md), mutation held, restore matches; no history/freshness authority.
 
 - 2026-12-30 CORE R209: [actual mixed-state reread adverse](research/financial-concepts/CORE_R209_WALLET_GTE_REREAD_MIXED_STATE_ADVERSE_2026-12-30.md), fresh sequential comparison not joint state.
+
+- 2026-12-30 CORE R210: [single local full-scope SQLite snapshot](research/financial-concepts/CORE_R210_WALLET_GTE_SINGLE_SQLITE_SCOPE_SNAPSHOT_2026-12-30.md), actual WAL prior snapshot persists after writer, no global current authority.
