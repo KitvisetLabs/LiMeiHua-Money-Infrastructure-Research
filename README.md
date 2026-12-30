@@ -426,3 +426,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R150: [synthetic retrieval scope baseline](research/financial-concepts/CORE_R150_WALLET_MODEL_RETRIEVAL_FIXTURE_BASELINE_2026-12-30.md); deterministic four cases and adverse distractor/tie, no model execution or authority.
 
 - 2026-12-30 CORE R151: [strict synthetic source manifest admission](research/financial-concepts/CORE_R151_WALLET_RETRIEVAL_STRICT_SOURCE_SCOPE_2026-12-30.md); duplicate IDs including irrelevant scope and malformed records hold; no model or authority.
+
+- 2026-12-30 CORE R152: [raw synthetic retrieval manifest byte and duplicate-key gate](research/financial-concepts/CORE_R152_WALLET_RETRIEVAL_RAW_MANIFEST_SCOPE_2026-12-30.md); matching recomputed hash cannot admit duplicate JSON keys; no provenance/model/authority.
