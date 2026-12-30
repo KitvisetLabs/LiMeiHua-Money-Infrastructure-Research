@@ -293,3 +293,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R135: [independent baseline digest](../../financial-concepts/CORE_R135_WALLET_MODEL_BASELINE_DIGEST_2026-12-30.md); exact bytes evaluated without reread; changed manifest+digest fail local pin; no model inference or authority.
 
 - 2026-12-30 CORE R136: [receiver response digest and co-change limit](../../financial-concepts/CORE_R136_WALLET_MODEL_RECEIVER_RESPONSE_DIGEST_2026-12-30.md); actual SQLite output independently oracle-matched; recomputed whitespace digest passes, authority change fails; no provenance/inference.
+
+- 2026-12-30 CORE R137: [local fixture origin admission scope](../../financial-concepts/CORE_R137_WALLET_MODEL_ORIGIN_ADMISSION_SCOPE_2026-12-30.md); actual host response local only; origin label not authenticated/model execution or authority.
