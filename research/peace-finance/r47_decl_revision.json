@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R47",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "f235d91d3a91bbb2eb0e5b6c58ff117be6e98e50",
+  "parent_fixture_blob": "a4c9f66fa73de03f019fca153cb6736923b681c7",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R48 independent declaration revision evidence receipt"
+}

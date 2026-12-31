@@ -741,3 +741,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R359](../../financial-concepts/CORE_R359_WALLET_GTE_OBSERVATION_META_DECLARATION_FILE_2026-12-31.md) bounded named artifact synthetic only.
 
 - [R360](../../financial-concepts/CORE_R360_WALLET_GTE_OBSERVATION_META_DECLARATION_STAT_2026-12-31.md) local stat observation synthetic only.
+
+- [R361](../../financial-concepts/CORE_R361_WALLET_GTE_OBSERVATION_STAT_DECLARATION_2026-12-31.md) stat declaration synthetic only.
