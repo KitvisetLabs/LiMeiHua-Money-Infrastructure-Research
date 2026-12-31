@@ -149,3 +149,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R48](R48_DECLARATION_REVISION_EVIDENCE_RECEIPT_2026-12-31.md) independent evidence receipt desk only.
 
 - [PEACE-R49](R49_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2026-12-31.md) independent receipt evidence declaration desk only.
+
+- [PEACE-R50](R50_RECEIPT_DECLARATION_REVISION_2026-12-31.md) declaration revision desk only.

@@ -1,0 +1,2 @@
+# R364 canonical synthetic metadata declaration
+Kanutsanan Pongpanna · original A. Canonical file metadata tuple and file digest role ≤1024; independently pinned local R363 code 73c15e4b0c446d1a3a4123321cd66faf3d7cafe5. Five adverse role/bytes/oversize/repinned digest/stat controls hold. No continuity or actual authority. [Code](core-r04/wallet_gte_r364_stat_meta_decl.py) [test](core-r04/test_wallet_gte_r364_stat_meta_decl.py). Next R365 named artifact.
