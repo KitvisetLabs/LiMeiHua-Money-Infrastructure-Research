@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R38",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "4ccb3073345eedaa0ebf7b5f117759afc5dec974",
+  "parent_fixture_blob": "3977a4c748e3f2a1e37ad3bb4e1947c91ec4d109",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R39 receipt declaration current evidence receipt scope"
+}

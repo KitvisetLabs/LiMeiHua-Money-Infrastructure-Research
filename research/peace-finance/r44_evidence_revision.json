@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R44",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "4ccb3073345eedaa0ebf7b5f117759afc5dec974",
+  "parent_fixture_blob": "07453eb4c9b544a3634197d81e9810b886c6dbe1",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R45 scoped evidence revision receipt and review"
+}

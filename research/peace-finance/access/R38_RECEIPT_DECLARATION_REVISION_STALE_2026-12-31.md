@@ -1,0 +1,3 @@
+# ACCESS-R38 — receipt evidence declaration version and stale scope
+Kanutsanan Pongpanna · original A separate access lane · 2026-12-31 UTC / 2027-01-01 ICT
+R37 fictional declaration now expected revision1, separate role/source/digest. Six changes re-pinned, missing record and same-version mutated candidate held, eight controls. Exact shared4–6/10 toy only; no actual financial authority, fees/people/access/funds/peace; rights held1. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) and [WB RPW](https://remittanceprices.worldbank.org/methodology) scope only. [JSON](r38_receipt_decl_revision.json), [verifier](verify_r38.py). Next current receipt evidence scope.
