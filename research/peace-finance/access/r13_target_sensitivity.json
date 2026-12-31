@@ -1,0 +1,14 @@
+{
+  "task": "LMH-PEACE-ACCESS-R13",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "885855a53fa31fabcd7756e525a05f92ae1a5ed3",
+  "parent_fixture_blob": "12c1ce1210881dcda35248b111dcb40b9eb9f0bd",
+  "interval_fixture_blob": "069a81061b698c029853709b6f59b219578c6e27",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R14 target bounds when strata cannot be observed"
+}

@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R19",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "885855a53fa31fabcd7756e525a05f92ae1a5ed3",
+  "parent_fixture_blob": "2b271c09a0544d1aa62715ab43f9571edce12bdd",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R20 desk history checkpoint vs incomplete chain"
+}

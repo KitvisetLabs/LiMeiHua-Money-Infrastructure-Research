@@ -85,3 +85,7 @@ jobs:
         run: python3 research/peace-finance/verify_r18.py
       - name: Verify LMH PEACE ACCESS R12 common target
         run: python3 research/peace-finance/access/verify_r12.py
+      - name: Verify LMH PEACE R19 revision history
+        run: python3 research/peace-finance/verify_r19.py
+      - name: Verify LMH PEACE ACCESS R13 target sensitivity
+        run: python3 research/peace-finance/access/verify_r13.py

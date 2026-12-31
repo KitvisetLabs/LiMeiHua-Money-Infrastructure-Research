@@ -1,0 +1,3 @@
+# CORE R333 — declaration artifact metadata
+Kanutsanan Pongpanna · original A retrieval · 31 ธันวาคม 2026
+R332 bounded local artifact now has separate observed file metadata snapshot before and after read. Four single-field mutations, boolean, wrong role and missing file held. Exact current local match only; not durable provenance, authority or continuity. No actual people, funds/payment, model operation. Prior 885855a53fa31fabcd7756e525a05f92ae1a5ed3; [Python stat](https://docs.python.org/3/library/pathlib.html#pathlib.Path.stat), original fixture/code. Next declare scoped artifact metadata separately. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata.py).

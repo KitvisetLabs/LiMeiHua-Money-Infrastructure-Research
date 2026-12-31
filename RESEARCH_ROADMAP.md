@@ -119,3 +119,5 @@ Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_
 - LMH-PEACE-ACCESS-R11: [group mix denominator scope](research/peace-finance/access/R11_GROUP_MIX_COMPARABILITY_2026-12-31.md); separate A access scope.
 
 - [R332 declaration artifact](research/financial-concepts/CORE_R332_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_DECLARATION_ARTIFACT_2026-12-31.md) original retrieval; [PEACE-R18](research/peace-finance/R18_NOTICE_DESK_REVIEW_REFERENCE_2026-12-31.md) independent local review reference; [ACCESS-R12](research/peace-finance/access/R12_COMMON_TARGET_STANDARDIZATION_2026-12-31.md) common target mix. Three distinct A sublanes, no actual funds, approval, access or peace.
+
+- [R333 artifact metadata](research/financial-concepts/CORE_R333_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_DECLARATION_ARTIFACT_METADATA_2026-12-31.md) original retrieval; [PEACE-R19](research/peace-finance/R19_REVIEW_REVISION_HISTORY_2026-12-31.md) revision history; [ACCESS-R13](research/peace-finance/access/R13_TARGET_SENSITIVITY_ABSENT_STRATUM_2026-12-31.md) target sensitivity. Three distinct synthetic A tasks.
