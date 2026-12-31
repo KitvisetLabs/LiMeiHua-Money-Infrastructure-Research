@@ -1,0 +1,42 @@
+{
+  "task": "LMH-PEACE-R26",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "742663ee295126720bd32e3ddb7517fd6cc55a98",
+  "parent_fixture_blob": "800e8789eadbd288adb412b787cbcfa2e6c9b39e",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "desk": {
+    "categories": [
+      "prevention",
+      "civilian-continuity",
+      "recovery"
+    ],
+    "needs": [
+      30,
+      40,
+      50
+    ],
+    "category_ceiling": [
+      30,
+      30,
+      30
+    ],
+    "reserve": 10,
+    "baseline": [
+      30,
+      30,
+      30
+    ],
+    "leakage": [
+      20,
+      30,
+      40
+    ],
+    "local_review": false
+  },
+  "next": "R27 category-specific unmet needs sensitivity, scope declaration separately"
+}

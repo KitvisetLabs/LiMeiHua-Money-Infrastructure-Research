@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R20",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "742663ee295126720bd32e3ddb7517fd6cc55a98",
+  "parent_fixture_blob": "a2fa26fd1606bcd5201fa355632b53b8c4190579",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R21 asymmetric exclusions known relation and reporting"
+}
