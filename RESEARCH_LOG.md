@@ -707,3 +707,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-31 CORE R287: [current receipt lifecycle scope](research/financial-concepts/CORE_R287_WALLET_GTE_CURRENT_RECEIPT_LIFECYCLE_SCOPE_2026-12-31.md), synthetic only; restoration is not continuity.
 
 - 2026-12-31 CORE R288: [canonical context bytes](research/financial-concepts/CORE_R288_WALLET_GTE_CURRENT_RECEIPT_CONTEXT_BYTES_SCOPE_2026-12-31.md), synthetic only; no trusted provenance.
+
+- 2026-12-31 CORE R289: [request manifest scope](research/financial-concepts/CORE_R289_WALLET_GTE_RECEIPT_REQUEST_MANIFEST_SCOPE_2026-12-31.md), synthetic only; no authenticated authority.
