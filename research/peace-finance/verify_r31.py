@@ -117,7 +117,7 @@ def check_evidence(raw,digest):
 v31=json.loads((here/"r31_reconciled_evidence.json").read_text(encoding="utf-8"))
 raw=(here/"r30_ceiling_evidence.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v31["parent_fixture_blob"]
 assert v31["actual_people"]==0 and v31["actual_finance"] is v31["actual_notice_sent"] is v31["actual_approval"] is v31["actual_release"] is v31["empirical_peace_effect"] is None
-def second(bounds,role):
+def secondary_observation(bounds,role):
     return {"scope":"fictional-secondary-reserve-observation","bounds":bounds,"role":role,"primary_digest":ep,"source":v31["parent_fixture_blob"],"approval":None}
 def reconcile(bounds,role):
     if role!="fictional-second-desk" or check_evidence(expected30,ep)!="desk_evidence_only":return "held_scope"
@@ -125,10 +125,10 @@ def reconcile(bounds,role):
     return (lo,hi,"held_local_review") if lo<=hi else "held_conflict"
 assert [reconcile(b,"fictional-second-desk") for b in v31["second_bounds"]]==[(7,8,"held_local_review"),"held_conflict",(6,8,"held_local_review")]
 assert reconcile([7,9],"fictional-independent-desk")=="held_scope"
-secondary=enc(second([7,9],"fictional-second-desk"));sr=pin(secondary)
+secondary=enc(secondary_observation([7,9],"fictional-second-desk"));sr=pin(secondary)
 def review(raw,digest):
     return "held_local_review" if raw==secondary and digest==sr else "held_scope"
 assert review(secondary,sr)=="held_local_review"
 for k,val in (("role","requester"),("source","wrong"),("primary_digest","wrong"),("approval",True)):
-    bad=second([7,9],"fictional-second-desk");bad[k]=val;r=enc(bad);assert review(r,pin(r))=="held_scope"
+    bad=secondary_observation([7,9],"fictional-second-desk");bad[k]=val;r=enc(bad);assert review(r,pin(r))=="held_scope"
 print("PEACE R31: two concordant hypothetical intersections, conflicting/same-role held, no local approval.")

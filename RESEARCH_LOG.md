@@ -879,3 +879,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R344 bounded metadata artifact](research/financial-concepts/CORE_R344_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_FILE_METADATA_DECLARATION_ARTIFACT_2026-12-31.md) retrieval; [PEACE-R30](research/peace-finance/R30_RESERVE_CEILING_INDEPENDENT_EVIDENCE_2026-12-31.md) reserve ceiling and independent evidence desk; [ACCESS-R24](research/peace-finance/access/R24_CONFLICTING_RELATION_EVIDENCE_2026-12-31.md) conflicting constraints. Distinct A tasks.
 
 - [R345 metadata snapshot](research/financial-concepts/CORE_R345_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_FILE_METADATA_DECLARATION_ARTIFACT_METADATA_2026-12-31.md) retrieval; [PEACE-R31](research/peace-finance/R31_RECONCILED_RESERVE_EVIDENCE_LOCAL_REVIEW_2026-12-31.md) reconciled reserve desk; [ACCESS-R25](research/peace-finance/access/R25_EVIDENCE_ROLE_INDEPENDENCE_CONFLICT_2026-12-31.md) evidence role scope. Distinct A tasks.
+
+- R31 verifier correction: failed CI53006043308 job164123878896, helper name shadowing fixed; no weakened checks or altered fixtures.
