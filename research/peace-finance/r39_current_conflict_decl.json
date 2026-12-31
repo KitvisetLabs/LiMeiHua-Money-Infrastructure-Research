@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R39",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "405541a382d62e2e2bdc29316f9f2f70d8dfee65",
+  "parent_fixture_blob": "ac58ec0d3bbef06bc198cc7e9b142f9b7ce139ca",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R40 independent current conflict declaration request receipt scope"
+}

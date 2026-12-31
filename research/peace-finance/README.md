@@ -127,3 +127,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R37](R37_CONFLICT_REVIEW_EVIDENCE_FRESHNESS_2026-12-31.md) conflict evidence freshness desk only.
 
 - [PEACE-R38](R38_CONFLICT_FRESHNESS_DECLARATION_2026-12-31.md) freshness declaration desk only.
+
+- [PEACE-R39](R39_CURRENT_CONFLICT_DECLARATION_ROLE_STALE_2026-12-31.md) current conflict declaration desk only.
