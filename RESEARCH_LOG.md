@@ -891,3 +891,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R348 correction checkout failure CI53010574824/job164139098317, old code861d2c655bfb516be6b11e3a9c367ffc32879240 test80701dfc7d5ab4a9b44f6ad4fffa79d43502ac14, short module/test path only.
 
 - [R349 current metadata declaration](research/financial-concepts/CORE_R349_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_SNAPSHOT_METADATA_DECLARATION_2026-12-31.md) retrieval; [PEACE-R35](research/peace-finance/R35_INDEPENDENT_CONFLICT_RESOLUTION_DESK_2026-12-31.md) unresolved conflict desk; [ACCESS-R29](research/peace-finance/access/R29_EXPECTED_REVISION_DIGEST_SCOPE_2026-12-31.md) separate expected revision. Distinct A tasks.
+
+- [R350 bounded current metadata file](research/financial-concepts/CORE_R350_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_SNAPSHOT_METADATA_DECLARATION_FILE_2026-12-31.md) retrieval; [PEACE-R36](research/peace-finance/R36_CONFLICT_REVIEW_EVIDENCE_MUTATION_2026-12-31.md) conflict evidence mutation; [ACCESS-R30](research/peace-finance/access/R30_EXPECTED_REVISION_DECLARATION_SOURCE_STALE_2026-12-31.md) independent revision declaration. Distinct A tasks.

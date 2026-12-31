@@ -1,0 +1,3 @@
+# CORE R350 — bounded current metadata declaration file
+Kanutsanan Pongpanna · original A · 2026-12-31 UTC / 2027-01-01 ICT
+R349 current metadata declaration now separately stored in named local synthetic artifact ≤1024 bytes. Six adverse missing/mismatched/re-pinned/oversized/wrong name held. Bounded short filenames retain R184 checkout failure correction (CI53010574824 then successful53010884636). No actual continuity, funds/authority/people or model execution. [Python pathlib](https://docs.python.org/3/library/pathlib.html), original fixture. Next file metadata. [test](core-r04/test_wallet_gte_r350_snapshot_metadata_file.py).

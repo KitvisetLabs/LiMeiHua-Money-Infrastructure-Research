@@ -71,3 +71,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R28](R28_ROLE_REVISION_DIGEST_2026-12-31.md) separate role digest toy only.
 
 - [ACCESS-R29](R29_EXPECTED_REVISION_DIGEST_SCOPE_2026-12-31.md) expected revision digest toy only.
+
+- [ACCESS-R30](R30_EXPECTED_REVISION_DECLARATION_SOURCE_STALE_2026-12-31.md) independent revision declaration toy only.

@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R30",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "e7765a075bd78c54a4f83b7340325e4264904726",
+  "parent_fixture_blob": "3acfca049aebe2ebb9b6e15b0b7548ea02932015",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R31 distinct declaration role and candidate evidence digest cross-check"
+}

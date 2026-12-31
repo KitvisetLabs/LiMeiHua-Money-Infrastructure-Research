@@ -121,3 +121,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R34](R34_CATEGORY_RESERVE_REVISION_CONFLICT_2026-12-31.md) protected category revision conflict desk only.
 
 - [PEACE-R35](R35_INDEPENDENT_CONFLICT_RESOLUTION_DESK_2026-12-31.md) unresolved conflict resolution desk only.
+
+- [PEACE-R36](R36_CONFLICT_REVIEW_EVIDENCE_MUTATION_2026-12-31.md) conflict evidence mutation desk only.

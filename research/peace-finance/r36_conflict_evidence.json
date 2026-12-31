@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R36",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "e7765a075bd78c54a4f83b7340325e4264904726",
+  "parent_fixture_blob": "9516affdbeb52340efbf7ee274ae762197f6a551",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R37 independently scoped conflict review evidence freshness"
+}

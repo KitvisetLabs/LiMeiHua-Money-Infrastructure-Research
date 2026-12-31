@@ -153,3 +153,7 @@ jobs:
         run: python3 research/peace-finance/verify_r35.py
       - name: Verify LMH PEACE ACCESS R29 expected revision
         run: python3 research/peace-finance/access/verify_r29.py
+      - name: Verify LMH PEACE R36 conflict evidence
+        run: python3 research/peace-finance/verify_r36.py
+      - name: Verify LMH PEACE ACCESS R30 revision declaration
+        run: python3 research/peace-finance/access/verify_r30.py

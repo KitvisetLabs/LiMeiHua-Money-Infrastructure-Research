@@ -737,3 +737,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R348 [artifact metadata](CORE_R348_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_FILE_METADATA_SNAPSHOT_DECLARATION_ARTIFACT_METADATA_2026-12-31.md); synthetic only.
 
 - R349 [current metadata declaration](CORE_R349_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_SNAPSHOT_METADATA_DECLARATION_2026-12-31.md); synthetic only, short names.
+
+- R350 [bounded metadata file](CORE_R350_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_SNAPSHOT_METADATA_DECLARATION_FILE_2026-12-31.md); synthetic only, short names.
