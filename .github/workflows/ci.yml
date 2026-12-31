@@ -25,3 +25,5 @@ jobs:
         run: npm run typecheck
       - name: Run tests
         run: npm test
+      - name: Verify LMH PEACE R01 illustrative arithmetic
+        run: python3 research/peace-finance/verify_toy.py

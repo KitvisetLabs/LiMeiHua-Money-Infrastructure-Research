@@ -1,0 +1,33 @@
+# ระบบการเงินโลกที่เอื้อต่อสันติภาพ / Peace-supportive global finance
+
+**LMH-PEACE-R01 · เจ้าของ Kanutsanan Pongpanna · 31 ธันวาคม 2026**  
+ชุด A สายย่อยใหม่ใน LMH เพิ่มจากสาย canonical 9 components และ R315 retrieval ไม่ทดแทนหรือนับซ้ำงานเดิม. คำถาม: โครงสร้างการเงินระหว่างประเทศใดลดภาระและความไม่เป็นธรรมที่สัมพันธ์กับความขัดแย้งได้ โดยไม่กำหนดความเชื่อ ไม่บังคับเข้าร่วม และรักษาสิทธิ? งานนี้เป็นข้อเสนอและเลขตัวอย่างสมมติ ไม่ใช่คำแนะนำลงทุน/ระบบเปิดบริการจริง/ข้อพิสูจน์สันติภาพ.
+
+## สถาปัตยกรรมเชิงแนวคิด
+1. **ทางเลือกของประชาชน:** ช่องทางเงินสด/ออฟไลน์และแบบช่วยเหลือ, ภาษาท้องถิ่น, ผู้พิการ, ผู้ขาดเอกสารหรืออินเทอร์เน็ต; eligibility และการยืนยันบุคคลต้องมีกระบวนการเป็นธรรมและอุทธรณ์ ไม่ใช้ศาสนา เชื้อชาติ คะแนนศักดิ์สิทธิ์ หรือความเห็นการเมือง. แนวคิด verified-human UBI ของเจ้าของใช้ศึกษารูปแบบการเข้าถึงโดยสมัครใจและจัดทำความเป็นไปได้ของแหล่งทุน ไม่ยืนยันว่ามีทุน/การแจกจ่ายพร้อม.
+2. **การชำระข้ามพรมแดน:** กรอบ interoperable messages/receipts (ISO 20022 เป็นมาตรฐานที่ศึกษาจาก CPMI), เปิดทางเลือกหลายผู้ให้บริการ, แสดงค่าธรรมเนียมและอัตราแลกเปลี่ยนก่อนตัดสินใจ, ตรวจความครบถ้วนและไม่รับรองผลหากหลักฐานขาด. ศึกษา Bitcoin/Taproot Assets/Lightning ของ LMH คู่กับ conventional rails โดยแยกความเสี่ยงสภาพคล่อง FX volatility, custody, network outages และความสามารถถอนออกได้; ไม่จำเป็นต้องเลือกสินทรัพย์เดียวหรือบังคับใช้ token.
+3. **ความเป็นส่วนตัว:** เก็บเท่าที่จำเป็น, จำกัดการเข้าถึงและระยะเวลา, มีทางแก้ข้อมูลผิด, สถิติรวมไม่เปิดเผยบุคคล, ไม่มี surveillance/คะแนนบุคคล; กฎการป้องกันอาชญากรรมและข้อกำหนดข้ามเขตอำนาจต้องเป็นไปตามกฎหมายและตรวจสอบความได้สัดส่วนแยกต่างหาก.
+4. **ธรรมาภิบาลแบบไม่บังคับ:** กติกาสาธารณะและแก้ไขโดยมีตัวแทนกลุ่มผู้ได้รับผลกระทบ/ประเทศเล็ก, เปิดเผยผลประโยชน์ทับซ้อนและผลประเมิน; มีผู้ตรวจอิสระ, conflict/appeal, ช่องทางคืนทางเลือก และไม่ระงับสิทธิพื้นฐานเพื่อบังคับความเชื่อ. ผู้ใช้มีทางเลือกถอนออกโดยไม่ถูกลงโทษ. ไม่มี AI ที่มีอำนาจทางการเงินหรือตัดสินสิทธิเอง.
+5. **การตรวจสอบ:** แยกคำขอ/การดำเนินการ/หลักฐาน settlement, ป้องกัน false positive, มี hold และช่องทางช่วยเหลือ. แยกรายงาน policy จากผลทดสอบ และไม่ตีความการผ่าน fixture เป็นความปลอดภัยในการผลิตจริง.
+
+## การเปรียบเทียบสมมติ R01
+กลุ่มสมมติสองกลุ่ม กลุ่มละ 100 attempts; appeal eligible กลุ่มละ 10. Average fee เป็นค่าเฉลี่ยของเปอร์เซ็นต์สมมติแบบน้ำหนักกลุ่มเท่ากัน (ไม่ใช่ค่าใช้จ่ายจริง). Gap = |success pct G1 − G2|. 
+|กรณี|อัตราสำเร็จรวม|ช่องว่างกลุ่ม (pp)|ค่าธรรมเนียมเฉลี่ยสมมติ|สัดส่วน appeal resolved|
+|---|---:|---:|---:|---:|
+|A ระบบแยกส่วน|75%|30|4.5%|50%|
+|B interoperability อย่างเดียว|86%|20|3%|55%|
+|C interoperability + access/appeal|91%|6|2.75%|80%|
+
+C มีค่าตัวอย่างดีขึ้นกว่ากรณี A/B ภายใต้ inputs ที่แต่งขึ้น แต่ไม่ใช่ผลจากประเทศ/คนจริง และไม่ใช่การประมาณเชิงเหตุ. C ยังไม่มีหลักฐานผ่านสิทธิหรือผลจริง; ต้องถือ held ก่อนพิจารณาการนำไปใช้. ไม่สร้างคะแนนรวมที่แลกสิทธิกับความเร็ว. หากเกิดการเลือกปฏิบัติ ขาด appeal หรือ privacy test ไม่ผ่าน ให้ถือไม่ผ่านแม้ throughput สูง. ตัวเลขทั้งหมดใน [JSON](hypotheses.json) และ [verifier](verify_toy.py) คำนวณใหม่ได้. 
+
+## ตัวชี้วัดและการวิจัยต่อ
+- Access/success/fee ตามกลุ่ม (Findex เป็นกรอบวัดการเข้าถึง ไม่ใช่สมาชิก LMH), accessibility failures, unexpected rejection, complaint resolution, time to appeal, perceived fairness.
+- UN SDG16.3.3 access dispute resolution, 16.7.2 perceived inclusive decisions, 16.b.1 discrimination: proxy สังคมที่วัดแยกจากประสิทธิภาพการเงิน. ไม่ตีความความสัมพันธ์เป็นสาเหตุสันติภาพ; ควบคุมความขัดแย้งเดิม สถาบัน รายได้ ภูมิศาสตร์ และการเลือกเข้าโครงการ.
+- R02: pre-register น้ำหนักกลุ่ม/ความไม่แน่นอนและ adverse fixture matrix: outage, exclusion, fee shock, mistaken denial, complaint bottleneck, data breach. R03: ตรวจสิทธิ/ความเสมอภาคโดยอิสระ; ทดสอบกับคนจริงได้ต่อเมื่อมี consent, ethics/legal review, safety/privacy protocol และการอนุมัติจริง. ไม่มีการทดลองกับเงินจริงในการศึกษานี้.
+- Crosswalk [Love Money](https://github.com/KitvisetLabs/Love-Money-AI-GPTs) ประวัติศาสตร์เงินและการค้าระหว่างประเทศ, [LKL](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research) อภิธรรมเป็นกรอบด้านจริยธรรม/การแยกเงื่อนไข, [KC](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research) สันติภาพเป็นเป้าหมาย ไม่อ้างความศักดิ์สิทธิ์หรือผลเชิงเหตุ. กรณีประวัติศาสตร์ [US–Siam Treaty 1833 Art.6](https://www.govinfo.gov/content/pkg/STATUTE-8/pdf/STATUTE-8-Pg454.pdf#page=2) ขอบเขตการระงับหนี้เฉพาะสนธิสัญญา และ [Treaty 1856 Art.VIII](https://tile.loc.gov/storage-services/service/ll/lltreaties/lltreaties-ustbv011/lltreaties-ustbv011.pdf#page=1003) กระบวนการประเมินข้อพิพาทร่วม เป็นโจทย์เปรียบเทียบเชิงประวัติศาสตร์ต่อไป ไม่ใช่สิทธิทั่วไปหรือข้อพิสูจน์สันติภาพ.
+
+## แหล่งอ้างอิงทางการ (ตรวจ 2026-12-31)
+- [BIS/CPMI cross-border payments programme](https://www.bis.org/committees/cpmi/cross-border-payments/overview) วัตถุประสงค์ต้นทุน ความเร็ว การเข้าถึง ความโปร่งใส; [CPMI ISO 20022 harmonisation](https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report) แนวทางข้อมูล ไม่ใช่ผล LMH.
+- [World Bank Global Findex 2025](https://www.worldbank.org/en/publication/globalfindex) กรอบข้อมูล survey ด้านการเข้าถึงบริการเงิน/ดิจิทัล.
+- [United Nations SDG16](https://sdgs.un.org/goals/goal16) ตัวชี้วัดสิทธิ/ความยุติธรรม; [metadata16.3.3](https://unstats.un.org/sdgs/metadata/files/Metadata-16-03-03.pdf) นิยามตัวชี้วัด.
+แหล่งข้างต้นอ้างลิงก์และสังเคราะห์เอง ไม่มีการคัดลอกตัวฉบับหรือ microdata; ไม่กล่าวว่าเป็น open source license ทั้งหมด. Original synthetic data under repository terms; external sources retain respective rights. No live finance or empirical peace efficacy.

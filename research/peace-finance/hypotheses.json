@@ -1,0 +1,131 @@
+{
+  "task_id": "LMH-PEACE-R01",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_track": "A: LiMeiHua-Money-Infrastructure-Research",
+  "separate_from": "LMH-CORE-R315",
+  "date": "2026-12-31",
+  "status": "desk hypothesis; synthetic arithmetic only",
+  "sources": [
+    {
+      "url": "https://www.bis.org/committees/cpmi/cross-border-payments/overview",
+      "scope": "CPMI programme objectives and interoperability",
+      "rights": "link and original synthesis only"
+    },
+    {
+      "url": "https://www.bis.org/publications/harmonised-iso-20022-data-requirements-enhancing-cross-border-payments-updated-report",
+      "scope": "harmonised messaging guidance, not outcomes",
+      "rights": "link and original synthesis only"
+    },
+    {
+      "url": "https://www.worldbank.org/en/publication/globalfindex",
+      "scope": "2025 access survey framework",
+      "rights": "link and original synthesis; no microdata copied"
+    },
+    {
+      "url": "https://sdgs.un.org/goals/goal16",
+      "scope": "SDG16 proxies justice and inclusion",
+      "rights": "link and original synthesis only"
+    }
+  ],
+  "hypotheses": [
+    "Lower access barriers and transparent terms may reduce transaction grievances, but peace effects require independent evaluation",
+    "Appeal and voluntary participation may improve perceived procedural fairness; rights cannot be traded for throughput"
+  ],
+  "units": {
+    "attempts_per_group": 100,
+    "group_count": 2,
+    "fee_pct": "hypothetical percent of face value; illustrative"
+  },
+  "scenarios": [
+    {
+      "id": "A",
+      "description": "fragmented baseline",
+      "success": [
+        90,
+        60
+      ],
+      "fee_pct": [
+        3,
+        6
+      ],
+      "appeals_resolved": [
+        8,
+        2
+      ],
+      "appeals_eligible": [
+        10,
+        10
+      ],
+      "rights_gate": "held; no evidence of non-discrimination or access"
+    },
+    {
+      "id": "B",
+      "description": "interoperability-only",
+      "success": [
+        96,
+        76
+      ],
+      "fee_pct": [
+        2,
+        4
+      ],
+      "appeals_resolved": [
+        8,
+        3
+      ],
+      "appeals_eligible": [
+        10,
+        10
+      ],
+      "rights_gate": "held; incomplete appeal and accessibility"
+    },
+    {
+      "id": "C",
+      "description": "interoperability plus access/appeal",
+      "success": [
+        94,
+        88
+      ],
+      "fee_pct": [
+        2.5,
+        3
+      ],
+      "appeals_resolved": [
+        8,
+        8
+      ],
+      "appeals_eligible": [
+        10,
+        10
+      ],
+      "rights_gate": "hypothetical design conditions only; independently unverified"
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "A",
+      "success_pct": 75,
+      "gap_pp": 30,
+      "average_fee_pct": 4.5,
+      "appeal_resolution_pct": 50
+    },
+    {
+      "id": "B",
+      "success_pct": 86,
+      "gap_pp": 20,
+      "average_fee_pct": 3,
+      "appeal_resolution_pct": 55
+    },
+    {
+      "id": "C",
+      "success_pct": 91,
+      "gap_pp": 6,
+      "average_fee_pct": 2.75,
+      "appeal_resolution_pct": 80
+    }
+  ],
+  "actual_finance": null,
+  "empirical_peace_effect": null,
+  "production_readiness": null,
+  "next": "R02 pre-register synthetic failure matrices and uncertainty; compare under group-weight variations, independent rights review before any human study"
+}
