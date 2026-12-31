@@ -65,3 +65,5 @@ Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_
 - LMH-PEACE-R01: [global peace-supportive finance research sublane](research/peace-finance/README.md); separate original A task and roadmap, synthetic scenario comparison only; no peace causality or funds.
 
 - LMH-PEACE-R02: [adverse gates and weighted sensitivity](research/peace-finance/R02_ADVERSE_WEIGHT_GATES_2026-12-31.md) — separate A sublane, synthetic evidence only.
+
+- LMH-PEACE-R03: [draft consent / independent rights review](research/peace-finance/R03_CONSENT_RIGHTS_REVIEW_PROTOCOL_2026-12-31.md) — separate A sublane, no actual human study.

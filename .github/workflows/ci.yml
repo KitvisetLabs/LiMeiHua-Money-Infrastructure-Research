@@ -29,3 +29,5 @@ jobs:
         run: python3 research/peace-finance/verify_toy.py
       - name: Verify LMH PEACE R02 adverse fixtures and weighting
         run: python3 research/peace-finance/verify_r02.py
+      - name: Verify LMH PEACE R03 protocol gates and missingness
+        run: python3 research/peace-finance/verify_r03.py

@@ -1,0 +1,4 @@
+# R317 — แยกไฟล์ metadata declaration ของคู่
+
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · ชุด A retrieval lane เดิม
+ต่อ R316: temporary fixture แยก, จำกัด 1024 ไบต์, pin ไฟล์/คำขอ และ canonical R316 ต้องตรง. ไฟล์หาย, bytes ผิด, repin ผิด, oversized ไม่ผ่าน. คืนไบต์เดิมให้ผลเดิม continuity_verified=False. [โค้ด](core-r04/wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_artifact.py) / [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_artifact.py), original Python standard library fixture. ต่อแยก metadata ของ declaration artifact. [Dhammasaṅgaṇī §§981–983](https://www.wisdomlib.org/buddhism/book/dhammasangani/d/doc4403.html) historical PD; [Agganyani 2016](https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html) citation only. No actual finance/history/authority.

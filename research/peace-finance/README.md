@@ -33,3 +33,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 แหล่งข้างต้นอ้างลิงก์และสังเคราะห์เอง ไม่มีการคัดลอกตัวฉบับหรือ microdata; ไม่กล่าวว่าเป็น open source license ทั้งหมด. Original synthetic data under repository terms; external sources retain respective rights. No live finance or empirical peace efficacy.
 
 - [R02 adverse gates and weighting](R02_ADVERSE_WEIGHT_GATES_2026-12-31.md) — pre-registered synthetic constraints and next task R03.
+
+- [R03 consent and independent rights review](R03_CONSENT_RIGHTS_REVIEW_PROTOCOL_2026-12-31.md) — draft only, no actual approval.

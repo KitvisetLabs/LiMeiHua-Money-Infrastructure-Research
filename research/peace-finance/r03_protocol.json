@@ -1,0 +1,243 @@
+{
+  "task": "LMH-PEACE-R03",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R02",
+  "parent_commit": "0941baa4b3773f49fde92153865bca8ca85a2b39",
+  "parent_fixture_blob": "fad91664e4fbb3b488420de41935000a2d7c2988",
+  "status": "draft protocol only",
+  "actual_reviews": {
+    "ethics_approval": null,
+    "legal_review": null,
+    "independent_rights_review": null,
+    "accessible_consent": null,
+    "withdrawal_path": null,
+    "privacy_plan": null,
+    "independent_appeal": null,
+    "incident_stop_plan": null
+  },
+  "actual_participants": 0,
+  "actual_human_research_authorized": false,
+  "actual_payment": null,
+  "actual_peace_effect": null,
+  "required_gates": [
+    "ethics_approval",
+    "legal_review",
+    "independent_rights_review",
+    "accessible_consent",
+    "withdrawal_path",
+    "privacy_plan",
+    "independent_appeal",
+    "incident_stop_plan"
+  ],
+  "cases": [
+    {
+      "id": "desk-baseline",
+      "gates": {
+        "ethics_approval": null,
+        "legal_review": null,
+        "independent_rights_review": null,
+        "accessible_consent": null,
+        "withdrawal_path": null,
+        "privacy_plan": null,
+        "independent_appeal": null,
+        "incident_stop_plan": null
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "hypothetical-complete",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": true,
+        "independent_rights_review": true,
+        "accessible_consent": true,
+        "withdrawal_path": true,
+        "privacy_plan": true,
+        "independent_appeal": true,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "desk_check_only"
+    },
+    {
+      "id": "missing-ethics_approval",
+      "gates": {
+        "ethics_approval": null,
+        "legal_review": true,
+        "independent_rights_review": true,
+        "accessible_consent": true,
+        "withdrawal_path": true,
+        "privacy_plan": true,
+        "independent_appeal": true,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "missing-legal_review",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": null,
+        "independent_rights_review": true,
+        "accessible_consent": true,
+        "withdrawal_path": true,
+        "privacy_plan": true,
+        "independent_appeal": true,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "missing-independent_rights_review",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": true,
+        "independent_rights_review": null,
+        "accessible_consent": true,
+        "withdrawal_path": true,
+        "privacy_plan": true,
+        "independent_appeal": true,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "missing-accessible_consent",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": true,
+        "independent_rights_review": true,
+        "accessible_consent": null,
+        "withdrawal_path": true,
+        "privacy_plan": true,
+        "independent_appeal": true,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "missing-withdrawal_path",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": true,
+        "independent_rights_review": true,
+        "accessible_consent": true,
+        "withdrawal_path": null,
+        "privacy_plan": true,
+        "independent_appeal": true,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "missing-privacy_plan",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": true,
+        "independent_rights_review": true,
+        "accessible_consent": true,
+        "withdrawal_path": true,
+        "privacy_plan": null,
+        "independent_appeal": true,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "missing-independent_appeal",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": true,
+        "independent_rights_review": true,
+        "accessible_consent": true,
+        "withdrawal_path": true,
+        "privacy_plan": true,
+        "independent_appeal": null,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "missing-incident_stop_plan",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": true,
+        "independent_rights_review": true,
+        "accessible_consent": true,
+        "withdrawal_path": true,
+        "privacy_plan": true,
+        "independent_appeal": true,
+        "incident_stop_plan": null
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "conflicted-reviewer",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": true,
+        "independent_rights_review": true,
+        "accessible_consent": true,
+        "withdrawal_path": true,
+        "privacy_plan": true,
+        "independent_appeal": true,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": false,
+      "withdrawal_penalty": false,
+      "expected": "held"
+    },
+    {
+      "id": "withdrawal-requires-forfeiting-service",
+      "gates": {
+        "ethics_approval": true,
+        "legal_review": true,
+        "independent_rights_review": true,
+        "accessible_consent": true,
+        "withdrawal_path": true,
+        "privacy_plan": true,
+        "independent_appeal": true,
+        "incident_stop_plan": true
+      },
+      "reviewer_independent": true,
+      "withdrawal_penalty": true,
+      "expected": "held"
+    }
+  ],
+  "measurements": {
+    "denominator": "eligible attempts including missing outcomes",
+    "missing_policy": "report missing separately; event-rate bounds known positives/N to (known positives+missing)/N",
+    "appeal_denominator": "all eligible complaints; not only completed",
+    "privacy": "aggregate only; suppress low counts after independent review",
+    "peace_causality": "not measured"
+  },
+  "toy_missing": {
+    "eligible": 100,
+    "known_success": 72,
+    "known_failure": 18,
+    "missing": 10,
+    "lower_pct": 72,
+    "upper_pct": 82,
+    "complete_case_pct": 80
+  },
+  "next": "R04 tabletop missingness and appeal process; no participant contact or real data until approved"
+}
