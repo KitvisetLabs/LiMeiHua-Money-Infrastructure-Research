@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R32",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "e0e8457d0c1ea428915ccd6e0abb1f6ec68af3e5",
+  "parent_fixture_blob": "aecae5a1b9ab5f670501e9e7c335fe7ae58c5057",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R33 candidate snapshot revision declaration"
+}

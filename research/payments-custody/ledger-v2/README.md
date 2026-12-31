@@ -723,3 +723,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R350 [bounded metadata file](../../financial-concepts/CORE_R350_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_SNAPSHOT_METADATA_DECLARATION_FILE_2026-12-31.md); synthetic only, short names.
 
 - R351 [current metadata file snapshot](../../financial-concepts/CORE_R351_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_SNAPSHOT_METADATA_DECLARATION_FILE_META_2026-12-31.md); synthetic only, short names.
+
+- R352 [metadata declaration](../../financial-concepts/CORE_R352_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_SNAPSHOT_FILE_META_DECLARATION_2026-12-31.md); synthetic only, short names.

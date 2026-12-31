@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R38",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "e0e8457d0c1ea428915ccd6e0abb1f6ec68af3e5",
+  "parent_fixture_blob": "8c54203d45e21e9138b7599e46b341538252e803",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R39 current conflict declaration independent role and stale evidence"
+}

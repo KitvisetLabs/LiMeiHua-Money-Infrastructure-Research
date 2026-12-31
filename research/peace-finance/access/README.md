@@ -75,3 +75,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R30](R30_EXPECTED_REVISION_DECLARATION_SOURCE_STALE_2026-12-31.md) independent revision declaration toy only.
 
 - [ACCESS-R31](R31_DECLARATION_ROLE_CANDIDATE_DIGEST_2026-12-31.md) candidate digest link toy only.
+
+- [ACCESS-R32](R32_CANDIDATE_RECORD_REVISION_CROSSCHECK_2026-12-31.md) candidate revision crosscheck toy only.
