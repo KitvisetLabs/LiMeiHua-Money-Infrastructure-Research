@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R22",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "86acdec063a20076f36e232872a2fa61c0069afa",
+  "parent_fixture_blob": "7880d47e616fe5c5b51fd186b8e04042df2f28d2",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R23 evidence scope and interval refinement"
+}

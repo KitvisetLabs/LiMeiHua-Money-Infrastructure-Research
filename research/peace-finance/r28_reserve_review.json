@@ -1,0 +1,49 @@
+{
+  "task": "LMH-PEACE-R28",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "86acdec063a20076f36e232872a2fa61c0069afa",
+  "parent_fixture_blob": "0da9ecef27ea19c9f148e54eaa3f9705c97a069c",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "desk": {
+    "needs": [
+      20,
+      60,
+      40
+    ],
+    "ceilings": [
+      30,
+      30,
+      30
+    ],
+    "reserve": 10,
+    "requests": [
+      [
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        5,
+        5
+      ],
+      [
+        0,
+        11,
+        0
+      ],
+      [
+        10,
+        0,
+        0
+      ]
+    ],
+    "review": "not-performed"
+  },
+  "next": "R29 separate review scope and reserve uncertainty"
+}

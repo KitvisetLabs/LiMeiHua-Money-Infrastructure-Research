@@ -105,3 +105,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R26](R26_LABEL_SCOPE_AND_CATEGORY_NEEDS_2026-12-31.md) declared scope and category-specific civilian needs desk only.
 
 - [PEACE-R27](R27_SCOPE_DECLARATION_AND_NEEDS_SENSITIVITY_2026-12-31.md) separate scope declaration and category needs sensitivity desk only.
+
+- [PEACE-R28](R28_REVIEW_SCOPE_RESERVE_ACTIVATION_DESK_2026-12-31.md) review scope and reserve activation desk only.
