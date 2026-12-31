@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R35",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "0e2c15bd7937e65bbb225d045f1d56df41ed4bec",
+  "parent_fixture_blob": "fa6378152541fdc174c4390a01a568ca5c368136",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R36 independent conflict review evidence vs candidate set mutation"
+}

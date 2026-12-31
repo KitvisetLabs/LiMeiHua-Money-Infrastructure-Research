@@ -1,0 +1,3 @@
+# CORE R349 — canonical current metadata declaration
+Kanutsanan Pongpanna · original A · 2026-12-31 UTC / 2027-01-01 ICT
+R348 local current metadata now canonical declaration role/file digest/metadata. Seven adverse role/bytes/pin/metadata cases held. Bounded short filenames maintain R184 correction (CI53010574824 failed filename length, corrected 0e2c15bd7937e65bbb225d045f1d56df41ed4bec CI53010884636 passed; no fixture/guard weakening). No actual money, authority, people, model operation or durable continuity. [Python hashlib](https://docs.python.org/3/library/hashlib.html), original fixture. Next bounded file. [test](core-r04/test_wallet_gte_r349_snapshot_metadata_decl.py).

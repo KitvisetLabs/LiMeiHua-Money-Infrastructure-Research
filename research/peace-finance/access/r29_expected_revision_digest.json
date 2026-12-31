@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R29",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "0e2c15bd7937e65bbb225d045f1d56df41ed4bec",
+  "parent_fixture_blob": "7d6ed6f075e43c09216a11d848716cacd7ed223a",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R30 expected revision declaration independent source and stale checks"
+}
