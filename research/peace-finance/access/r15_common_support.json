@@ -1,0 +1,26 @@
+{
+  "task": "LMH-PEACE-ACCESS-R15",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "4a74b4c3af9ff67cd50bebd0e7dc95ae083a8696",
+  "parent_fixture_blob": "aab85ff1d451190cad94792d18efba064f584142",
+  "interval_fixture_blob": "069a81061b698c029853709b6f59b219578c6e27",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "target": [
+    20,
+    80
+  ],
+  "a": [
+    20,
+    80
+  ],
+  "b": [
+    80,
+    0
+  ],
+  "next": "R16 selected target scope vs coverage uncertainty"
+}

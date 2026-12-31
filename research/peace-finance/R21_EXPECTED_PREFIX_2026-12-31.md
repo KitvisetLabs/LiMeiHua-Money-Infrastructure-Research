@@ -1,0 +1,3 @@
+# PEACE-R21 — expected prefix reference
+Kanutsanan Pongpanna · original A separate peace lane · 31 ธันวาคม 2026
+R20 history checkpoint now joined to separately scoped expected prefix record (one prior revision). Exact full chain plus prefix matches; eight held: empty/full/wrong suffix/reordered prefix, missing actual prefix, wrong source/approval/scope even repinned. "Independent" is distinct fixture reference only, not external reviewer. No actual people, notice, approval, release, finance or peace. [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) rights-compatible process design inspiration; no external data copied. [JSON](r21_expected_prefix.json), [verifier](verify_r21.py). Next prefix revision changes.

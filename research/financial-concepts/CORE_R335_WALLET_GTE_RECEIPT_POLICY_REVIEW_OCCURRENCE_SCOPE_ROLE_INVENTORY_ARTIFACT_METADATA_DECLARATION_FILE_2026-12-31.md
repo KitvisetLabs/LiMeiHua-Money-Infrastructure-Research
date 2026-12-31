@@ -1,0 +1,3 @@
+# CORE R335 — bounded metadata declaration file
+Kanutsanan Pongpanna · original A retrieval · 31 ธันวาคม 2026
+R334 canonical declaration separately stored as named local fixture ≤1024 bytes. Missing, wrong basename, caller-only/file-only mutations, jointly repinned noncanonical bytes and oversized file held. Restored scope match is not durable continuity or independent authority. Prior 4a74b4c3af9ff67cd50bebd0e7dc95ae083a8696; no people, funds, payments, model operation. [Python pathlib](https://docs.python.org/3/library/pathlib.html), original code. Next independent metadata scope for declaration file. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata_declaration_artifact.py).
