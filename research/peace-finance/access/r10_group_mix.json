@@ -1,0 +1,84 @@
+{
+  "task": "LMH-PEACE-ACCESS-R10",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R09",
+  "parent_commit": "381ea88afab6b8b70d8e7d02b02074169990f8e3",
+  "parent_fixture_blob": "e4b9bcd8adc2bc51b10b437a617da9f641466f51",
+  "status": "fictional comparative sensitivity",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "fee_scope": "required-all-in",
+  "a_groups": [
+    [
+      3,
+      4
+    ],
+    [
+      5,
+      6
+    ]
+  ],
+  "b_groups": [
+    [
+      4,
+      5
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "weights_g1": [
+    20,
+    50,
+    80
+  ],
+  "expected": [
+    {
+      "weight": 20,
+      "a": [
+        4.6,
+        5.6
+      ],
+      "b": [
+        3.2,
+        4.2
+      ],
+      "rank": "toy_b_lower"
+    },
+    {
+      "weight": 50,
+      "a": [
+        4,
+        5
+      ],
+      "b": [
+        3.5,
+        4.5
+      ],
+      "rank": "held_overlap"
+    },
+    {
+      "weight": 80,
+      "a": [
+        3.4,
+        4.4
+      ],
+      "b": [
+        3.8,
+        4.8
+      ],
+      "rank": "held_overlap"
+    }
+  ],
+  "widen_case": {
+    "weight": 20,
+    "b_high_plus": 1,
+    "expected": "held_overlap"
+  },
+  "rights_held": 1,
+  "next": "ACCESS-R11 held mix comparability when group weights unknown or denominators differ"
+}

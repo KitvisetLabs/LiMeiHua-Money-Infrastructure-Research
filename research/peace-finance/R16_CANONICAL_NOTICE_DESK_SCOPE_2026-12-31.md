@@ -1,0 +1,5 @@
+# LMH-PEACE-R16 — canonical change notice digest เฉพาะ desk scope
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A lineage separate R330/ACCESS-R10
+
+ต่อ R15: ใช้ผลตรวจหก fictional cases จาก exact JSON สร้าง local notice bytes ระบุ role=desk-notice-draft, purpose=independent-review-only, recipient placeholder, revision/case/status/change list. Pin ของ bytes แยกจาก notice; wrong role, purpose, recipient, revision, case หรือ change list ถือไว้แม้ re-pin. Notice ของคนละ case ไม่ใช้แทนกัน. Exact notice เป็น desk_notice_match เท่านั้น ไม่ส่งผู้รับ ไม่อนุมัติเผยแพร่หรือตัดสินข้อร้องเรียนจริง. ยืนยัน 6/6 ทำซ้ำได้; ทดสอบ context swaps/re-pins และ trailing bytes. 
+[JSON](r16_notice_scope.json), [verifier](verify_r16.py) ตรวจ exact parent fixture. [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38), [World Bank research ethics](https://dimewiki.worldbank.org/Research_Ethics), [UN SDG16](https://sdgs.un.org/goals/goal16) original synthesis/link only. ต่อ R17 notice provenance. No actual notices, funds, participants, release approval, peace efficacy.

@@ -73,3 +73,7 @@ jobs:
         run: python3 research/peace-finance/verify_r15.py
       - name: Verify LMH PEACE ACCESS R09 comparable intervals
         run: python3 research/peace-finance/access/verify_r09.py
+      - name: Verify LMH PEACE R16 canonical notice
+        run: python3 research/peace-finance/verify_r16.py
+      - name: Verify LMH PEACE ACCESS R10 group mix intervals
+        run: python3 research/peace-finance/access/verify_r10.py

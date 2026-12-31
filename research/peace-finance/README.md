@@ -77,3 +77,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R15 partial vector change notice](R15_PARTIAL_VECTOR_CHANGE_NOTICE_2026-12-31.md) — fictional only.
 
 - [ACCESS-R09 comparable intervals](access/R09_COMPARABLE_SCOPE_INTERVAL_UNCERTAINTY_2026-12-31.md) — independent access lane.
+
+- [R16 canonical local desk notice](R16_CANONICAL_NOTICE_DESK_SCOPE_2026-12-31.md) — no send.
+
+- [ACCESS-R10 interval sensitivity](access/R10_WIDENING_INTERVAL_GROUP_MIX_2026-12-31.md) — independent access lane.

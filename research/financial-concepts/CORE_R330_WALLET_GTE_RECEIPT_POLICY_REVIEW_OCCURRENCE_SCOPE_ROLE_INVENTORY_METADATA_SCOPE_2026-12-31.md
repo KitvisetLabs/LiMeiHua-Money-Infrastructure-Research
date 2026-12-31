@@ -1,0 +1,3 @@
+# R330 — metadata ของ seven-role inventory แยกจากแต่ละ role
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A retrieval.
+ต่อ R329: tuple metadata4 ของ inventory file ตรวจก่อน/หลัง bytes; สลับกับเจ็ด role ไม่ผ่าน, mtime เปลี่ยน held, คืนเดิมผ่าน continuity=false. ไม่อ้างเวลา/ประวัติที่เชื่อถือได้. [โค้ด](core-r04/wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata.py), [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata.py) stdlib fixture original. [Dhammasaṅgaṇī §§981–983](https://www.wisdomlib.org/buddhism/book/dhammasangani/d/doc4403.html) historical PD; [Agganyani 2016](https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html) citation only. No real finance/history.

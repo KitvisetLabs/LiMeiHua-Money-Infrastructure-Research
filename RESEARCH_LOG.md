@@ -839,3 +839,9 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - LMH-PEACE-R15: [partial vector / change notice](research/peace-finance/R15_PARTIAL_VECTOR_CHANGE_NOTICE_2026-12-31.md) — separate A lineage.
 
 - LMH-PEACE-ACCESS-R09: [comparable interval uncertainty](research/peace-finance/access/R09_COMPARABLE_SCOPE_INTERVAL_UNCERTAINTY_2026-12-31.md); separate A access scope.
+
+- R330: [seven-role inventory metadata](research/financial-concepts/CORE_R330_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_METADATA_SCOPE_2026-12-31.md); original retrieval lane.
+
+- LMH-PEACE-R16: [canonical notice desk scope](research/peace-finance/R16_CANONICAL_NOTICE_DESK_SCOPE_2026-12-31.md) — independent A lineage, no send.
+
+- LMH-PEACE-ACCESS-R10: [group mix interval sensitivity](research/peace-finance/access/R10_WIDENING_INTERVAL_GROUP_MIX_2026-12-31.md); separate A access scope.
