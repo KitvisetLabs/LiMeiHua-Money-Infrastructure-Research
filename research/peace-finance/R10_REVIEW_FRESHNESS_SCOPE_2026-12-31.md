@@ -1,0 +1,5 @@
+# LMH-PEACE-R10 — ขอบเขตความสดใหม่ของหลักฐานทบทวน (เวลาแต่งขึ้น)
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · A lineage sublane แยก ACCESS-R04/R324
+
+ต่อ R09: สมมติ clock counter=100 และ max age20, receipt ต้องมี candidate/revision/purpose/clock เดียวกัน. observed95/80 ผ่านเฉพาะ desk_fresh_only (boundary20 inclusive), 79 stale, 101 future, null unknown, wrong clock/revision/purpose held. 8 กรณี 6 held, 2 desk only. ไม่มีเวลาจริงหรือ independent trusted timestamp; ไม่รับรองผู้ตรวจหรืออนุมัติเผยแพร่. แม้ fresh ยังต้องมี independent rights/consent/lineage review และไม่มีสถานะ release approved. 
+[JSON](r10_freshness.json), [verifier](verify_r10.py). [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38), [World Bank research ethics](https://dimewiki.worldbank.org/Research_Ethics), [UN SDG16](https://sdgs.un.org/goals/goal16) citation + original synthesis, no data redistribution. ต่อ R11 changing evidence scope and review staleness. No real participants, finance, peace efficacy or authority.

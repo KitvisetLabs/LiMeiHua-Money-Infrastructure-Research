@@ -803,3 +803,9 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - LMH-PEACE-R09: [release request and evidence pins](research/peace-finance/R09_RELEASE_REQUEST_EVIDENCE_ROLE_PINS_2026-12-31.md) — separate A lineage sublane.
 
 - LMH-PEACE-ACCESS-R03: [deadline and necessary cashout](research/peace-finance/access/R03_DEADLINE_NECESSARY_CASHOUT_SCOPE_2026-12-31.md); separate A access sublane.
+
+- R324: [separate manifest metadata](research/financial-concepts/CORE_R324_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_MANIFEST_METADATA_SCOPE_2026-12-31.md); original retrieval lane.
+
+- LMH-PEACE-R10: [review freshness](research/peace-finance/R10_REVIEW_FRESHNESS_SCOPE_2026-12-31.md) — separate A lineage sublane.
+
+- LMH-PEACE-ACCESS-R04: [stage receipt denominator](research/peace-finance/access/R04_MULTISTAGE_RECEIPT_DENOMINATOR_2026-12-31.md); original A separate access scope.

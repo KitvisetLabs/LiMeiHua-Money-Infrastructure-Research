@@ -1,0 +1,3 @@
+# R324 — metadata ของ manifest แยกจากห้า roles
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A retrieval
+ต่อ R323: ตรวจ tuple metadata 4 ช่องของ manifest ก่อน/หลัง validation; ห้ามสลับกับห้า role เดิม. mtime เปลี่ยนไม่ผ่าน; คืน mtime เดิมผ่าน continuity_verified=False. ไม่รับรอง race/เวลา/ประวัติ. [โค้ด](core-r04/wallet_gte_receipt_policy_review_occurrence_scope_role_manifest_metadata.py), [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_manifest_metadata.py) original stdlib fixture. [Dhammasaṅgaṇī §§981–983](https://www.wisdomlib.org/buddhism/book/dhammasangani/d/doc4403.html) historical PD; [Agganyani 2016](https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html) citation only. No actual finance/authority.

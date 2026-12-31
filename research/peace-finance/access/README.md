@@ -19,3 +19,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R02 cashout and missing denominator](R02_CASHOUT_MISSING_DENOMINATORS_2026-12-31.md) — synthetic sensitivity only.
 
 - [ACCESS-R03 deadline and cashout scope](R03_DEADLINE_NECESSARY_CASHOUT_SCOPE_2026-12-31.md) — fictional only.
+
+- [ACCESS-R04 multistage receipt denominator](R04_MULTISTAGE_RECEIPT_DENOMINATOR_2026-12-31.md) — fictional only.

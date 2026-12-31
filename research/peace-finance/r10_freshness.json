@@ -1,0 +1,96 @@
+{
+  "task": "LMH-PEACE-R10",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R09",
+  "parent_commit": "0935226c6bb7f7cc2cdaef7e3a6efa1a0fb10616",
+  "parent_fixture_blob": "feab9dc43fe3764073445198b1f98cd3c2b5bad2",
+  "status": "fictional clock-scope only",
+  "actual_participants": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_approval": null,
+  "empirical_peace_effect": null,
+  "scope": {
+    "candidate": "toy-c",
+    "revision": "toy-r10",
+    "purpose": "desk-review",
+    "clock": "fictional-counter",
+    "now": 100,
+    "max_age": 20
+  },
+  "cases": [
+    {
+      "id": "recent",
+      "candidate": "toy-c",
+      "revision": "toy-r10",
+      "purpose": "desk-review",
+      "clock": "fictional-counter",
+      "observed": 95,
+      "expected": "desk_fresh_only"
+    },
+    {
+      "id": "boundary",
+      "candidate": "toy-c",
+      "revision": "toy-r10",
+      "purpose": "desk-review",
+      "clock": "fictional-counter",
+      "observed": 80,
+      "expected": "desk_fresh_only"
+    },
+    {
+      "id": "stale",
+      "candidate": "toy-c",
+      "revision": "toy-r10",
+      "purpose": "desk-review",
+      "clock": "fictional-counter",
+      "observed": 79,
+      "expected": "held_stale"
+    },
+    {
+      "id": "future",
+      "candidate": "toy-c",
+      "revision": "toy-r10",
+      "purpose": "desk-review",
+      "clock": "fictional-counter",
+      "observed": 101,
+      "expected": "held_future"
+    },
+    {
+      "id": "unknown",
+      "candidate": "toy-c",
+      "revision": "toy-r10",
+      "purpose": "desk-review",
+      "clock": "fictional-counter",
+      "observed": null,
+      "expected": "held_unknown"
+    },
+    {
+      "id": "wrong-clock",
+      "candidate": "toy-c",
+      "revision": "toy-r10",
+      "purpose": "desk-review",
+      "clock": "untrusted-other",
+      "observed": 95,
+      "expected": "held_scope"
+    },
+    {
+      "id": "wrong-revision",
+      "candidate": "toy-c",
+      "revision": "toy-r09",
+      "purpose": "desk-review",
+      "clock": "fictional-counter",
+      "observed": 95,
+      "expected": "held_scope"
+    },
+    {
+      "id": "release-purpose",
+      "candidate": "toy-c",
+      "revision": "toy-r10",
+      "purpose": "release",
+      "clock": "fictional-counter",
+      "observed": 95,
+      "expected": "held_scope"
+    }
+  ],
+  "next": "R11 independent review staleness on changing evidence scope, no release"
+}

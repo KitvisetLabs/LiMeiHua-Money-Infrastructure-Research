@@ -1,0 +1,158 @@
+{
+  "task": "LMH-PEACE-ACCESS-R04",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R03",
+  "parent_commit": "0935226c6bb7f7cc2cdaef7e3a6efa1a0fb10616",
+  "parent_fixture_blob": "6d9ff0c4865eea6c45fecfd9e1ddbff8e4b187db",
+  "status": "fictional receipt stage controls",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "empirical_peace_effect": null,
+  "deadline": 60,
+  "eligible_ids": [
+    "x1",
+    "x2",
+    "x3",
+    "x4",
+    "x5",
+    "x6"
+  ],
+  "records": [
+    {
+      "id": "x1",
+      "stages": [
+        [
+          "x1",
+          "init",
+          0
+        ],
+        [
+          "x1",
+          "credit",
+          10
+        ],
+        [
+          "x1",
+          "usable",
+          60
+        ]
+      ],
+      "expected": "usable_toy"
+    },
+    {
+      "id": "x2",
+      "stages": [
+        [
+          "x2",
+          "init",
+          0
+        ],
+        [
+          "x2",
+          "credit",
+          10
+        ],
+        [
+          "x2",
+          "usable",
+          61
+        ]
+      ],
+      "expected": "late_toy"
+    },
+    {
+      "id": "x3",
+      "stages": [
+        [
+          "x3",
+          "init",
+          0
+        ],
+        [
+          "x3",
+          "credit",
+          10
+        ]
+      ],
+      "expected": "held_missing"
+    },
+    {
+      "id": "x4",
+      "stages": [
+        [
+          "x4",
+          "init",
+          0
+        ],
+        [
+          "x4",
+          "credit",
+          10
+        ],
+        [
+          "other",
+          "usable",
+          20
+        ]
+      ],
+      "expected": "held_scope"
+    },
+    {
+      "id": "x5",
+      "stages": [
+        [
+          "x5",
+          "init",
+          0
+        ],
+        [
+          "x5",
+          "credit",
+          10
+        ],
+        [
+          "x5",
+          "credit",
+          11
+        ],
+        [
+          "x5",
+          "usable",
+          20
+        ]
+      ],
+      "expected": "held_scope"
+    },
+    {
+      "id": "x6",
+      "stages": [
+        [
+          "x6",
+          "init",
+          0
+        ],
+        [
+          "x6",
+          "credit",
+          10
+        ],
+        [
+          "x6",
+          "usable",
+          5
+        ]
+      ],
+      "expected": "held_scope"
+    }
+  ],
+  "rights_note": "all toy records assumed accessible for this isolated stage test; R03 rights and mandatory cashout gates still required",
+  "expected_bounds": {
+    "known_usable": 1,
+    "known_late": 1,
+    "unknown_or_held": 4,
+    "lower_fraction": "1/6",
+    "upper_fraction": "5/6"
+  },
+  "next": "ACCESS-R05 multistage required cashout, unknown fee scope, rights gates combined; no actual participant"
+}

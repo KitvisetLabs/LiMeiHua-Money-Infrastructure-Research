@@ -53,3 +53,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R09 release request vs evidence role pins](R09_RELEASE_REQUEST_EVIDENCE_ROLE_PINS_2026-12-31.md) — fictional only.
 
 - [ACCESS-R03 deadline / mandatory cashout](access/R03_DEADLINE_NECESSARY_CASHOUT_SCOPE_2026-12-31.md) — separate access lane.
+
+- [R10 review freshness scope](R10_REVIEW_FRESHNESS_SCOPE_2026-12-31.md) — fictional only.
+
+- [ACCESS-R04 multistage receipt/denominator](access/R04_MULTISTAGE_RECEIPT_DENOMINATOR_2026-12-31.md) — independent access lane.

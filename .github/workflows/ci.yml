@@ -49,3 +49,7 @@ jobs:
         run: python3 research/peace-finance/verify_r09.py
       - name: Verify LMH PEACE ACCESS R03 deadline scope
         run: python3 research/peace-finance/access/verify_r03.py
+      - name: Verify LMH PEACE R10 fictional freshness scope
+        run: python3 research/peace-finance/verify_r10.py
+      - name: Verify LMH PEACE ACCESS R04 multistage denominator
+        run: python3 research/peace-finance/access/verify_r04.py

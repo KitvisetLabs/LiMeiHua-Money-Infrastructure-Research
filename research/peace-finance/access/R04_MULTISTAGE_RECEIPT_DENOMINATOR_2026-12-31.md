@@ -1,0 +1,6 @@
+# LMH-PEACE-ACCESS-R04 — receipt หลายขั้นและ denominator ที่คงไว้
+
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · A access lane แยก R10/R324
+ต่อ ACCESS-R03. ชุด IDs สมมติ 6 attempts, ตรึง denominator และแยก receipt init/credit/usable. ทุกขั้นต้อง same fictional ID และลำดับไม่ซ้ำ, timestamps counter offsets sorted. Deadline 60 นาที inclusive: x1 usable at60, x2 late61; x3 missing usable, x4 ID ผิด, x5 duplicate credit, x6 usable ก่อน credit held. ไม่มีการยืนยันเวลาหรือธุรกรรมจริง. Hold ไม่ใช่ late และไม่ลบจาก denominator. Bounds 1/6 ถึง5/6; complete-case 1/2 อาจชวนเข้าใจผิด ไม่ใช่ผลการเข้าถึงจริง. 
+สิทธิ/mandatory cashout/required fees R03 แยกต่างหาก; fixture นี้สมมติ access gates ผ่านเฉพาะ stage test ไม่อนุมัติผู้รับหรือการเผยแพร่. เอกสาร receipt ไม่แทนหลักฐานผู้รับใช้เงินจริง. [JSON](r04_stages.json), [verifier](verify_r04.py).
+[FSB G20 cross-border targets](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) และ [World Bank RPW methodology](https://remittanceprices.worldbank.org/methodology) recipient availability scope; original synthesis, no RPW data. ต่อ ACCESS-R05 integrate cashout/fee/rights toy gates. No actual funds/people/authority/peace.
