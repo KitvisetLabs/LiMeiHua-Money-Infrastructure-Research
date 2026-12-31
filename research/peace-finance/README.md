@@ -131,3 +131,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R39](R39_CURRENT_CONFLICT_DECLARATION_ROLE_STALE_2026-12-31.md) current conflict declaration desk only.
 
 - [PEACE-R40](R40_CURRENT_CONFLICT_REQUEST_RECEIPT_SCOPE_2026-12-31.md) conflict request receipt scope desk only.
+
+- [PEACE-R41](R41_REQUEST_RECEIPT_CURRENT_REVISION_SOURCE_2026-12-31.md) receipt revision desk only.

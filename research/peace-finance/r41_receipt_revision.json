@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R41",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "de6a2f69a4c49588dd1c1d75b10fd2e4f2c3e41e",
+  "parent_fixture_blob": "15f243902356bdf19cab673fdab8d569507fbdf7",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R42 receipt revision evidence scope crosscheck"
+}

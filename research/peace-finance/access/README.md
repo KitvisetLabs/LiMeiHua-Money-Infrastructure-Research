@@ -81,3 +81,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R33](R33_CANDIDATE_SNAPSHOT_REVISION_DECLARATION_2026-12-31.md) candidate snapshot revision toy only.
 
 - [ACCESS-R34](R34_CANDIDATE_SNAPSHOT_VERSION_STALE_2026-12-31.md) stale snapshot version toy only.
+
+- [ACCESS-R35](R35_CANDIDATE_SNAPSHOT_RECEIPT_SCOPE_2026-12-31.md) candidate snapshot receipt toy only.

@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R35",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "de6a2f69a4c49588dd1c1d75b10fd2e4f2c3e41e",
+  "parent_fixture_blob": "f905c549bac67e7047a8ad34c11701d40dd0ba0e",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R36 snapshot receipt revision and stale checks"
+}

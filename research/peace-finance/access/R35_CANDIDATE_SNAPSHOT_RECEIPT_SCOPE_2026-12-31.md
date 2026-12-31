@@ -1,0 +1,3 @@
+# ACCESS-R35 — candidate snapshot receipt scope
+Kanutsanan Pongpanna · original A separate access lane · 2026-12-31 UTC / 2027-01-01 ICT
+R34 expected version1 and snapshot A2/B3 now separate synthetic receipt role/source links both digests. Four changed receipt fields, missing receipt and same-version candidate mutation held. Exact local match shared4–6/10 toy only. No real recipient/authority/people/funds/fees/access/peace; rights held1. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) and [WB RPW](https://remittanceprices.worldbank.org/methodology) scope only. [JSON](r35_snapshot_receipt.json), [verifier](verify_r35.py). Next receipt revision.

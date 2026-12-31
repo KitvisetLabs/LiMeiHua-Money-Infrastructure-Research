@@ -173,3 +173,7 @@ jobs:
         run: python3 research/peace-finance/verify_r40.py
       - name: Verify LMH PEACE ACCESS R34 version scope
         run: python3 research/peace-finance/access/verify_r34.py
+      - name: Verify LMH PEACE R41 receipt revision
+        run: python3 research/peace-finance/verify_r41.py
+      - name: Verify LMH PEACE ACCESS R35 receipt scope
+        run: python3 research/peace-finance/access/verify_r35.py
