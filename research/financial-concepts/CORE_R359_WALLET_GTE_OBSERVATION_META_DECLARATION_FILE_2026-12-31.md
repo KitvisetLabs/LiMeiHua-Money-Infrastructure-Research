@@ -1,0 +1,3 @@
+# R359 named synthetic metadata declaration artifact
+Kanutsanan Pongpanna · original A · local test only
+R358 bytes alone are not a bounded named artifact. Require exact named file, no symlink, ≤1024 bytes and exact caller bytes/digest before prior metadata controls. Missing, altered, oversized, jointly repinned noncanonical and wrong-name files hold. Exact still not continuity or authority. Source: local R358 parent code blob 67bf36c6981f7e0a9864e2f6c6b0f9b282c3dc45, independent synthetic fixture, no external data; next R360 current file metadata snapshot. [Code](core-r04/wallet_gte_r359_obs_meta_decl_file.py) [test](core-r04/test_wallet_gte_r359_obs_meta_decl_file.py).

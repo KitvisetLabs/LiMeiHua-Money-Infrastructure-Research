@@ -755,3 +755,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R357 [declaration file metadata](CORE_R357_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_OBSERVATION_DECLARATION_FILE_METADATA_2026-12-31.md); synthetic only, short names.
 
 - R358 [observation metadata declaration](CORE_R358_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_OBSERVATION_FILE_META_DECLARATION_2026-12-31.md); synthetic only, short names.
+
+- [R359](CORE_R359_WALLET_GTE_OBSERVATION_META_DECLARATION_FILE_2026-12-31.md) bounded named artifact synthetic only.

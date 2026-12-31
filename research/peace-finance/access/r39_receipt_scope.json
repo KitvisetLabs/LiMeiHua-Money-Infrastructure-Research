@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R39",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "9aa0f01af1952f1e216ce613ebae385008532ba3",
+  "parent_fixture_blob": "7753845c3e5b282417c65315834c880106b9567e",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R40 receipt scope revision freshness"
+}
