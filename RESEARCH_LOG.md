@@ -773,3 +773,7 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R317: [separate pair metadata declaration artifact](research/financial-concepts/CORE_R317_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_ARTIFACT_SCOPE_2026-12-31.md); original retrieval lane, no trusted history.
 
 - LMH-PEACE-R03: [draft consent / independent rights review](research/peace-finance/R03_CONSENT_RIGHTS_REVIEW_PROTOCOL_2026-12-31.md) — separate A sublane, no actual human study.
+
+- R318: [separate metadata declaration file metadata](research/financial-concepts/CORE_R318_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_METADATA_SCOPE_2026-12-31.md); original retrieval lane.
+
+- LMH-PEACE-R04: [tabletop appeals and missingness](research/peace-finance/R04_TABLETOP_APPEALS_MISSINGNESS_2026-12-31.md) — separate original A sublane.

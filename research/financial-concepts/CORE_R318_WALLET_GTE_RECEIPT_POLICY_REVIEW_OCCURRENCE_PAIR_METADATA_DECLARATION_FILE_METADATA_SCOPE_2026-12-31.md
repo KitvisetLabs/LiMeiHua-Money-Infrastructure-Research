@@ -1,0 +1,4 @@
+# R318 — metadata ของไฟล์ declaration แยกตามวัตถุ
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · ชุด A retrieval lane เดิม
+
+ต่อ R317: ตรวจ 4 metadata fields ของ pair-metadata-declaration fixture ก่อน/หลัง bounded bytes, แยกจาก pair และ receipt. สลับ metadata, ค่าผิดแต่ละช่อง และ timestamp เปลี่ยนไม่ผ่าน. คืน timestamp เดิมผ่าน continuity_verified=False ไม่ใช่ประวัติที่เชื่อถือได้. [โค้ด](core-r04/wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_metadata.py), [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_metadata.py) original local standard library; ต่อ declaration scope. [Dhammasaṅgaṇī §§981–983](https://www.wisdomlib.org/buddhism/book/dhammasangani/d/doc4403.html) historical PD; [Agganyani 2016](https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html) citation only. No actual funds/history/authority.

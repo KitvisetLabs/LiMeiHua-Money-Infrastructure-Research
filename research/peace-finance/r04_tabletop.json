@@ -1,0 +1,137 @@
+{
+  "task": "LMH-PEACE-R04",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R03",
+  "parent_commit": "ff259a64ca0bac65ee4ebe6cb13278f1ae0edfd4",
+  "parent_protocol_blob": "e473e58300135141155f546ed3c4df2d77828074",
+  "status": "fictional tabletop only",
+  "actual_participants": 0,
+  "actual_appeals": null,
+  "actual_finance": null,
+  "peace_effect": null,
+  "retention": "no real records",
+  "denominator_policy": "all eligible complaints including pending and unknown; complete-case separately",
+  "synthetic_groups": [
+    {
+      "group": "fiction-A",
+      "eligible": 100,
+      "resolved": 60,
+      "unresolved": 20,
+      "pending": 10,
+      "unknown": 10
+    },
+    {
+      "group": "fiction-B",
+      "eligible": 100,
+      "resolved": 50,
+      "unresolved": 10,
+      "pending": 20,
+      "unknown": 20
+    }
+  ],
+  "expected": [
+    {
+      "group": "fiction-A",
+      "lower_pct": 60,
+      "upper_pct": 80,
+      "complete_case_pct": 75
+    },
+    {
+      "group": "fiction-B",
+      "lower_pct": 50,
+      "upper_pct": 90,
+      "complete_case_fraction": "5/6"
+    }
+  ],
+  "workflow_cases": [
+    {
+      "id": "independent-confirmed",
+      "received": true,
+      "reviewer_independent": true,
+      "accessible": true,
+      "nonretaliation": true,
+      "notice": true,
+      "remedy_verified": true,
+      "expected": "toy_resolved"
+    },
+    {
+      "id": "pending-remedy",
+      "received": true,
+      "reviewer_independent": true,
+      "accessible": true,
+      "nonretaliation": true,
+      "notice": true,
+      "remedy_verified": null,
+      "expected": "held"
+    },
+    {
+      "id": "conflicted-reviewer",
+      "received": true,
+      "reviewer_independent": false,
+      "accessible": true,
+      "nonretaliation": true,
+      "notice": true,
+      "remedy_verified": true,
+      "expected": "held"
+    },
+    {
+      "id": "inaccessible",
+      "received": true,
+      "reviewer_independent": true,
+      "accessible": false,
+      "nonretaliation": true,
+      "notice": true,
+      "remedy_verified": true,
+      "expected": "held"
+    },
+    {
+      "id": "retaliation",
+      "received": true,
+      "reviewer_independent": true,
+      "accessible": true,
+      "nonretaliation": false,
+      "notice": true,
+      "remedy_verified": true,
+      "expected": "held"
+    },
+    {
+      "id": "unrecorded",
+      "received": null,
+      "reviewer_independent": true,
+      "accessible": true,
+      "nonretaliation": true,
+      "notice": true,
+      "remedy_verified": true,
+      "expected": "held"
+    },
+    {
+      "id": "no-notice",
+      "received": true,
+      "reviewer_independent": true,
+      "accessible": true,
+      "nonretaliation": true,
+      "notice": false,
+      "remedy_verified": true,
+      "expected": "held"
+    }
+  ],
+  "privacy_fixture": {
+    "minimum_cell": 10,
+    "counts": [
+      0,
+      3,
+      9,
+      10,
+      25
+    ],
+    "expected": [
+      "suppress",
+      "suppress",
+      "suppress",
+      "eligible_for_review",
+      "eligible_for_review"
+    ],
+    "warning": "not anonymization proof, no public release approval"
+  },
+  "next": "R05 assess conflicting grievance records and privacy-aware aggregate release under independent review; still synthetic only"
+}
