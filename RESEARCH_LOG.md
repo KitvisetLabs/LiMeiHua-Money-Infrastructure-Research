@@ -755,3 +755,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R311: [separate receipt metadata scope](research/financial-concepts/CORE_R311_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_READ_RECEIPT_METADATA_SCOPE_2026-12-31.md); synthetic only, no history.
 
 - R312: [separate receipt metadata declaration](research/financial-concepts/CORE_R312_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_READ_RECEIPT_METADATA_DECLARATION_SCOPE_2026-12-31.md); synthetic only, no trusted history.
+
+- R313: [ordered occurrence/receipt declaration pair](research/financial-concepts/CORE_R313_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_READ_RECEIPT_DECLARATION_PAIR_SCOPE_2026-12-31.md); synthetic only, no trusted history.
