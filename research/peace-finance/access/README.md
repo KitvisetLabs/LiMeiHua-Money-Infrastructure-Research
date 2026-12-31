@@ -39,3 +39,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R12](R12_COMMON_TARGET_STANDARDIZATION_2026-12-31.md) common target artificial intervals only.
 
 - [ACCESS-R13](R13_TARGET_SENSITIVITY_ABSENT_STRATUM_2026-12-31.md) target sensitivity toy only.
+
+- [ACCESS-R14](R14_UNOBSERVED_STRATUM_TARGET_BOUNDS_2026-12-31.md) partial target hypothetical bounds only.

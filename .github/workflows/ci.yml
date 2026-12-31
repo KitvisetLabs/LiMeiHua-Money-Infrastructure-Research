@@ -89,3 +89,7 @@ jobs:
         run: python3 research/peace-finance/verify_r19.py
       - name: Verify LMH PEACE ACCESS R13 target sensitivity
         run: python3 research/peace-finance/access/verify_r13.py
+      - name: Verify LMH PEACE R20 checkpoint
+        run: python3 research/peace-finance/verify_r20.py
+      - name: Verify LMH PEACE ACCESS R14 partial bounds
+        run: python3 research/peace-finance/access/verify_r14.py

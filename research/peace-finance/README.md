@@ -89,3 +89,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R18](R18_NOTICE_DESK_REVIEW_REFERENCE_2026-12-31.md) desk reference only.
 
 - [PEACE-R19](R19_REVIEW_REVISION_HISTORY_2026-12-31.md) desk history only.
+
+- [PEACE-R20](R20_HISTORY_CHECKPOINT_2026-12-31.md) checkpoint desk only.

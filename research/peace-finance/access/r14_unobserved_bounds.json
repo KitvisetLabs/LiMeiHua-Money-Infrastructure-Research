@@ -1,0 +1,18 @@
+{
+  "task": "LMH-PEACE-ACCESS-R14",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "870f049d64a11b4681673491c5a55ae2580857c3",
+  "parent_fixture_blob": "5e110ccb643979d387ab6de2225bcc8f0c914bb7",
+  "interval_fixture_blob": "069a81061b698c029853709b6f59b219578c6e27",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "synthetic_missing_stratum": [
+    0,
+    10
+  ],
+  "next": "R15 common support and explicit partial target"
+}

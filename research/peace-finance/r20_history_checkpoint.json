@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R20",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "870f049d64a11b4681673491c5a55ae2580857c3",
+  "parent_fixture_blob": "36b140d3f9976d4634b8fb51a35bc48ad1cbe875",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R21 checkpoint independent expected prefix"
+}
