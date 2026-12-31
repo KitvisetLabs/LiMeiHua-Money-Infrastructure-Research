@@ -65,3 +65,7 @@ jobs:
         run: python3 research/peace-finance/verify_r13.py
       - name: Verify LMH PEACE ACCESS R07 hypothetical cost intervals
         run: python3 research/peace-finance/access/verify_r07.py
+      - name: Verify LMH PEACE R14 pre post scope
+        run: python3 research/peace-finance/verify_r14.py
+      - name: Verify LMH PEACE ACCESS R08 unbounded cost
+        run: python3 research/peace-finance/access/verify_r08.py

@@ -69,3 +69,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R13 stale vector and role pins](R13_STALE_VECTOR_REQUESTER_REVIEWER_PINS_2026-12-31.md) — fictional only.
 
 - [ACCESS-R07 hypothetical unknown cost intervals](access/R07_HYPOTHETICAL_UNKNOWN_COST_INTERVALS_2026-12-31.md) — independent access lane.
+
+- [R14 pre/post request vector](R14_PRE_POST_REQUEST_VECTOR_2026-12-31.md) — fictional only.
+
+- [ACCESS-R08 unbounded fee sensitivity](access/R08_UNBOUNDED_COST_COMPARABLE_DENOMINATOR_2026-12-31.md) — independent access lane.

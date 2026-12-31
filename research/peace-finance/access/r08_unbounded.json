@@ -1,0 +1,85 @@
+{
+  "task": "LMH-PEACE-ACCESS-R08",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R07",
+  "parent_commit": "58e8011c82ea3d7a3919b931995d30d06ad93964",
+  "parent_fixture_blob": "95632a4ead2a1dc5aab0e33997bad39caa21c0de",
+  "status": "fictional sensitivity only",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean_cost": null,
+  "empirical_peace_effect": null,
+  "known_count": 6,
+  "known_sum": 22,
+  "eligible": 8,
+  "unknown_count": 2,
+  "conditional_floor_nonnegative": "11/4",
+  "conditional_ceiling": null,
+  "required_base_assumption_floor": "7/2",
+  "scenario_ceiling": null,
+  "comparison_cases": [
+    {
+      "id": "equal-denominator",
+      "left": {
+        "attempts": 8,
+        "known": 6,
+        "scope": "required-all-in"
+      },
+      "right": {
+        "attempts": 8,
+        "known": 6,
+        "scope": "required-all-in"
+      },
+      "expected": "coverage_compare_only"
+    },
+    {
+      "id": "subset-mismatch",
+      "left": {
+        "attempts": 8,
+        "known": 6,
+        "scope": "required-all-in"
+      },
+      "right": {
+        "attempts": 2,
+        "known": 2,
+        "scope": "usable-only"
+      },
+      "expected": "held_denominator"
+    },
+    {
+      "id": "fee-scope-mismatch",
+      "left": {
+        "attempts": 8,
+        "known": 6,
+        "scope": "required-all-in"
+      },
+      "right": {
+        "attempts": 8,
+        "known": 6,
+        "scope": "sender-only"
+      },
+      "expected": "held_scope"
+    },
+    {
+      "id": "unknown-attempts",
+      "left": {
+        "attempts": 8,
+        "known": 6,
+        "scope": "required-all-in"
+      },
+      "right": {
+        "attempts": null,
+        "known": 6,
+        "scope": "required-all-in"
+      },
+      "expected": "held_denominator"
+    }
+  ],
+  "rights_held": 1,
+  "current_rights_bounds": [
+    "1/4",
+    "3/4"
+  ],
+  "next": "ACCESS-R09 compare uncertainty under common denominator with no relative price ranking unless all required fee scope known"
+}

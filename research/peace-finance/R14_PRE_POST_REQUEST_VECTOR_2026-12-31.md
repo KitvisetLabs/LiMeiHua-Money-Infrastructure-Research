@@ -1,0 +1,5 @@
+# LMH-PEACE-R14 — pre/post request vector แยกจาก review
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · A lineage แยก R328/ACCESS-R08.
+
+ต่อ R13: ตรึง request vector ก่อน review, vector ที่ reviewer placeholder ตรวจ และ request vector หลัง review. ทั้งสามต้องตรง exact expected digest และ role/purpose ที่กำหนด; การเปลี่ยน post แม้ review เคยสดถือ held_changed; review เปลี่ยน, pre เปลี่ยน, ทั้งสามเปลี่ยนและ re-pin ก็ยัง held เพราะ expectation แยก; missing post held_unknown. 6 fictional cases 5 held หนึ่ง desk_match_only. ตรวจ bytes/pins และ reject role swaps; ไม่อ้างเวลาจริง/การอนุมัติจริง. [JSON](r14_pre_post.json), [verifier](verify_r14.py). 
+[OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38), [World Bank research ethics](https://dimewiki.worldbank.org/Research_Ethics), [UN SDG16](https://sdgs.un.org/goals/goal16): link and original synthesis. สิทธิ/appeal/consent gates ยัง hold actual. ต่อ R15 partial evidence reconciliation. No real funds/people/approval/peace claims.

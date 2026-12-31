@@ -1,0 +1,83 @@
+{
+  "task": "LMH-PEACE-R14",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R13",
+  "parent_commit": "58e8011c82ea3d7a3919b931995d30d06ad93964",
+  "parent_fixture_blob": "5069a6b0abb81b46a69c397840a1d5a2235a6c44",
+  "status": "fictional pre/post review vector only",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_approval": null,
+  "empirical_peace_effect": null,
+  "expected": [
+    [
+      "toy-a",
+      "rev2"
+    ],
+    [
+      "toy-b",
+      "rev3"
+    ]
+  ],
+  "changed": [
+    [
+      "toy-a",
+      "rev2"
+    ],
+    [
+      "toy-b",
+      "rev4"
+    ]
+  ],
+  "scope": {
+    "request_role": "requester",
+    "review_role": "reviewer-placeholder",
+    "purpose": "desk-review-only"
+  },
+  "cases": [
+    {
+      "id": "unchanged",
+      "pre": "expected",
+      "review": "expected",
+      "post": "expected",
+      "expected": "desk_match_only"
+    },
+    {
+      "id": "post-changed",
+      "pre": "expected",
+      "review": "expected",
+      "post": "changed",
+      "expected": "held_changed"
+    },
+    {
+      "id": "review-changed",
+      "pre": "expected",
+      "review": "changed",
+      "post": "expected",
+      "expected": "held_changed"
+    },
+    {
+      "id": "pre-changed",
+      "pre": "changed",
+      "review": "expected",
+      "post": "expected",
+      "expected": "held_changed"
+    },
+    {
+      "id": "all-changed",
+      "pre": "changed",
+      "review": "changed",
+      "post": "changed",
+      "expected": "held_changed"
+    },
+    {
+      "id": "post-missing",
+      "pre": "expected",
+      "review": "expected",
+      "post": null,
+      "expected": "held_unknown"
+    }
+  ],
+  "next": "R15 peer request vector partial evidence reconciliation and change notice"
+}
