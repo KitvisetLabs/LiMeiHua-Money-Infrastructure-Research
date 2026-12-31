@@ -639,3 +639,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R308: [canonical metadata declaration](../../financial-concepts/CORE_R308_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_METADATA_DECLARATION_SCOPE_2026-12-31.md); synthetic only, no trusted history.
 
 - R309: [canonical current metadata read receipt](../../financial-concepts/CORE_R309_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_METADATA_READ_RECEIPT_SCOPE_2026-12-31.md); synthetic only, no history.
+
+- R310: [synthetic separate read receipt artifact](../../financial-concepts/CORE_R310_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_READ_RECEIPT_ARTIFACT_SCOPE_2026-12-31.md); byte checks not trusted history.
