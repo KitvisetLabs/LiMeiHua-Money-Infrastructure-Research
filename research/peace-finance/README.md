@@ -117,3 +117,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R32](R32_LOCAL_REVIEW_REQUEST_CATEGORY_RESERVE_BOUNDS_2026-12-31.md) local review category/reserve bounds desk only.
 
 - [PEACE-R33](R33_LOCAL_REVIEW_VERSION_PROTECTED_CATEGORY_2026-12-31.md) protected category/version desk only.
+
+- [PEACE-R34](R34_CATEGORY_RESERVE_REVISION_CONFLICT_2026-12-31.md) protected category revision conflict desk only.

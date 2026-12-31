@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R28",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "eed4ce8a3058f1e5e7c7924280d0eb6c6a4b179f",
+  "parent_fixture_blob": "1aed7023be92d1172a6e28f3ce6df5347b4c78a3",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R29 independently scoped expected revision digest and mutations"
+}

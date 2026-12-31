@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R34",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "eed4ce8a3058f1e5e7c7924280d0eb6c6a4b179f",
+  "parent_fixture_blob": "71a78c024cba0f7721f737478749e9f9b7de7066",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R35 independent revision conflict resolution protocol, desk only"
+}
