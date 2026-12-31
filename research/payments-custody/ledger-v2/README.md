@@ -605,3 +605,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-31 CORE R291: [declared observed set scope](../../financial-concepts/CORE_R291_WALLET_GTE_RECEIPT_OBSERVED_SET_SCOPE_2026-12-31.md), synthetic only; no history proof.
 
 - 2026-12-31 CORE R292: [current report byte scope](../../financial-concepts/CORE_R292_WALLET_GTE_RECEIPT_REPORT_BYTES_SCOPE_2026-12-31.md), synthetic only; no history proof.
+
+- 2026-12-31 CORE R293: [report schema scope](../../financial-concepts/CORE_R293_WALLET_GTE_RECEIPT_REPORT_SCHEMA_SCOPE_2026-12-31.md), synthetic only; no authority.
