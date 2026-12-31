@@ -81,3 +81,7 @@ jobs:
         run: python3 research/peace-finance/verify_r17.py
       - name: Verify LMH PEACE ACCESS R11 denominator mix
         run: python3 research/peace-finance/access/verify_r11.py
+      - name: Verify LMH PEACE R18 desk review reference
+        run: python3 research/peace-finance/verify_r18.py
+      - name: Verify LMH PEACE ACCESS R12 common target
+        run: python3 research/peace-finance/access/verify_r12.py

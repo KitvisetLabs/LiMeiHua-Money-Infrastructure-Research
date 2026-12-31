@@ -1,0 +1,36 @@
+{
+  "task": "LMH-PEACE-ACCESS-R12",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "af5c9f6770124bc15c57225cc381f1cdc4cd3b5b",
+  "parent_fixture_blob": "e6fa44e987c7655ee5357a1d40ebe21cc69d7211",
+  "interval_fixture_blob": "069a81061b698c029853709b6f59b219578c6e27",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "targets": [
+    [
+      20,
+      80
+    ],
+    [
+      50,
+      50
+    ],
+    [
+      80,
+      20
+    ]
+  ],
+  "a": [
+    20,
+    80
+  ],
+  "b": [
+    80,
+    20
+  ],
+  "next": "R13 target sensitivity and absent stratum"
+}

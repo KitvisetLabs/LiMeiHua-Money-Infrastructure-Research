@@ -701,3 +701,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R330: [seven-role inventory metadata](CORE_R330_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_METADATA_SCOPE_2026-12-31.md); original retrieval lane.
 
 - R331: [canonical inventory metadata declaration](CORE_R331_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_METADATA_DECLARATION_2026-12-31.md); original retrieval lane.
+
+- R332 [declaration artifact](CORE_R332_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_DECLARATION_ARTIFACT_2026-12-31.md); local synthetic only.

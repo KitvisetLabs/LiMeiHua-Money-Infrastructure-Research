@@ -1,0 +1,4 @@
+# CORE R332 — bounded declaration artifact
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A retrieval
+R331 canonical declaration metadata now has a separately named ≤1024 byte local fixture. Missing file, wrong name, caller-only changes, file-only differences, jointly re-pinned noncanonical declaration, and oversized file held; restored fixture matches only synthetic local scope. No independent authority/continuity, money, people, payment or model operation. Prior exact commit af5c9f6770124bc15c57225cc381f1cdc4cd3b5b; original synthetic fixture only, [Python file I/O](https://docs.python.org/3/library/pathlib.html#pathlib.Path.open), no code copied. Next bind independent declaration artifact metadata, no external receipt.
+[Verifier](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact.py).

@@ -85,3 +85,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R17 notice provenance and vector change](R17_NOTICE_PROVENANCE_VECTOR_CHANGE_2026-12-31.md) — no send.
 
 - [ACCESS-R11 comparable group mix](access/R11_GROUP_MIX_COMPARABILITY_2026-12-31.md) — independent access lane.
+
+- [PEACE-R18](R18_NOTICE_DESK_REVIEW_REFERENCE_2026-12-31.md) desk reference only.

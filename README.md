@@ -844,3 +844,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - LMH-PEACE-R17: [notice provenance](research/peace-finance/R17_NOTICE_PROVENANCE_VECTOR_CHANGE_2026-12-31.md) — independent A lineage, no actual communications.
 
 - LMH-PEACE-ACCESS-R11: [group mix denominator scope](research/peace-finance/access/R11_GROUP_MIX_COMPARABILITY_2026-12-31.md); separate A access scope.
+
+- [R332 declaration artifact](research/financial-concepts/CORE_R332_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_DECLARATION_ARTIFACT_2026-12-31.md) original retrieval; [PEACE-R18](research/peace-finance/R18_NOTICE_DESK_REVIEW_REFERENCE_2026-12-31.md) independent local review reference; [ACCESS-R12](research/peace-finance/access/R12_COMMON_TARGET_STANDARDIZATION_2026-12-31.md) common target mix. Three distinct A sublanes, no actual funds, approval, access or peace.

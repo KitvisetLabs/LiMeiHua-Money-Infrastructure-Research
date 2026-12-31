@@ -1,0 +1,14 @@
+{
+  "task": "LMH-PEACE-R18",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "af5c9f6770124bc15c57225cc381f1cdc4cd3b5b",
+  "parent_fixture_blob": "591b0d27ab1f14773b4208cf4283796275e5f008",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "review_role": "fictional-independent-desk-review",
+  "next": "R19 compare revision history without authority"
+}
