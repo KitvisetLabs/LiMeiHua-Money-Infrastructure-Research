@@ -109,3 +109,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R28](R28_REVIEW_SCOPE_RESERVE_ACTIVATION_DESK_2026-12-31.md) review scope and reserve activation desk only.
 
 - [PEACE-R29](R29_REVIEW_SCOPE_RESERVE_UNCERTAINTY_2026-12-31.md) bounded reserve uncertainty desk only.
+
+- [PEACE-R30](R30_RESERVE_CEILING_INDEPENDENT_EVIDENCE_2026-12-31.md) reserve ceilings and evidence desk only.

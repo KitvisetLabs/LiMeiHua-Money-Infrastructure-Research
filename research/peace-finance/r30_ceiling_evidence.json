@@ -1,0 +1,32 @@
+{
+  "task": "LMH-PEACE-R30",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "cb3b3d75518b3542dcf51f3bbbc7eb73ceeefbd3",
+  "parent_fixture_blob": "e2f0012c6129d179534976ecd374a19dec212a34",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "policy_ceiling": 10,
+  "bounds": [
+    4,
+    10
+  ],
+  "evidence_scenarios": [
+    [
+      6,
+      8
+    ],
+    [
+      0,
+      3
+    ],
+    [
+      8,
+      12
+    ]
+  ],
+  "next": "R31 independently reconciled reserve evidence and local review"
+}

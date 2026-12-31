@@ -1,0 +1,3 @@
+# CORE R344 — bounded file metadata declaration artifact
+Kanutsanan Pongpanna · original A · 2026-12-31 UTC / 2027-01-01 ICT
+R343 canonical synthetic declaration separately named file ≤1024 bytes. Missing, mismatched caller/file, jointly re-pinned noncanonical, oversized and wrong filename held. No real money, authority, people, model operation or durable continuity. Prior cb3b3d75518b3542dcf51f3bbbc7eb73ceeefbd3; [Python pathlib](https://docs.python.org/3/library/pathlib.html), original fixture. Next observed metadata. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact.py).

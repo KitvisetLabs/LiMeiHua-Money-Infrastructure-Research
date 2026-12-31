@@ -129,3 +129,7 @@ jobs:
         run: python3 research/peace-finance/verify_r29.py
       - name: Verify LMH PEACE ACCESS R23 evidence refinement
         run: python3 research/peace-finance/access/verify_r23.py
+      - name: Verify LMH PEACE R30 reserve evidence
+        run: python3 research/peace-finance/verify_r30.py
+      - name: Verify LMH PEACE ACCESS R24 conflicting constraints
+        run: python3 research/peace-finance/access/verify_r24.py

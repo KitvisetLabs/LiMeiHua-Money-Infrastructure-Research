@@ -59,3 +59,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R22](R22_EXCLUSION_RELATION_UNCERTAINTY_2026-12-31.md) relation uncertainty toy only.
 
 - [ACCESS-R23](R23_EVIDENCE_SCOPE_INTERVAL_REFINEMENT_2026-12-31.md) evidence refinement toy only.
+
+- [ACCESS-R24](R24_CONFLICTING_RELATION_EVIDENCE_2026-12-31.md) conflicting relation bounds toy only.

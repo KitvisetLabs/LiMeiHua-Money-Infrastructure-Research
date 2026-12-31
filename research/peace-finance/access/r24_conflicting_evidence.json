@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R24",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "cb3b3d75518b3542dcf51f3bbbc7eb73ceeefbd3",
+  "parent_fixture_blob": "c670c7489028460520952196b97bf429477cd2a3",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R25 evidence role independence and conflict adjudication"
+}
