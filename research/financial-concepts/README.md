@@ -763,3 +763,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R361](CORE_R361_WALLET_GTE_OBSERVATION_STAT_DECLARATION_2026-12-31.md) stat declaration synthetic only.
 
 - [R362](CORE_R362_WALLET_GTE_STAT_DECLARATION_FILE_2026-12-31.md) bounded stat declaration synthetic only.
+
+- [R363](CORE_R363_WALLET_GTE_STAT_DECLARATION_FILE_META_2026-12-31.md) stat declaration file metadata synthetic only.

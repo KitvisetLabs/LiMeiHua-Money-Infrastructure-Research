@@ -1,0 +1,2 @@
+# R363 synthetic stat declaration file metadata
+Kanutsanan Pongpanna · original A. Observe device/inode/size/mtime_ns before and after R362 bounded file validation; six adverse field/role controls held. Not TOCTOU proof, actual continuity or authority. Local source R362 d059c4ea6d1fae97256d59fa8cf00ad5c8d3d879. [Code](core-r04/wallet_gte_r363_stat_decl_meta.py) [test](core-r04/test_wallet_gte_r363_stat_decl_meta.py). Next R364 canonical declaration.
