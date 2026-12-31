@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R23",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "6a327e3784574c85dfb211cd0481f7cc46ac706e",
+  "parent_fixture_blob": "7597f1890998a204acf4e86a32640c0b4f6c5ae4",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R24 conflicting relation evidence and no false precision"
+}

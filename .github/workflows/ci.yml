@@ -125,3 +125,7 @@ jobs:
         run: python3 research/peace-finance/verify_r28.py
       - name: Verify LMH PEACE ACCESS R22 relation uncertainty
         run: python3 research/peace-finance/access/verify_r22.py
+      - name: Verify LMH PEACE R29 bounded reserve
+        run: python3 research/peace-finance/verify_r29.py
+      - name: Verify LMH PEACE ACCESS R23 evidence refinement
+        run: python3 research/peace-finance/access/verify_r23.py

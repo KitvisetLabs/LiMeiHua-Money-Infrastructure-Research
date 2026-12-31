@@ -1,0 +1,53 @@
+{
+  "task": "LMH-PEACE-R29",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "6a327e3784574c85dfb211cd0481f7cc46ac706e",
+  "parent_fixture_blob": "cda40bdb7d0b4f1cd812aaa0cac73aac05c9dd4f",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "reserve_bounds": [
+    4,
+    10
+  ],
+  "needs_bounds": [
+    [
+      0,
+      0
+    ],
+    [
+      20,
+      30
+    ],
+    [
+      5,
+      10
+    ]
+  ],
+  "requests": [
+    [
+      0,
+      4,
+      0
+    ],
+    [
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      0,
+      6
+    ]
+  ],
+  "next": "R30 reserve ceiling and independent evidence controls"
+}

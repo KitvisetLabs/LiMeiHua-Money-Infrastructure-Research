@@ -107,3 +107,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R27](R27_SCOPE_DECLARATION_AND_NEEDS_SENSITIVITY_2026-12-31.md) separate scope declaration and category needs sensitivity desk only.
 
 - [PEACE-R28](R28_REVIEW_SCOPE_RESERVE_ACTIVATION_DESK_2026-12-31.md) review scope and reserve activation desk only.
+
+- [PEACE-R29](R29_REVIEW_SCOPE_RESERVE_UNCERTAINTY_2026-12-31.md) bounded reserve uncertainty desk only.
