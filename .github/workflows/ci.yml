@@ -193,3 +193,7 @@ jobs:
         run: python3 research/peace-finance/verify_r45.py
       - name: Verify LMH PEACE ACCESS R39 current receipt scope
         run: python3 research/peace-finance/access/verify_r39.py
+      - name: Verify LMH PEACE R46 current receipt declaration
+        run: python3 research/peace-finance/verify_r46.py
+      - name: Verify LMH PEACE ACCESS R40 receipt scope freshness
+        run: python3 research/peace-finance/access/verify_r40.py

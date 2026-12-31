@@ -91,3 +91,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R38](R38_RECEIPT_DECLARATION_REVISION_STALE_2026-12-31.md) receipt declaration revision toy only.
 
 - [ACCESS-R39](R39_CURRENT_RECEIPT_SCOPE_2026-12-31.md) current receipt scope toy only.
+
+- [ACCESS-R40](R40_RECEIPT_SCOPE_REVISION_FRESHNESS_2026-12-31.md) receipt scope freshness toy only.
