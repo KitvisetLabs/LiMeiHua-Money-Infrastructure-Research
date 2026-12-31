@@ -731,3 +731,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R354 [artifact metadata observation](../../financial-concepts/CORE_R354_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_FILE_META_DECL_ARTIFACT_OBSERVATION_2026-12-31.md); synthetic only, short names.
 
 - R355 [observation declaration](../../financial-concepts/CORE_R355_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_ARTIFACT_OBSERVATION_DECLARATION_2026-12-31.md); synthetic only, short names.
+
+- R356 [bounded observation file](../../financial-concepts/CORE_R356_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_ARTIFACT_OBSERVATION_DECLARATION_FILE_2026-12-31.md); synthetic only, short names.

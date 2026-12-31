@@ -133,3 +133,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R40](R40_CURRENT_CONFLICT_REQUEST_RECEIPT_SCOPE_2026-12-31.md) conflict request receipt scope desk only.
 
 - [PEACE-R41](R41_REQUEST_RECEIPT_CURRENT_REVISION_SOURCE_2026-12-31.md) receipt revision desk only.
+
+- [PEACE-R42](R42_RECEIPT_REVISION_EVIDENCE_SCOPE_2026-12-31.md) receipt evidence scope desk only.
