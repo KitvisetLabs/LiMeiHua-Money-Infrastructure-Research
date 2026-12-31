@@ -1,0 +1,5 @@
+# LMH-PEACE-R13 — vector revision แยก requester/reviewer role pins
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A lineage แยก R327/ACCESS-R07
+
+ต่อ R12: ตรึง vector [A:revision-2,B:revision-3]; requester และ reviewer placeholder ต้องอ้าง digest vector เดียวกันแต่ role/purpose คนละชุด. Review bytes ของ B revision2 แม้ re-pin ต้อง held_stale; requester stale และ reviewer current ก็ held_stale. สลับ request/review ไม่ใช่การยืนยันอิสระ; แก้ purpose/role แม้ re-pin ถือ held_scope. Exact current vector และ role ถูกต้องให้ desk_match_only ไม่ใช่บุคคลจริงหรือลายเซ็นทางการเงิน. ไม่มีการเปิดเผยข้อมูลหรืออนุมัติ release. 
+[JSON](r13_role_vector.json), [verifier](verify_r13.py), original synthetic evidence; [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38), [World Bank research ethics](https://dimewiki.worldbank.org/Research_Ethics), [UN SDG16](https://sdgs.un.org/goals/goal16) link + original synthesis. ต่อ R14 compare requester declaration before/after review. No actual funds, people, authority or causal peace.

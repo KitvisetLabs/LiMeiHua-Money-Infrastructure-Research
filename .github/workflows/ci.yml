@@ -61,3 +61,7 @@ jobs:
         run: python3 research/peace-finance/verify_r12.py
       - name: Verify LMH PEACE ACCESS R06 cost and rights bounds
         run: python3 research/peace-finance/access/verify_r06.py
+      - name: Verify LMH PEACE R13 stale vector and role pins
+        run: python3 research/peace-finance/verify_r13.py
+      - name: Verify LMH PEACE ACCESS R07 hypothetical cost intervals
+        run: python3 research/peace-finance/access/verify_r07.py

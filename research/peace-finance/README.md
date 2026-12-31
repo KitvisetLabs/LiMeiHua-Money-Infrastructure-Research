@@ -65,3 +65,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R12 peer evidence revision vector](R12_PEER_EVIDENCE_REVISION_VECTOR_2026-12-31.md) — fictional only.
 
 - [ACCESS-R06 cost-known and rights-held](access/R06_COST_KNOWN_RIGHTS_HELD_BOUNDS_2026-12-31.md) — independent access lane.
+
+- [R13 stale vector and role pins](R13_STALE_VECTOR_REQUESTER_REVIEWER_PINS_2026-12-31.md) — fictional only.
+
+- [ACCESS-R07 hypothetical unknown cost intervals](access/R07_HYPOTHETICAL_UNKNOWN_COST_INTERVALS_2026-12-31.md) — independent access lane.

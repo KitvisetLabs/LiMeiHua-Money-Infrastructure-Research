@@ -83,3 +83,7 @@ Use the [Financial Concepts Research Hub](research/financial-concepts/README.md)
 - LMH-PEACE-R12: [peer evidence vector](research/peace-finance/R12_PEER_EVIDENCE_REVISION_VECTOR_2026-12-31.md) — separate A lineage.
 
 - LMH-PEACE-ACCESS-R06: [cost-known/rights-held bounds](research/peace-finance/access/R06_COST_KNOWN_RIGHTS_HELD_BOUNDS_2026-12-31.md); separate A access scope.
+
+- LMH-PEACE-R13: [stale vector role pins](research/peace-finance/R13_STALE_VECTOR_REQUESTER_REVIEWER_PINS_2026-12-31.md) — separate A lineage.
+
+- LMH-PEACE-ACCESS-R07: [hypothetical unknown cost intervals](research/peace-finance/access/R07_HYPOTHETICAL_UNKNOWN_COST_INTERVALS_2026-12-31.md); separate A access scope.

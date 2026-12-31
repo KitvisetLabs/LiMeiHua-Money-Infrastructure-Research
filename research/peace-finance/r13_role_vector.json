@@ -1,0 +1,44 @@
+{
+  "task": "LMH-PEACE-R13",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R12",
+  "parent_commit": "abefb406b9f7571cba39dfff0ebe3dfd9772e594",
+  "parent_fixture_blob": "36bafcdada6bbacc68f0d172fa1c5bca68ada81d",
+  "status": "fictional requester/reviewer pin scopes",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_approval": null,
+  "empirical_peace_effect": null,
+  "expected_vector": [
+    [
+      "toy-a",
+      "revision-2"
+    ],
+    [
+      "toy-b",
+      "revision-3"
+    ]
+  ],
+  "stale_vector": [
+    [
+      "toy-a",
+      "revision-2"
+    ],
+    [
+      "toy-b",
+      "revision-2"
+    ]
+  ],
+  "request_scope": {
+    "role": "requester",
+    "purpose": "request-desk-review",
+    "candidate": "toy-c"
+  },
+  "review_scope": {
+    "role": "reviewer-placeholder",
+    "purpose": "desk-review-only",
+    "candidate": "toy-c"
+  },
+  "next": "R14 compare separately declared request vector before and after review; no real participants or authority"
+}

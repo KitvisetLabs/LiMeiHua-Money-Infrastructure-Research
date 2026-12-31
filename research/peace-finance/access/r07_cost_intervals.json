@@ -1,0 +1,56 @@
+{
+  "task": "LMH-PEACE-ACCESS-R07",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R06",
+  "parent_commit": "abefb406b9f7571cba39dfff0ebe3dfd9772e594",
+  "parent_fixture_blob": "7cdf7a34ec65d7a9cca9622ae0643a6e8ae521b7",
+  "status": "hypothetical fee sensitivity only",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean_cost": null,
+  "empirical_peace_effect": null,
+  "base_fixture_blob": "4b9951e42aa7f83d20f5fd443f2252b88dc6b7bd",
+  "known_count": 6,
+  "known_sum": 22,
+  "eligible": 8,
+  "hypothesis": {
+    "unknown_fee_id": "unknown-fee",
+    "base_fee": 3,
+    "cash_fee_interval": [
+      0,
+      2
+    ],
+    "unknown_need_id": "missing-need",
+    "base_fee_other": 3,
+    "cash_fee_other": 1,
+    "required_need_options": [
+      false,
+      true
+    ]
+  },
+  "expected_synthetic_cost_ranges": {
+    "unknown_fee": [
+      3,
+      5
+    ],
+    "unknown_need": [
+      3,
+      4
+    ],
+    "all_total": [
+      28,
+      31
+    ],
+    "all_mean": [
+      "7/2",
+      "31/8"
+    ]
+  },
+  "rights_held": 1,
+  "usable_bounds_current_rights": [
+    "1/4",
+    "3/4"
+  ],
+  "next": "ACCESS-R08 unbounded fee sensitivity and comparable denominators; no actual data"
+}
