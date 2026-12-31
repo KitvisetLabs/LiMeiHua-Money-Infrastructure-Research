@@ -631,3 +631,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-31 CORE R304: [ตำแหน่งผลตัวอย่าง](../../financial-concepts/CORE_R304_WALLET_GTE_RECEIPT_POLICY_REVIEW_OUTPUT_OCCURRENCE_SCOPE_2026-12-31.md), synthetic only; ความเหมือนไม่ยืนยันแหล่งกำเนิด.
 
 - 2026-12-31 CORE R305: [ชุดตำแหน่งผลสังเคราะห์](../../financial-concepts/CORE_R305_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SET_SCOPE_2026-12-31.md), synthetic only; ไม่ยืนยันประวัติ.
+
+- R306: [ไฟล์ occurrence-set แยกจาก caller bytes](../../financial-concepts/CORE_R306_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_ARTIFACT_SCOPE_2026-12-31.md); synthetic only, no history or financial authority.
