@@ -1,0 +1,2 @@
+# R368 bounded named synthetic file observation declaration
+Kanutsanan Pongpanna · original A. Exact named file ≤1024, caller bytes/digest, canonical statement, no symlink. Six missing/changed/oversize/repin/wrong-name holds; no actual continuity or authority. Local R367 source 9e2e5a2ef38d7a1bf7e59fa31b964b178459e257. [Code](core-r04/wallet_gte_r368_obs_decl_file.py) [test](core-r04/test_wallet_gte_r368_obs_decl_file.py). Next R369 metadata observation.
