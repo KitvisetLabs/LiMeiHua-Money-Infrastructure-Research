@@ -1,0 +1,3 @@
+# PEACE-R23 — immutable expected revision label
+Kanutsanan Pongpanna · original A separate peace lane · 31 ธันวาคม 2026
+R22 prefix mutation now separately scoped expected revision label 1 linked to exact prefix digest and source. Eight held controls: changed/boolean revision, wrong reference/scope/source, injected approval, re-pinned wrong prefix and old label/wrong prefix. Fixed fixture comparison not actual immutable ledger or reviewer. No actual notice, authority, funds, people or peace. [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) rights-compatible process inspiration only. [JSON](r23_revision_label.json), [verifier](verify_r23.py). Next label conflict.

@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R17",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "40a4123edb125c8df2b31c37789928cc4bd6d8c9",
+  "parent_fixture_blob": "0946ed19eba268dfe3980df6534680e7ad741363",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R18 shared target coverage lower bound only"
+}

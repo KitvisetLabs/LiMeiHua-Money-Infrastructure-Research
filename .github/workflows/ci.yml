@@ -101,3 +101,7 @@ jobs:
         run: python3 research/peace-finance/verify_r22.py
       - name: Verify LMH PEACE ACCESS R16 coverage
         run: python3 research/peace-finance/access/verify_r16.py
+      - name: Verify LMH PEACE R23 expected label
+        run: python3 research/peace-finance/verify_r23.py
+      - name: Verify LMH PEACE ACCESS R17 coverage comparability
+        run: python3 research/peace-finance/access/verify_r17.py

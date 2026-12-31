@@ -95,3 +95,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R21](R21_EXPECTED_PREFIX_2026-12-31.md) prefix desk only.
 
 - [PEACE-R22](R22_PREFIX_REVISION_CHANGES_2026-12-31.md) prefix changes desk only.
+
+- [PEACE-R23](R23_REVISION_LABEL_IMMUTABLE_EXPECTATION_2026-12-31.md) immutable expected label desk only.

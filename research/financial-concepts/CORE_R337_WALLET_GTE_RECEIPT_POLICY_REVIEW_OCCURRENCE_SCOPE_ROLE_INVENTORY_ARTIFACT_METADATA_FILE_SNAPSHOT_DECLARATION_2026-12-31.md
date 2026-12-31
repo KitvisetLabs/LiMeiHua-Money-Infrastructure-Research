@@ -1,0 +1,3 @@
+# CORE R337 — canonical file-snapshot declaration
+Kanutsanan Pongpanna · original A retrieval · 31 ธันวาคม 2026
+R336 synthetic metadata snapshot now canonical role/file digest/metadata declaration. Wrong role/trailing byte original and re-pinned, two wrong-role metadata snapshots and wrong declared file pin all held. Current local match only; no real funds, people, authority, continuity or model execution. Prior 40a4123edb125c8df2b31c37789928cc4bd6d8c9; [Python hashlib](https://docs.python.org/3/library/hashlib.html), original fixture and code. Next bounded snapshot-declaration file. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration.py).
