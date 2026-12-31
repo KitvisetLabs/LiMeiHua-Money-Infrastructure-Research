@@ -1,0 +1,3 @@
+# CORE R338 — bounded snapshot declaration artifact
+Kanutsanan Pongpanna · original A · 31 ธันวาคม 2026
+R337 canonical snapshot declaration now separately named local file ≤1024 bytes. Missing, caller/file mismatch, jointly re-pinned noncanonical, oversized and wrong filename held. Current local fixture only, not durable continuity, authority or actual funds/payments/people. Prior a49085a657d953be754e5d695787f7e3720aa49a; [Python pathlib](https://docs.python.org/3/library/pathlib.html) original code. Next metadata observation. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact.py).

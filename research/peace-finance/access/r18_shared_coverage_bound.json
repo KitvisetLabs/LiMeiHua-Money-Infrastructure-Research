@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R18",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "a49085a657d953be754e5d695787f7e3720aa49a",
+  "parent_fixture_blob": "aa03d0b246b1e4e927c43c17fdf1b6a94589b91e",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R19 overlap bounds with known exclusions"
+}

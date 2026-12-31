@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R24",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "a49085a657d953be754e5d695787f7e3720aa49a",
+  "parent_fixture_blob": "ece68d62da23605d7162304f51b3d1ab7badc6ad",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R25 conflicting label set and independent scope"
+}

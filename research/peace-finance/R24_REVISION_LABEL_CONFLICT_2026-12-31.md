@@ -1,0 +1,3 @@
+# PEACE-R24 — revision label conflicts
+Kanutsanan Pongpanna · original A separate peace sublane · 31 ธันวาคม 2026
+R23 expected label exact; candidate set admits singleton exact only. Four re-pinned incompatible alternatives (prefix/revision/source/scope) held alone and paired with correct label; duplicate and absent also held, no automatic winner. Ten held. Desk fixture not real independent approval; no actual participants, contact, money, release or peace. [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) rights-compatible process inspiration, no data copied. [JSON](r24_label_conflict.json), [verifier](verify_r24.py). Next label set scope.
