@@ -45,3 +45,7 @@ jobs:
         run: python3 research/peace-finance/verify_r08.py
       - name: Verify LMH PEACE ACCESS R02 cashout and missingness
         run: python3 research/peace-finance/access/verify_r02.py
+      - name: Verify LMH PEACE R09 release request evidence scope
+        run: python3 research/peace-finance/verify_r09.py
+      - name: Verify LMH PEACE ACCESS R03 deadline scope
+        run: python3 research/peace-finance/access/verify_r03.py

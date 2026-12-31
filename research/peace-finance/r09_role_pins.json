@@ -1,0 +1,37 @@
+{
+  "task": "LMH-PEACE-R09",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R08",
+  "parent_commit": "59e07d8645399d80d9f2b3dc5525e158066d7fc4",
+  "parent_fixture_blob": "dde87cb524f3632bb39f294ce7bbe947fa13d84b",
+  "status": "fictional review scope",
+  "actual_participants": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_approval": null,
+  "empirical_peace_effect": null,
+  "request": {
+    "role": "release-request",
+    "candidate": "toy-c",
+    "purpose": "propose-public-release",
+    "revision": "toy-r09"
+  },
+  "evidence": {
+    "role": "desk-evidence",
+    "candidate": "toy-c",
+    "purpose": "independent-review-only",
+    "revision": "toy-r09",
+    "decision": "held_peer"
+  },
+  "cases": [
+    "baseline-held",
+    "swapped-roles",
+    "wrong-candidate",
+    "wrong-purpose",
+    "wrong-revision",
+    "repinned-request",
+    "repinned-evidence",
+    "unknown-review"
+  ],
+  "next": "R10 compare independent evidence review timestamps hypothetical; no release"
+}

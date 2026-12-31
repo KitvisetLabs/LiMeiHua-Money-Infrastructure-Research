@@ -1,0 +1,7 @@
+# LMH-PEACE-ACCESS-R03 — นิยามเวลาปลายทางและ cashout ที่จำเป็น
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · A access sublane แยก PEACE-R09 / R323.
+
+ต่อ ACCESS-R02. เวลาสมมติเป็น minute offsets จาก initiation ไม่ใช่ timestamp เชื่อถือได้. deadline 60 นาทีสำหรับตัวอย่าง (inclusive ≤60) วัด usable endpoint ไม่ใช่เครดิตเข้าระบบ. หาก wallet ใช้ได้โดยสมัครใจใช้ wallet_use; หากจำเป็นต้องถอน cash ใช้ cash_available และต้องทราบ required fee; unknown necessity, fee หรือ start/endpoint ให้ held_unknown. ลำดับ start≤credit≤endpoint ต้องถูกต้อง; ลำดับผิด held_scope. สิทธิ access ต้อง true; false/unknown held_rights ไม่ให้ความเร็วชดเชยสิทธิ. ไม่ใช้ความจำเป็นถอนเป็นเกณฑ์เลิกสิทธิของผู้ใช้; ติดตาม denominator และปรับบริการให้เข้าถึงได้.
+10 ตัวอย่าง: wallet20, cash55, boundary60 → usable_toy; cash61 late_toy; fee/necessity/endpoint/start unknown สี่ held; timestamp order ผิดและ inaccessible held. เครดิตเพียงอย่างเดียวไม่รับรองการเข้าถึง. 
+[JSON](r03_deadline.json), [verifier](verify_r03.py). [FSB G20 cross-border targets](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) แยก availability และ credit; [World Bank RPW methodology](https://remittanceprices.worldbank.org/methodology) speed to recipient and incomplete fees. อ้างลิงก์และสังเคราะห์ original fixture ไม่ใช่ข้อมูล RPW หรือผลตาม G20 จริง. 
+ต่อ ACCESS-R04 multi-stage receipt/denominator; no real money/people, legal or financial authority, causal peace effect.

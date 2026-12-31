@@ -1,0 +1,126 @@
+{
+  "task": "LMH-PEACE-ACCESS-R03",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R02",
+  "parent_commit": "59e07d8645399d80d9f2b3dc5525e158066d7fc4",
+  "parent_fixture_blob": "ff4aa010843b1d80551951cf4422bce777c3e961",
+  "status": "fictional operational definitions only",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "empirical_peace_effect": null,
+  "deadline_minutes": 60,
+  "cases": [
+    {
+      "id": "wallet-usable",
+      "start": 0,
+      "credit": 10,
+      "wallet_use": 20,
+      "cash_required": false,
+      "cash_available": null,
+      "required_fee_known": true,
+      "access_gate": true,
+      "expected": "usable_toy"
+    },
+    {
+      "id": "cash-needed",
+      "start": 0,
+      "credit": 10,
+      "wallet_use": 20,
+      "cash_required": true,
+      "cash_available": 55,
+      "required_fee_known": true,
+      "access_gate": true,
+      "expected": "usable_toy"
+    },
+    {
+      "id": "cash-late",
+      "start": 0,
+      "credit": 10,
+      "wallet_use": 20,
+      "cash_required": true,
+      "cash_available": 61,
+      "required_fee_known": true,
+      "access_gate": true,
+      "expected": "late_toy"
+    },
+    {
+      "id": "cash-fee-unknown",
+      "start": 0,
+      "credit": 10,
+      "wallet_use": 20,
+      "cash_required": true,
+      "cash_available": 55,
+      "required_fee_known": null,
+      "access_gate": true,
+      "expected": "held_unknown"
+    },
+    {
+      "id": "cash-need-unknown",
+      "start": 0,
+      "credit": 10,
+      "wallet_use": 20,
+      "cash_required": null,
+      "cash_available": 55,
+      "required_fee_known": true,
+      "access_gate": true,
+      "expected": "held_unknown"
+    },
+    {
+      "id": "credit-only",
+      "start": 0,
+      "credit": 10,
+      "wallet_use": null,
+      "cash_required": false,
+      "cash_available": null,
+      "required_fee_known": true,
+      "access_gate": true,
+      "expected": "held_unknown"
+    },
+    {
+      "id": "missing-start",
+      "start": null,
+      "credit": 10,
+      "wallet_use": 20,
+      "cash_required": false,
+      "cash_available": null,
+      "required_fee_known": true,
+      "access_gate": true,
+      "expected": "held_unknown"
+    },
+    {
+      "id": "wrong-timestamp-order",
+      "start": 0,
+      "credit": 10,
+      "wallet_use": 5,
+      "cash_required": false,
+      "cash_available": null,
+      "required_fee_known": true,
+      "access_gate": true,
+      "expected": "held_scope"
+    },
+    {
+      "id": "inaccessible",
+      "start": 0,
+      "credit": 10,
+      "wallet_use": 20,
+      "cash_required": false,
+      "cash_available": null,
+      "required_fee_known": true,
+      "access_gate": false,
+      "expected": "held_rights"
+    },
+    {
+      "id": "boundary",
+      "start": 0,
+      "credit": 10,
+      "wallet_use": 60,
+      "cash_required": false,
+      "cash_available": null,
+      "required_fee_known": true,
+      "access_gate": true,
+      "expected": "usable_toy"
+    }
+  ],
+  "next": "ACCESS-R04 inclusive deadline, denominator and multi-stage receipts under independent rights review"
+}

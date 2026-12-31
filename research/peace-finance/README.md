@@ -49,3 +49,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R08 peer lineage completeness](R08_LINEAGE_PEER_COMPLETENESS_SCOPE_2026-12-31.md) — fictional only.
 
 - [ACCESS-R02 required cashout / missingness](access/R02_CASHOUT_MISSING_DENOMINATORS_2026-12-31.md) — independent access sublane.
+
+- [R09 release request vs evidence role pins](R09_RELEASE_REQUEST_EVIDENCE_ROLE_PINS_2026-12-31.md) — fictional only.
+
+- [ACCESS-R03 deadline / mandatory cashout](access/R03_DEADLINE_NECESSARY_CASHOUT_SCOPE_2026-12-31.md) — separate access lane.
