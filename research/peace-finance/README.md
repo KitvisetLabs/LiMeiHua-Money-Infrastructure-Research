@@ -145,3 +145,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R46](R46_CURRENT_REVISION_RECEIPT_DECLARATION_2026-12-31.md) current revision receipt declaration desk only.
 
 - [PEACE-R47](R47_CURRENT_DECLARATION_REVISION_FRESHNESS_2026-12-31.md) declaration revision desk only.
+
+- [PEACE-R48](R48_DECLARATION_REVISION_EVIDENCE_RECEIPT_2026-12-31.md) independent evidence receipt desk only.

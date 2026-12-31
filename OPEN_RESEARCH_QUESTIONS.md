@@ -163,3 +163,5 @@ Use the [Financial Concepts Research Hub](research/financial-concepts/README.md)
 - [Original R360](research/financial-concepts/CORE_R360_WALLET_GTE_OBSERVATION_META_DECLARATION_STAT_2026-12-31.md); [PEACE-R46](research/peace-finance/R46_CURRENT_REVISION_RECEIPT_DECLARATION_2026-12-31.md); [ACCESS-R40](research/peace-finance/access/R40_RECEIPT_SCOPE_REVISION_FRESHNESS_2026-12-31.md) independent synthetic scopes; no actual authority.
 
 - [Original R361](research/financial-concepts/CORE_R361_WALLET_GTE_OBSERVATION_STAT_DECLARATION_2026-12-31.md); [PEACE-R47](research/peace-finance/R47_CURRENT_DECLARATION_REVISION_FRESHNESS_2026-12-31.md); [ACCESS-R41](research/peace-finance/access/R41_RECEIPT_REVISION_EVIDENCE_SCOPE_2026-12-31.md) distinct synthetic scopes, no actual authority.
+
+- [Original R362](research/financial-concepts/CORE_R362_WALLET_GTE_STAT_DECLARATION_FILE_2026-12-31.md); [PEACE-R48](research/peace-finance/R48_DECLARATION_REVISION_EVIDENCE_RECEIPT_2026-12-31.md); [ACCESS-R42](research/peace-finance/access/R42_INDEPENDENT_EVIDENCE_DECLARATION_2026-12-31.md) independent synthetic scopes.

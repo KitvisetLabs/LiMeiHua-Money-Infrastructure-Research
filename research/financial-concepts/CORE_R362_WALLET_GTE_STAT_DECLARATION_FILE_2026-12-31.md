@@ -1,0 +1,2 @@
+# R362 bounded synthetic stat declaration artifact
+Kanutsanan Pongpanna · original A. Named exact file, no symlink, ≤1024 bytes; caller bytes/digest and prior canonical stat declaration all match. Six missing/modified/oversized/repinned/wrong name controls hold; no actual continuity or authority. Local R361 source 7134c9ea36786085efa2c944aa495bf2f084b4a6. [Code](core-r04/wallet_gte_r362_stat_decl_file.py) [test](core-r04/test_wallet_gte_r362_stat_decl_file.py). Next R363 metadata observation.
