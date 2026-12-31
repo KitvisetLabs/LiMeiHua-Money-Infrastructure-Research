@@ -77,3 +77,7 @@ jobs:
         run: python3 research/peace-finance/verify_r16.py
       - name: Verify LMH PEACE ACCESS R10 group mix intervals
         run: python3 research/peace-finance/access/verify_r10.py
+      - name: Verify LMH PEACE R17 notice provenance
+        run: python3 research/peace-finance/verify_r17.py
+      - name: Verify LMH PEACE ACCESS R11 denominator mix
+        run: python3 research/peace-finance/access/verify_r11.py

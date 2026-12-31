@@ -1,0 +1,101 @@
+{
+  "task": "LMH-PEACE-ACCESS-R11",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R10",
+  "parent_commit": "545203b3ba853f270d80795f2a73e36f96c00933",
+  "parent_fixture_blob": "069a81061b698c029853709b6f59b219578c6e27",
+  "status": "fictional mix comparability only",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "cases": [
+    {
+      "id": "same-mix",
+      "a": [
+        20,
+        80
+      ],
+      "b": [
+        20,
+        80
+      ],
+      "a_scope": "required-all-in",
+      "b_scope": "required-all-in",
+      "expected": "toy_b_lower"
+    },
+    {
+      "id": "different-mix",
+      "a": [
+        20,
+        80
+      ],
+      "b": [
+        80,
+        20
+      ],
+      "a_scope": "required-all-in",
+      "b_scope": "required-all-in",
+      "expected": "held_mix"
+    },
+    {
+      "id": "unknown-mix",
+      "a": [
+        20,
+        80
+      ],
+      "b": [
+        null,
+        null
+      ],
+      "a_scope": "required-all-in",
+      "b_scope": "required-all-in",
+      "expected": "held_denominator"
+    },
+    {
+      "id": "zero-total",
+      "a": [
+        20,
+        80
+      ],
+      "b": [
+        0,
+        0
+      ],
+      "a_scope": "required-all-in",
+      "b_scope": "required-all-in",
+      "expected": "held_denominator"
+    },
+    {
+      "id": "same-proportion-different-N",
+      "a": [
+        20,
+        80
+      ],
+      "b": [
+        10,
+        40
+      ],
+      "a_scope": "required-all-in",
+      "b_scope": "required-all-in",
+      "expected": "held_denominator"
+    },
+    {
+      "id": "scope-mismatch",
+      "a": [
+        20,
+        80
+      ],
+      "b": [
+        20,
+        80
+      ],
+      "a_scope": "required-all-in",
+      "b_scope": "sender-only",
+      "expected": "held_scope"
+    }
+  ],
+  "rights_held": 1,
+  "next": "ACCESS-R12 standardization under common target mix with known cohorts; no real data"
+}

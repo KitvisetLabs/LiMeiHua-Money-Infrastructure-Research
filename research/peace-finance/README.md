@@ -81,3 +81,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R16 canonical local desk notice](R16_CANONICAL_NOTICE_DESK_SCOPE_2026-12-31.md) — no send.
 
 - [ACCESS-R10 interval sensitivity](access/R10_WIDENING_INTERVAL_GROUP_MIX_2026-12-31.md) — independent access lane.
+
+- [R17 notice provenance and vector change](R17_NOTICE_PROVENANCE_VECTOR_CHANGE_2026-12-31.md) — no send.
+
+- [ACCESS-R11 comparable group mix](access/R11_GROUP_MIX_COMPARABILITY_2026-12-31.md) — independent access lane.

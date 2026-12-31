@@ -1,0 +1,18 @@
+{
+  "task": "LMH-PEACE-R17",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R16",
+  "parent_commit": "545203b3ba853f270d80795f2a73e36f96c00933",
+  "parent_fixture_blob": "555d27e25125b9ccc53689bd1b07ce0752bb0796",
+  "vector_fixture_blob": "7d405ad621c252c514dea4227d2b657d919cf6b7",
+  "status": "fictional notice provenance; no send",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_release": null,
+  "actual_approval": null,
+  "empirical_peace_effect": null,
+  "expected_case": "missing-peer",
+  "changed_case": "stale-peer",
+  "next": "R18 compare notice provenance and independent review reference; local draft only"
+}

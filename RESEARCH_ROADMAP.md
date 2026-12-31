@@ -113,3 +113,7 @@ Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_
 - LMH-PEACE-R16: [canonical notice desk scope](research/peace-finance/R16_CANONICAL_NOTICE_DESK_SCOPE_2026-12-31.md) — independent A lineage, no send.
 
 - LMH-PEACE-ACCESS-R10: [group mix interval sensitivity](research/peace-finance/access/R10_WIDENING_INTERVAL_GROUP_MIX_2026-12-31.md); separate A access scope.
+
+- LMH-PEACE-R17: [notice provenance](research/peace-finance/R17_NOTICE_PROVENANCE_VECTOR_CHANGE_2026-12-31.md) — independent A lineage, no actual communications.
+
+- LMH-PEACE-ACCESS-R11: [group mix denominator scope](research/peace-finance/access/R11_GROUP_MIX_COMPARABILITY_2026-12-31.md); separate A access scope.

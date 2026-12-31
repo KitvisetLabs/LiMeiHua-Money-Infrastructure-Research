@@ -33,3 +33,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R09 interval comparability](R09_COMPARABLE_SCOPE_INTERVAL_UNCERTAINTY_2026-12-31.md) — synthetic only.
 
 - [ACCESS-R10 widening fee interval / group mix](R10_WIDENING_INTERVAL_GROUP_MIX_2026-12-31.md) — synthetic only.
+
+- [ACCESS-R11 group mix comparability](R11_GROUP_MIX_COMPARABILITY_2026-12-31.md) — fictional only.

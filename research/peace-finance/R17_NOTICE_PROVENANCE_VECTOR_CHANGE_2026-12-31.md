@@ -1,0 +1,5 @@
+# LMH-PEACE-R17 — ตรวจ provenance ของ local notice เมื่อ partial vector เปลี่ยน
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A lineage แยก R331/ACCESS-R11.
+
+ต่อ R16: ผูก notice แยกกับ exact parent scope blob และ vector fixture blob R15, case identity, canonical observed vector digest และ change list. ตัวอย่าง missing-peer notice ต้องไม่ใช้แทน stale-peer แม้เป็น held ทั้งคู่. ถ้า observed revision เปลี่ยนจาก missing → stale ต้องร่างใหม่และตรวจ scope ใหม่; ไม่ถือว่า notice ร่างเดิมส่งแล้วหรือ reviewer อนุมัติ. ทดสอบ exact source pins, wrong/re-pinned provenance, case swap, observed digest swap และ changed vector. ทั้งสอง fictional notices ตรงเฉพาะ case ของตนและ desk-only. 
+[JSON](r17_notice_provenance.json), [verifier](verify_r17.py) ตรวจ exact Git blob ก่อนคำนวณ. [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38), [World Bank research ethics](https://dimewiki.worldbank.org/Research_Ethics), [UN SDG16](https://sdgs.un.org/goals/goal16) link and original synthesis. ต่อ R18 independent review reference; no actual notice/people/funds/approval/peace claim.
