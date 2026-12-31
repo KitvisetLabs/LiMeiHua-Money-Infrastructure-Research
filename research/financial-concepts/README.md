@@ -769,3 +769,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R364](CORE_R364_WALLET_GTE_STAT_METADATA_DECLARATION_2026-12-31.md) canonical metadata declaration synthetic only.
 
 - [R365](CORE_R365_WALLET_GTE_STAT_METADATA_DECLARATION_FILE_2026-12-31.md) bounded named metadata file synthetic only.
+
+- [R366](CORE_R366_WALLET_GTE_STAT_METADATA_FILE_OBSERVATION_2026-12-31.md) metadata declaration file observation synthetic only.

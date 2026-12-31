@@ -1,0 +1,2 @@
+# R366 synthetic metadata declaration file observation
+Kanutsanan Pongpanna · original A. Local stat tuple device/inode/size/mtime before and after R365 check. Six field/boolean/wrong named file controls held; not complete race protection, continuity or authority. Local R365 source a263d5a34e9689ea46feb55638b2884e03c55d60. [Code](core-r04/wallet_gte_r366_stat_meta_file_obs.py) [test](core-r04/test_wallet_gte_r366_stat_meta_file_obs.py). Next R367 canonical declaration.

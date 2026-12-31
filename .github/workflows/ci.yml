@@ -217,3 +217,7 @@ jobs:
         run: python3 research/peace-finance/verify_r51.py
       - name: Verify LMH PEACE ACCESS R45 revision receipt evidence
         run: python3 research/peace-finance/access/verify_r45.py
+      - name: Verify LMH PEACE R52 evidence declaration
+        run: python3 research/peace-finance/verify_r52.py
+      - name: Verify LMH PEACE ACCESS R46 evidence declaration
+        run: python3 research/peace-finance/access/verify_r46.py

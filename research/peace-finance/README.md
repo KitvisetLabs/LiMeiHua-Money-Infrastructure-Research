@@ -153,3 +153,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R50](R50_RECEIPT_DECLARATION_REVISION_2026-12-31.md) declaration revision desk only.
 
 - [PEACE-R51](R51_INDEPENDENT_DECLARATION_REVISION_EVIDENCE_2026-12-31.md) declaration revision evidence desk only.
+
+- [PEACE-R52](R52_INDEPENDENT_REVISION_EVIDENCE_DECLARATION_2026-12-31.md) revision evidence declaration desk only.

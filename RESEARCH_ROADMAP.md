@@ -185,3 +185,5 @@ Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_
 - [Original R364](research/financial-concepts/CORE_R364_WALLET_GTE_STAT_METADATA_DECLARATION_2026-12-31.md); [PEACE-R50](research/peace-finance/R50_RECEIPT_DECLARATION_REVISION_2026-12-31.md); [ACCESS-R44](research/peace-finance/access/R44_DECLARATION_REVISION_RECEIPT_2026-12-31.md) independent synthetic scopes.
 
 - [Original R365](research/financial-concepts/CORE_R365_WALLET_GTE_STAT_METADATA_DECLARATION_FILE_2026-12-31.md); [PEACE-R51](research/peace-finance/R51_INDEPENDENT_DECLARATION_REVISION_EVIDENCE_2026-12-31.md); [ACCESS-R45](research/peace-finance/access/R45_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2026-12-31.md) independent synthetic scopes.
+
+- [Original R366](research/financial-concepts/CORE_R366_WALLET_GTE_STAT_METADATA_FILE_OBSERVATION_2026-12-31.md); [PEACE-R52](research/peace-finance/R52_INDEPENDENT_REVISION_EVIDENCE_DECLARATION_2026-12-31.md); [ACCESS-R46](research/peace-finance/access/R46_REVISION_RECEIPT_EVIDENCE_DECLARATION_2026-12-31.md) independent synthetic scopes.
