@@ -57,3 +57,7 @@ jobs:
         run: python3 research/peace-finance/verify_r11.py
       - name: Verify LMH PEACE ACCESS R05 integrated scope
         run: python3 research/peace-finance/access/verify_r05.py
+      - name: Verify LMH PEACE R12 revision vector
+        run: python3 research/peace-finance/verify_r12.py
+      - name: Verify LMH PEACE ACCESS R06 cost and rights bounds
+        run: python3 research/peace-finance/access/verify_r06.py

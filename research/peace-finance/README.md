@@ -61,3 +61,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R11 changed evidence freshness](R11_CHANGED_EVIDENCE_FRESHNESS_2026-12-31.md) — fictional only.
 
 - [ACCESS-R05 required cashout and rights](access/R05_CASHOUT_STAGE_FEE_RIGHTS_2026-12-31.md) — independent access lane.
+
+- [R12 peer evidence revision vector](R12_PEER_EVIDENCE_REVISION_VECTOR_2026-12-31.md) — fictional only.
+
+- [ACCESS-R06 cost-known and rights-held](access/R06_COST_KNOWN_RIGHTS_HELD_BOUNDS_2026-12-31.md) — independent access lane.

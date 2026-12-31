@@ -23,3 +23,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R04 multistage receipt denominator](R04_MULTISTAGE_RECEIPT_DENOMINATOR_2026-12-31.md) — fictional only.
 
 - [ACCESS-R05 integrated stages, fee and rights](R05_CASHOUT_STAGE_FEE_RIGHTS_2026-12-31.md) — fictional only.
+
+- [ACCESS-R06 cost and rights-held bounds](R06_COST_KNOWN_RIGHTS_HELD_BOUNDS_2026-12-31.md) — fictional arithmetic only.

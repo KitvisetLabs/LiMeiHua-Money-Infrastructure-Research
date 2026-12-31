@@ -1,0 +1,34 @@
+{
+  "task": "LMH-PEACE-ACCESS-R06",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R05",
+  "parent_commit": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+  "parent_fixture_blob": "4b9951e42aa7f83d20f5fd443f2252b88dc6b7bd",
+  "status": "fictional sensitivity",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "empirical_peace_effect": null,
+  "expected": {
+    "eligible": 8,
+    "usable": 2,
+    "late": 1,
+    "held": 5,
+    "rights_held": 1,
+    "other_held": 4,
+    "known_cost_count": 6,
+    "unknown_cost_count": 2,
+    "known_cost_sum": 22,
+    "known_cost_mean_fraction": "11/3",
+    "usable_cost_mean_fraction": "7/2",
+    "all_held_bounds": [
+      "1/4",
+      "7/8"
+    ],
+    "current_rights_held_excluded_bounds": [
+      "1/4",
+      "3/4"
+    ]
+  },
+  "next": "ACCESS-R07 cost intervals under bounded hypothetical unknown fees; do not include rights-held as success"
+}

@@ -79,3 +79,7 @@ Use the [Financial Concepts Research Hub](research/financial-concepts/README.md)
 - LMH-PEACE-R11: [changed evidence freshness](research/peace-finance/R11_CHANGED_EVIDENCE_FRESHNESS_2026-12-31.md) — separate A lineage sublane.
 
 - LMH-PEACE-ACCESS-R05: [integrated cashout/fee/rights](research/peace-finance/access/R05_CASHOUT_STAGE_FEE_RIGHTS_2026-12-31.md); separate A access scope.
+
+- LMH-PEACE-R12: [peer evidence vector](research/peace-finance/R12_PEER_EVIDENCE_REVISION_VECTOR_2026-12-31.md) — separate A lineage.
+
+- LMH-PEACE-ACCESS-R06: [cost-known/rights-held bounds](research/peace-finance/access/R06_COST_KNOWN_RIGHTS_HELD_BOUNDS_2026-12-31.md); separate A access scope.

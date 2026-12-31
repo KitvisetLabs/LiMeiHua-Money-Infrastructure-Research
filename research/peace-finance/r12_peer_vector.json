@@ -1,0 +1,120 @@
+{
+  "task": "LMH-PEACE-R12",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R11",
+  "parent_commit": "080c3564b0ec12fcb09bded69411106d4cf6007b",
+  "parent_fixture_blob": "26262062e5a039fcc49265d6037bd38d8944a122",
+  "status": "fictional peer vector only",
+  "actual_participants": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_approval": null,
+  "empirical_peace_effect": null,
+  "expected_peers": [
+    [
+      "toy-a",
+      "revision-2"
+    ],
+    [
+      "toy-b",
+      "revision-3"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "exact",
+      "reviewed": [
+        [
+          "toy-a",
+          "revision-2"
+        ],
+        [
+          "toy-b",
+          "revision-3"
+        ]
+      ],
+      "expected": "desk_match_only"
+    },
+    {
+      "id": "old-peer-a",
+      "reviewed": [
+        [
+          "toy-a",
+          "revision-1"
+        ],
+        [
+          "toy-b",
+          "revision-3"
+        ]
+      ],
+      "expected": "held_revision"
+    },
+    {
+      "id": "old-peer-b",
+      "reviewed": [
+        [
+          "toy-a",
+          "revision-2"
+        ],
+        [
+          "toy-b",
+          "revision-2"
+        ]
+      ],
+      "expected": "held_revision"
+    },
+    {
+      "id": "missing",
+      "reviewed": [
+        [
+          "toy-a",
+          "revision-2"
+        ]
+      ],
+      "expected": "held_inventory"
+    },
+    {
+      "id": "duplicate",
+      "reviewed": [
+        [
+          "toy-a",
+          "revision-2"
+        ],
+        [
+          "toy-a",
+          "revision-2"
+        ]
+      ],
+      "expected": "held_inventory"
+    },
+    {
+      "id": "swapped",
+      "reviewed": [
+        [
+          "toy-b",
+          "revision-3"
+        ],
+        [
+          "toy-a",
+          "revision-2"
+        ]
+      ],
+      "expected": "held_inventory"
+    },
+    {
+      "id": "unknown-revision",
+      "reviewed": [
+        [
+          "toy-a",
+          "revision-2"
+        ],
+        [
+          "toy-b",
+          null
+        ]
+      ],
+      "expected": "held_revision"
+    }
+  ],
+  "next": "R13 compare stale vector held across independent requester/reviewer role pins"
+}
