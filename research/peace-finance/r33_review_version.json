@@ -1,0 +1,15 @@
+{
+  "task": "LMH-PEACE-R33",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "c771ca3377ca40bb0a818e744616a15fbdb159d1",
+  "parent_fixture_blob": "0221061572f7b42d967e507ccab3de9c47b18ccf",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "review_version": 1,
+  "category": "civilian-continuity",
+  "next": "R34 category-specific reserve request revision conflict"
+}

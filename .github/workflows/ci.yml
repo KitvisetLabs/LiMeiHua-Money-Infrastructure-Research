@@ -141,3 +141,7 @@ jobs:
         run: python3 research/peace-finance/verify_r32.py
       - name: Verify LMH PEACE ACCESS R26 provenance
         run: python3 research/peace-finance/access/verify_r26.py
+      - name: Verify LMH PEACE R33 protected category
+        run: python3 research/peace-finance/verify_r33.py
+      - name: Verify LMH PEACE ACCESS R27 stale role
+        run: python3 research/peace-finance/access/verify_r27.py

@@ -1,0 +1,3 @@
+# CORE R347 — bounded canonical snapshot declaration artifact
+Kanutsanan Pongpanna · original A · 2026-12-31 UTC / 2027-01-01 ICT
+R346 canonical synthetic snapshot declaration separately named local artifact ≤1024 bytes. Six missing/mismatch/re-pinned/oversized/wrong name held. No actual finances, authority, people, continuity or model execution. Prior c771ca3377ca40bb0a818e744616a15fbdb159d1; [Python pathlib](https://docs.python.org/3/library/pathlib.html), original fixture. Next metadata observation. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact.py).

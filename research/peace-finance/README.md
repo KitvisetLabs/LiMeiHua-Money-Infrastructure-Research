@@ -115,3 +115,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R31](R31_RECONCILED_RESERVE_EVIDENCE_LOCAL_REVIEW_2026-12-31.md) reconciled reserve with local review desk only.
 
 - [PEACE-R32](R32_LOCAL_REVIEW_REQUEST_CATEGORY_RESERVE_BOUNDS_2026-12-31.md) local review category/reserve bounds desk only.
+
+- [PEACE-R33](R33_LOCAL_REVIEW_VERSION_PROTECTED_CATEGORY_2026-12-31.md) protected category/version desk only.

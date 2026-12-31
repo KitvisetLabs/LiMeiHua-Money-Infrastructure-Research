@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R27",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "c771ca3377ca40bb0a818e744616a15fbdb159d1",
+  "parent_fixture_blob": "14dec84e3f58d32b873553aee77684c5b0d795c6",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R28 revision agreement and independent role record digest"
+}

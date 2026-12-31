@@ -65,3 +65,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R25](R25_EVIDENCE_ROLE_INDEPENDENCE_CONFLICT_2026-12-31.md) distinct role conflict toy only.
 
 - [ACCESS-R26](R26_ROLE_PROVENANCE_MISSING_EVIDENCE_2026-12-31.md) role provenance toy only.
+
+- [ACCESS-R27](R27_STALE_ROLE_PROVENANCE_REVISION_2026-12-31.md) stale role records toy only.
