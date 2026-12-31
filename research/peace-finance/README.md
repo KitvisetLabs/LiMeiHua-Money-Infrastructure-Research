@@ -99,3 +99,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R23](R23_REVISION_LABEL_IMMUTABLE_EXPECTATION_2026-12-31.md) immutable expected label desk only.
 
 - [PEACE-R24](R24_REVISION_LABEL_CONFLICT_2026-12-31.md) conflicting labels desk only.
+
+- [PEACE-R25](R25_CONFLICT_LABEL_SET_INDEPENDENT_SCOPE_2026-12-31.md) scoped label set + UN PBF/IDA conceptual architecture direction.

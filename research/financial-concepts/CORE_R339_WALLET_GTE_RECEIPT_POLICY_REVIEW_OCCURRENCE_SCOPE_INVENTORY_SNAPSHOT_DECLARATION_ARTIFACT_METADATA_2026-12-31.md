@@ -1,0 +1,3 @@
+# CORE R339 — snapshot declaration artifact metadata
+Kanutsanan Pongpanna · original A · 31 ธันวาคม 2026
+R338 separately named synthetic artifact now has before/after metadata scope. Four changed fields, boolean, wrong role metadata and missing file held. Current local match only; no durable continuity, authority, real payments, funds, people or model run. Prior 4e7e5ffebb7c7e10621b0aa62b3452c5a7f35eba; [Python pathlib](https://docs.python.org/3/library/pathlib.html#pathlib.Path.stat), original code. Next metadata declaration. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata.py).

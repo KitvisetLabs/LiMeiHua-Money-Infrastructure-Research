@@ -109,3 +109,7 @@ jobs:
         run: python3 research/peace-finance/verify_r24.py
       - name: Verify LMH PEACE ACCESS R18 shared coverage
         run: python3 research/peace-finance/access/verify_r18.py
+      - name: Verify LMH PEACE R25 set scope
+        run: python3 research/peace-finance/verify_r25.py
+      - name: Verify LMH PEACE ACCESS R19 shared exclusion
+        run: python3 research/peace-finance/access/verify_r19.py

@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R19",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "4e7e5ffebb7c7e10621b0aa62b3452c5a7f35eba",
+  "parent_fixture_blob": "4ea9aecc361d854593906c25801283ceb100b02d",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R20 exclusion relation uncertainty with common target"
+}

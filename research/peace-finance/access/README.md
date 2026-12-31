@@ -49,3 +49,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R17](R17_UNKNOWN_COVERAGE_COMPARABILITY_2026-12-31.md) coverage comparability toy only.
 
 - [ACCESS-R18](R18_SHARED_TARGET_COVERAGE_LOWER_BOUND_2026-12-31.md) shared coverage toy bounds only.
+
+- [ACCESS-R19](R19_OVERLAP_KNOWN_EXCLUSION_BOUNDS_2026-12-31.md) known exclusion overlap toy only.
