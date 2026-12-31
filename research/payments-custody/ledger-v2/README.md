@@ -691,3 +691,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R334 [artifact metadata declaration](../../financial-concepts/CORE_R334_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_DECLARATION_ARTIFACT_METADATA_DECLARATION_2026-12-31.md); local synthetic only.
 
 - R335 [declaration file](../../financial-concepts/CORE_R335_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_ARTIFACT_METADATA_DECLARATION_FILE_2026-12-31.md); synthetic only.
+
+- R336 [declaration file metadata](../../financial-concepts/CORE_R336_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_INVENTORY_ARTIFACT_METADATA_DECLARATION_FILE_METADATA_2026-12-31.md); synthetic only.

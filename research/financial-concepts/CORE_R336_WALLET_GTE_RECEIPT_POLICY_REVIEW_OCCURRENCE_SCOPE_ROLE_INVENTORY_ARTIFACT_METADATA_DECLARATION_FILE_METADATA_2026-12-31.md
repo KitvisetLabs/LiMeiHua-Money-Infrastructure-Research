@@ -1,0 +1,3 @@
+# CORE R336 — declaration file metadata snapshot
+Kanutsanan Pongpanna · original A retrieval · 31 ธันวาคม 2026
+R335 declaration file now independently scoped current metadata before/after read. Four changed fields, boolean, wrong file role and absent file held. Current match only, no durable continuity, authority, actual funds/payments/people/model run. Prior b9e8618337270458e727095afbc886b2ed6532c2; [Python pathlib](https://docs.python.org/3/library/pathlib.html#pathlib.Path.stat), original fixture. Next independently declared snapshot metadata. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata_declaration_artifact_metadata.py).

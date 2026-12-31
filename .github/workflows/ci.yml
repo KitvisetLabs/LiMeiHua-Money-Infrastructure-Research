@@ -97,3 +97,7 @@ jobs:
         run: python3 research/peace-finance/verify_r21.py
       - name: Verify LMH PEACE ACCESS R15 common support
         run: python3 research/peace-finance/access/verify_r15.py
+      - name: Verify LMH PEACE R22 prefix revision changes
+        run: python3 research/peace-finance/verify_r22.py
+      - name: Verify LMH PEACE ACCESS R16 coverage
+        run: python3 research/peace-finance/access/verify_r16.py

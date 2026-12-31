@@ -43,3 +43,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R14](R14_UNOBSERVED_STRATUM_TARGET_BOUNDS_2026-12-31.md) partial target hypothetical bounds only.
 
 - [ACCESS-R15](R15_COMMON_SUPPORT_PARTIAL_TARGET_2026-12-31.md) common support toy only.
+
+- [ACCESS-R16](R16_SELECTED_TARGET_COVERAGE_UNCERTAINTY_2026-12-31.md) coverage uncertainty toy only.

@@ -1,0 +1,23 @@
+{
+  "task": "LMH-PEACE-ACCESS-R16",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "b9e8618337270458e727095afbc886b2ed6532c2",
+  "parent_fixture_blob": "4c0d2f9556c6937f6604da5b5b036ebd002ed520",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "group_share_bounds": [
+    [
+      1,
+      5
+    ],
+    [
+      2,
+      5
+    ]
+  ],
+  "next": "R17 unknown coverage mass and comparable reporting"
+}

@@ -1,0 +1,3 @@
+# PEACE-R22 — prefix revision changes
+Kanutsanan Pongpanna · original A separate peace lane · 31 ธันวาคม 2026
+R21 one expected prefix pinned. Change initial revision's digest/source/role/sequence/approval; recompute successor link and prefix. Ten held combinations with stale or re-pinned prefix; neither a self-consistent chain nor a role label proves independently approved history. No actual people, finance, notice, approval, release or peace. [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) rights-compatible process inspiration, original fixture. [JSON](r22_prefix_revision.json), [verifier](verify_r22.py). Next explicit revision labels.

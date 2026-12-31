@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R22",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "b9e8618337270458e727095afbc886b2ed6532c2",
+  "parent_fixture_blob": "f4b146a315048dde3178f8f7213ac196f12d444a",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R23 revision labels and immutable expected reference"
+}
