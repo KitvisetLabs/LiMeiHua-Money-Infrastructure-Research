@@ -665,3 +665,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-31 CORE R293: [report schema scope](research/financial-concepts/CORE_R293_WALLET_GTE_RECEIPT_REPORT_SCHEMA_SCOPE_2026-12-31.md), synthetic only; no authority.
 
 - 2026-12-31 CORE R294: [schema policy scope](research/financial-concepts/CORE_R294_WALLET_GTE_RECEIPT_REPORT_SCHEMA_POLICY_SCOPE_2026-12-31.md), synthetic only; no authority.
+
+- 2026-12-31 CORE R295: [policy/report envelope scope](research/financial-concepts/CORE_R295_WALLET_GTE_RECEIPT_POLICY_REPORT_ENVELOPE_SCOPE_2026-12-31.md), synthetic only; no authority.
