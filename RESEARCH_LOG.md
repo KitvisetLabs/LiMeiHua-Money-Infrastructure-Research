@@ -745,3 +745,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R306: [ไฟล์ occurrence-set แยกจาก caller bytes](research/financial-concepts/CORE_R306_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_ARTIFACT_SCOPE_2026-12-31.md); synthetic only, no history or financial authority.
 
 - R307: [metadata ไฟล์ก่อน/หลังตรวจ bytes](research/financial-concepts/CORE_R307_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_FILE_METADATA_SCOPE_2026-12-31.md); synthetic only; restored mtime does not attest history.
+
+- R308: [canonical metadata declaration](research/financial-concepts/CORE_R308_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_METADATA_DECLARATION_SCOPE_2026-12-31.md); synthetic only, no trusted history.
