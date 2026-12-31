@@ -63,3 +63,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R24](R24_CONFLICTING_RELATION_EVIDENCE_2026-12-31.md) conflicting relation bounds toy only.
 
 - [ACCESS-R25](R25_EVIDENCE_ROLE_INDEPENDENCE_CONFLICT_2026-12-31.md) distinct role conflict toy only.
+
+- [ACCESS-R26](R26_ROLE_PROVENANCE_MISSING_EVIDENCE_2026-12-31.md) role provenance toy only.

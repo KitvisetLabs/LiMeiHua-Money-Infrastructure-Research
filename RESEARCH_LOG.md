@@ -881,3 +881,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R345 metadata snapshot](research/financial-concepts/CORE_R345_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_FILE_METADATA_DECLARATION_ARTIFACT_METADATA_2026-12-31.md) retrieval; [PEACE-R31](research/peace-finance/R31_RECONCILED_RESERVE_EVIDENCE_LOCAL_REVIEW_2026-12-31.md) reconciled reserve desk; [ACCESS-R25](research/peace-finance/access/R25_EVIDENCE_ROLE_INDEPENDENCE_CONFLICT_2026-12-31.md) evidence role scope. Distinct A tasks.
 
 - R31 verifier correction: failed CI53006043308 job164123878896, helper name shadowing fixed; no weakened checks or altered fixtures.
+
+- [R346 snapshot declaration](research/financial-concepts/CORE_R346_WALLET_GTE_RECEIPT_POLICY_REVIEW_SCOPE_FILE_METADATA_ARTIFACT_SNAPSHOT_DECLARATION_2026-12-31.md) retrieval; [PEACE-R32](research/peace-finance/R32_LOCAL_REVIEW_REQUEST_CATEGORY_RESERVE_BOUNDS_2026-12-31.md) local review request scope; [ACCESS-R26](research/peace-finance/access/R26_ROLE_PROVENANCE_MISSING_EVIDENCE_2026-12-31.md) role provenance. Distinct A tasks.

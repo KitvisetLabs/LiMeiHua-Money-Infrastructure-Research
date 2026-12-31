@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R26",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "9c5c1535d341009813f4e057510f119b0222ace2",
+  "parent_fixture_blob": "0ba7a84bccca9acdf9b922502ad34fa66ec16793",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R27 provenance revision and stale role records"
+}
