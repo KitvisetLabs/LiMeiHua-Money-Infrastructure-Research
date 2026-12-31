@@ -135,3 +135,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R41](R41_REQUEST_RECEIPT_CURRENT_REVISION_SOURCE_2026-12-31.md) receipt revision desk only.
 
 - [PEACE-R42](R42_RECEIPT_REVISION_EVIDENCE_SCOPE_2026-12-31.md) receipt evidence scope desk only.
+
+- [PEACE-R43](R43_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2026-12-31.md) independent receipt declaration desk only.

@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R43",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "f9655d938f8590836a23649ee418679e4e11af8b",
+  "parent_fixture_blob": "566992f51e9a1c63d81f36c3ac8a0fb01ade932a",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R44 independently scoped evidence record revision"
+}

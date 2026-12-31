@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R37",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "f9655d938f8590836a23649ee418679e4e11af8b",
+  "parent_fixture_blob": "9c940ecef1bd5423ec59bcfd74d8a0171bbf9f0c",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R38 receipt evidence declaration revision stale scope"
+}
