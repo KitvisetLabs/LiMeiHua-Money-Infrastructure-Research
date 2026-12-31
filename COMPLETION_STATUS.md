@@ -645,3 +645,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-30 CORE R283: [current generation continuity scope](research/financial-concepts/CORE_R283_WALLET_GTE_CURRENT_GENERATION_CONTINUITY_SCOPE_2026-12-30.md), synthetic local only.
 
 - 2026-12-30 CORE R284: [continuity unavailable public scope](research/financial-concepts/CORE_R284_WALLET_GTE_CONTINUITY_UNAVAILABLE_PUBLIC_SCOPE_2026-12-30.md), synthetic local only.
+
+- 2026-12-31 CORE R285: [current evidence class scope](research/financial-concepts/CORE_R285_WALLET_GTE_CURRENT_EVIDENCE_CLASS_SCOPE_2026-12-31.md), synthetic local only; continuity unavailable.
