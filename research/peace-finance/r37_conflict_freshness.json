@@ -1,0 +1,14 @@
+{
+  "task": "LMH-PEACE-R37",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "cabf736e9a1936ed37e4e8dcf50c3dbb4da15e00",
+  "parent_fixture_blob": "dbaa8c02ff46ef56ab25f4fdcd02236713347178",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "expected_revision": 2,
+  "next": "R38 separate conflict evidence freshness declaration"
+}

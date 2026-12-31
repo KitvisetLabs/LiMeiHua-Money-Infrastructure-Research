@@ -123,3 +123,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R35](R35_INDEPENDENT_CONFLICT_RESOLUTION_DESK_2026-12-31.md) unresolved conflict resolution desk only.
 
 - [PEACE-R36](R36_CONFLICT_REVIEW_EVIDENCE_MUTATION_2026-12-31.md) conflict evidence mutation desk only.
+
+- [PEACE-R37](R37_CONFLICT_REVIEW_EVIDENCE_FRESHNESS_2026-12-31.md) conflict evidence freshness desk only.
