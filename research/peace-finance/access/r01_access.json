@@ -1,0 +1,73 @@
+{
+  "task": "LMH-PEACE-ACCESS-R01",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "A LMH peace-finance",
+  "independent_from": [
+    "LMH-PEACE-R07",
+    "LMH-CORE-R321"
+  ],
+  "status": "invented equal cohort arithmetic only",
+  "sources": [
+    {
+      "url": "https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/",
+      "page_updated": "2026-10-13",
+      "rights": "link + original analysis; FSB copyright"
+    },
+    {
+      "url": "https://remittanceprices.worldbank.org/methodology",
+      "rights": "link + original analysis, no RPW data copied"
+    }
+  ],
+  "cohort_sizes": [
+    50,
+    50
+  ],
+  "deadline": "fictional common deadline",
+  "unit": "fictional 100 face units",
+  "scenarios": [
+    {
+      "id": "A",
+      "rail_credit": [
+        48,
+        48
+      ],
+      "usable": [
+        45,
+        25
+      ],
+      "sender_fee": 1,
+      "fx_margin": 0.5,
+      "receiver_required_fee": 2.5,
+      "optional_cash_fee": null,
+      "expected_credit_pct": 96,
+      "expected_usable_pct": 70,
+      "expected_gap_pp": 40,
+      "expected_required_cost": 4
+    },
+    {
+      "id": "B",
+      "rail_credit": [
+        45,
+        45
+      ],
+      "usable": [
+        43,
+        41
+      ],
+      "sender_fee": 2,
+      "fx_margin": 1,
+      "receiver_required_fee": 0,
+      "optional_cash_fee": null,
+      "expected_credit_pct": 90,
+      "expected_usable_pct": 84,
+      "expected_gap_pp": 4,
+      "expected_required_cost": 3
+    }
+  ],
+  "unknown_fee_policy": "null means not known; total unknown if any required component unknown; FX margin once, optional cash fee separate",
+  "actual_finance": null,
+  "actual_people": 0,
+  "actual_peace_effect": null,
+  "actual_authority": null,
+  "next": "PEACE-ACCESS-R02 denominator missingness and mandatory vs optional cashout; maintain separate R07 lineage"
+}

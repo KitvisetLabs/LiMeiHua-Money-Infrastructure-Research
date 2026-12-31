@@ -59,3 +59,7 @@ Use the [Financial Concepts Research Hub](research/financial-concepts/README.md)
 - LMH-PEACE-R05: [conflicting records and aggregate privacy](research/peace-finance/R05_CONFLICTING_RECORDS_PRIVACY_AGGREGATES_2026-12-31.md) — separate A sublane.
 
 - LMH-PEACE-R06: [review receipt and differencing scope](research/peace-finance/R06_REVIEW_RECEIPT_DIFFERENCING_SCOPE_2026-12-31.md) — separate A sublane, no actual release.
+
+- LMH-PEACE-R07: [multi-release lineage](research/peace-finance/R07_MULTI_RELEASE_LINEAGE_2026-12-31.md) — separate A sublane, no actual release.
+
+- LMH-PEACE-ACCESS-R01: [recipient availability and required cost](research/peace-finance/access/README.md); distinct A peace sublane; R07 and R321 unchanged.

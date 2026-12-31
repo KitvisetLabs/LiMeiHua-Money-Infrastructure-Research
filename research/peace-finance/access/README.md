@@ -1,0 +1,17 @@
+# LMH-PEACE-ACCESS-R01 — การเข้าถึงเงินจริงปลายทางเป็นคนละตัวชี้วัดกับเครดิตในระบบ (ตัวอย่างสมมติ)
+
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · ชุด A สายย่อยเพิ่มเติมของ LMH peace-finance; แยกจาก R07 lineage และ R321 retrieval แล้ว ไม่ทดแทนงานเดิม.
+
+แหล่งทางการ [FSB G20 cross-border targets](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) (อัปเดต 13 ต.ค. 2026) แยก wholesale credit กับ retail/remittance recipient availability; เป้าหมาย retail/remittance 75% availability ภายใน 1 ชั่วโมงภายใน 2027 ตามขอบเขตตลาด ไม่ใช้เป็นผลของ LMH. [World Bank RPW methodology](https://remittanceprices.worldbank.org/methodology) เก็บราคาเป็น snapshot, sender fee/FX margin และบางค่าใช้จ่ายปลายทางอาจไม่ครบ; ระยะเวลาคือเวลาที่ผู้รับเข้าถึงเงินได้. ตัวเลขต่อไปเป็น fixture แต่งขึ้น ไม่ใช่ข้อมูล RPW หรือประเทศจริง; เคารพสิทธิ FSB/WB อ้างลิงก์และสังเคราะห์ ไม่แจกจ่ายฐานข้อมูล.
+
+## เปรียบเทียบสมมติ
+กลุ่มละ 50 attempts, ทุกครั้งใช้ common fictional deadline, หน่วยเงินสมมติ 100. 
+|กรณี|rail credit G1/G2|credit รวม|usable G1/G2|usable รวม|gap|
+|---|---|---:|---|---:|---:|
+|A|48/48|96%|45/25|70%|40pp|
+|B|45/45|90%|43/41|84%|4pp|
+
+จัดอันดับเครดิต A>B แต่ usable รวม B>A. G1 usable A90% > B86% จึงไม่อ้าง B เหนือทุกกลุ่ม. แยก rail credit (สถานะระบบ) กับ usability ภายใน deadline (เข้าถึงจริงภายใต้เงื่อนไขสมมติ) และไม่ใช้ receipt อย่างเดียวเป็นหลักฐานการเข้าถึงของผู้รับ. ไม่มีผู้รับเงินจริงหรือการยืนยัน identity.
+
+All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-required 2.5 =4; B 2+1+0 =3. ไม่คิด FX สองครั้ง; ถ้ารายงานค่ารวม conversion แล้วให้แยกนิยามก่อนรวม. Optional cash withdrawal แยกออกจาก required cost; ถ้าผู้รับจำเป็นต้องถอนเพื่อใช้จริง ให้สร้างสถานการณ์ required cash-out ใหม่พร้อมเงื่อนไขและไม่แทนค่าที่หายเป็น 0. Optional fees ไม่ทราบในทั้งสอง จึงไม่สรุปราคาการถอน. 
+สิทธิและ access/appeal/privacy/voluntary gates จาก PEACE ไม่ถูกชดเชยด้วยค่าธรรมเนียมหรือความเร็ว. ไม่มีการเลือกผู้รับตามความเชื่อหรือการบังคับ token. [JSON](r01_access.json), [verifier](verify_r01.py) คำนวณซ้ำ. ต่อ ACCESS-R02 unknown required fees and missing usability denominators, คง R07 เดิมทำต่ออิสระ. No real funds, people, authority or peace causality.

@@ -731,3 +731,9 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R320: [separate bounded synthetic scope artifact](research/financial-concepts/CORE_R320_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_SCOPE_ARTIFACT_2026-12-31.md); original retrieval lane.
 
 - LMH-PEACE-R06: [review receipt and differencing scope](research/peace-finance/R06_REVIEW_RECEIPT_DIFFERENCING_SCOPE_2026-12-31.md) — separate A sublane, no actual release.
+
+- R321: [separate scope artifact metadata](research/financial-concepts/CORE_R321_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_SCOPE_METADATA_2026-12-31.md); original retrieval lane.
+
+- LMH-PEACE-R07: [multi-release lineage](research/peace-finance/R07_MULTI_RELEASE_LINEAGE_2026-12-31.md) — separate A sublane, no actual release.
+
+- LMH-PEACE-ACCESS-R01: [recipient availability and required cost](research/peace-finance/access/README.md); distinct A peace sublane; R07 and R321 unchanged.

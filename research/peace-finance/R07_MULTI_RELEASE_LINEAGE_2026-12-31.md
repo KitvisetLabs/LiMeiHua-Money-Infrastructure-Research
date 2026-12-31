@@ -1,0 +1,6 @@
+# LMH-PEACE-R07 — ตรวจ lineage ข้ามหลายรุ่น aggregate
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A peace-finance (แยก R321 และ access lane)
+
+ต่อ [R06](R06_REVIEW_RECEIPT_DIFFERENCING_SCOPE_2026-12-31.md). 3 aggregate สมมติ A40/B52/C55; ตรวจคู่ A→B เพิ่ม12, A→C เพิ่ม15 ต่างก็เกิน threshold สมมติ10 แต่ B→C เพิ่ม3 ยังถือไว้เพราะอนุมานกลุ่มเล็กได้. การตรวจเฉพาะ base A จะพลาดความเสี่ยงใน release B. ถ้า B→C ไม่ทราบส่วนทับซ้อน ยิ่งต้อง hold_unknown, ไม่อนุมานจากยอดรวม. ทุกคู่ต้องตรวจความสอดคล้องยอดเดิม + added − removed = ยอดใหม่ และต้องมีหลักฐาน lineage ครบ; duplicate หรือ missing relation ไม่ผ่าน. ไม่มีการใช้บุคคลจริงหรือ re-identify ใคร. 
+[JSON](r07_lineage.json), [verifier](verify_r07.py) ตรวจชุดคู่ครบทั้งสาม เมื่อตัดคู่ B→C จะ hold_unknown; เมื่อเพิ่มคู่ซ้ำถือ hold_duplicate. Threshold เป็น desk fixture ไม่ใช่การรับรอง anonymity; all-large เป็น review_only ไม่ใช่ release. Independent reviewer/rights/consent ยังไม่มีจริง. 
+[OHCHR UNGP Principle31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38), [World Bank DIME Research Ethics](https://dimewiki.worldbank.org/Research_Ethics), [UN SDG16](https://sdgs.un.org/goals/goal16) อ้างลิงก์และสังเคราะห์ ไม่แจกจ่ายข้อมูลบุคคล. ต่อ R08 lineage provenance and scope review. No actual funding, release, human study or peace causality.

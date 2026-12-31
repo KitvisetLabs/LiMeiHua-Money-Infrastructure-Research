@@ -1,0 +1,68 @@
+{
+  "task": "LMH-PEACE-R07",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R06",
+  "parent_commit": "799a0efc06790c84aaecec50158a74b8b9c09355",
+  "parent_fixture_blob": "a1cf58f565d5ff85a956819eae252594e2815d8d",
+  "status": "fictional lineage threat model only",
+  "actual_participants": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_rights_review": null,
+  "empirical_peace_effect": null,
+  "threshold": 10,
+  "releases": [
+    {
+      "id": "toy-a",
+      "total": 40
+    },
+    {
+      "id": "toy-b",
+      "total": 52
+    },
+    {
+      "id": "toy-c",
+      "total": 55
+    }
+  ],
+  "pair_relations": [
+    {
+      "from": "toy-a",
+      "to": "toy-b",
+      "added": 12,
+      "removed": 0,
+      "expected": "review_only"
+    },
+    {
+      "from": "toy-b",
+      "to": "toy-c",
+      "added": 3,
+      "removed": 0,
+      "expected": "held_small_difference"
+    },
+    {
+      "from": "toy-a",
+      "to": "toy-c",
+      "added": 15,
+      "removed": 0,
+      "expected": "review_only"
+    }
+  ],
+  "unknown_relations": [
+    {
+      "from": "toy-a",
+      "to": "toy-b",
+      "added": 12,
+      "removed": 0
+    },
+    {
+      "from": "toy-a",
+      "to": "toy-c",
+      "added": 15,
+      "removed": 0
+    }
+  ],
+  "candidate": "toy-c",
+  "candidate_result": "held",
+  "next": "R08 check parent/peer lineage completeness and provenance of scope approval, no actual review"
+}
