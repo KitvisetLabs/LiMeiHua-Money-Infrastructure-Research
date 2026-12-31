@@ -863,3 +863,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [Original R363](research/financial-concepts/CORE_R363_WALLET_GTE_STAT_DECLARATION_FILE_META_2026-12-31.md); [PEACE-R49](research/peace-finance/R49_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2026-12-31.md); [ACCESS-R43](research/peace-finance/access/R43_EVIDENCE_DECLARATION_REVISION_2026-12-31.md) separate synthetic scopes.
 
 - [Original R364](research/financial-concepts/CORE_R364_WALLET_GTE_STAT_METADATA_DECLARATION_2026-12-31.md); [PEACE-R50](research/peace-finance/R50_RECEIPT_DECLARATION_REVISION_2026-12-31.md); [ACCESS-R44](research/peace-finance/access/R44_DECLARATION_REVISION_RECEIPT_2026-12-31.md) independent synthetic scopes.
+
+- [Original R365](research/financial-concepts/CORE_R365_WALLET_GTE_STAT_METADATA_DECLARATION_FILE_2026-12-31.md); [PEACE-R51](research/peace-finance/R51_INDEPENDENT_DECLARATION_REVISION_EVIDENCE_2026-12-31.md); [ACCESS-R45](research/peace-finance/access/R45_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2026-12-31.md) independent synthetic scopes.

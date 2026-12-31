@@ -101,3 +101,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R43](R43_EVIDENCE_DECLARATION_REVISION_2026-12-31.md) declaration revision toy only.
 
 - [ACCESS-R44](R44_DECLARATION_REVISION_RECEIPT_2026-12-31.md) revision receipt toy only.
+
+- [ACCESS-R45](R45_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2026-12-31.md) revision receipt evidence toy only.

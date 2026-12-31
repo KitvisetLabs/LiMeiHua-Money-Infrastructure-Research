@@ -1,0 +1,2 @@
+# R365 bounded named synthetic stat metadata declaration file
+Kanutsanan Pongpanna · original A. Exact named file ≤1024 bytes, no symlink, caller bytes/digest and prior canonical declaration; six missing/modified/oversize/repinned/wrong-name holds. No continuity or authority. Local source R364 7bc08f111217fe7a1711299275b312147a945615. [Code](core-r04/wallet_gte_r365_stat_meta_file.py) [test](core-r04/test_wallet_gte_r365_stat_meta_file.py). Next R366 metadata observation.

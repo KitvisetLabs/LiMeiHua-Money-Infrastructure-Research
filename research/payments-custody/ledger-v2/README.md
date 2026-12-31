@@ -749,3 +749,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R363](../../financial-concepts/CORE_R363_WALLET_GTE_STAT_DECLARATION_FILE_META_2026-12-31.md) stat declaration file metadata synthetic only.
 
 - [R364](../../financial-concepts/CORE_R364_WALLET_GTE_STAT_METADATA_DECLARATION_2026-12-31.md) canonical metadata declaration synthetic only.
+
+- [R365](../../financial-concepts/CORE_R365_WALLET_GTE_STAT_METADATA_DECLARATION_FILE_2026-12-31.md) bounded named metadata file synthetic only.
