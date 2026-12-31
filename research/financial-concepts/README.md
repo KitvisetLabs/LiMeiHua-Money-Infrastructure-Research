@@ -677,3 +677,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R318: [separate metadata declaration file metadata](CORE_R318_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_METADATA_SCOPE_2026-12-31.md); original retrieval lane.
 
 - R319: [canonical declaration-file scope](CORE_R319_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_SCOPE_2026-12-31.md); original retrieval lane.
+
+- R320: [separate bounded synthetic scope artifact](CORE_R320_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_SCOPE_ARTIFACT_2026-12-31.md); original retrieval lane.

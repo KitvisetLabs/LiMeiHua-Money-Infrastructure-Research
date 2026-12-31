@@ -1,0 +1,4 @@
+# R320 — ไฟล์ scope แยกจากคำขอสังเคราะห์
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · ชุด A retrieval lane เดิม
+
+ต่อ R319: แยกไฟล์ scope, pin และ bytes จากคำขอ ตรวจ bounded read 1024 และ canonical R319. ไฟล์หาย, bytes ผิด, re-pin mismatch, oversized ถือไว้. คืน bytes เดิมผ่าน continuity_verified=False. [โค้ด](core-r04/wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_scope_artifact.py), [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_scope_artifact.py) original Python standard library fixture; ต่อ metadata แยก. [Dhammasaṅgaṇī §§981–983](https://www.wisdomlib.org/buddhism/book/dhammasangani/d/doc4403.html) historical PD; [Agganyani 2016](https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html) citation only. No actual payments/history/authority.

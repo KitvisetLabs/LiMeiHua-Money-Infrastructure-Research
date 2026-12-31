@@ -39,3 +39,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R04 tabletop appeals and missingness](R04_TABLETOP_APPEALS_MISSINGNESS_2026-12-31.md) — fictional only.
 
 - [R05 conflicting records and aggregate privacy](R05_CONFLICTING_RECORDS_PRIVACY_AGGREGATES_2026-12-31.md) — fictional only.
+
+- [R06 scoped review receipt and differencing](R06_REVIEW_RECEIPT_DIFFERENCING_SCOPE_2026-12-31.md) — fictional only.

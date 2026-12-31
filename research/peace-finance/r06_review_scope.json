@@ -1,0 +1,65 @@
+{
+  "task": "LMH-PEACE-R06",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R05",
+  "parent_commit": "a1284108d6743faf655a706299c596016baa7310",
+  "parent_fixture_blob": "6f24649b02b2c96dbc4a8c24f4e8ab6f4ebc5553",
+  "status": "fictional tabletop, no release",
+  "actual_participants": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_rights_review": null,
+  "empirical_peace_effect": null,
+  "scope": {
+    "dataset": "fictional-appeal-v1",
+    "purpose": "desk-aggregate-review",
+    "recipient": "independent-reviewer-placeholder",
+    "role": "independent-rights-review",
+    "revision": "toy-r06",
+    "prior_release_inventory": "unknown"
+  },
+  "differencing_cases": [
+    {
+      "id": "nested-periods",
+      "old_count": 40,
+      "new_count": 43,
+      "added_group": 3,
+      "removed_group": 0,
+      "expected": "hold_difference"
+    },
+    {
+      "id": "nested-large",
+      "old_count": 40,
+      "new_count": 52,
+      "added_group": 12,
+      "removed_group": 0,
+      "expected": "review_only"
+    },
+    {
+      "id": "overlap-unknown",
+      "old_count": 40,
+      "new_count": 43,
+      "added_group": null,
+      "removed_group": null,
+      "expected": "hold_unknown"
+    },
+    {
+      "id": "swapped-people",
+      "old_count": 40,
+      "new_count": 40,
+      "added_group": 2,
+      "removed_group": 2,
+      "expected": "hold_difference"
+    },
+    {
+      "id": "inconsistent",
+      "old_count": 40,
+      "new_count": 42,
+      "added_group": 7,
+      "removed_group": 0,
+      "expected": "hold_inconsistent"
+    }
+  ],
+  "toy_threshold": 10,
+  "next": "R07 multi-release lineage and unknown intersection controls; no real data or release"
+}
