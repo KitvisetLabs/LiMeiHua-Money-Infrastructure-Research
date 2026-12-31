@@ -1,0 +1,126 @@
+{
+  "task": "LMH-PEACE-R15",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R14",
+  "parent_commit": "15b8d05c15f6c65599cd8f41646d2b3f71d510a4",
+  "parent_fixture_blob": "32763f68c8081ad676ce1a00a3455d897337f20c",
+  "status": "fictional reconciliation and notice draft",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_approval": null,
+  "empirical_peace_effect": null,
+  "expected_vector": [
+    [
+      "toy-a",
+      "rev2"
+    ],
+    [
+      "toy-b",
+      "rev3"
+    ]
+  ],
+  "cases": [
+    {
+      "id": "exact",
+      "observed": [
+        [
+          "toy-a",
+          "rev2"
+        ],
+        [
+          "toy-b",
+          "rev3"
+        ]
+      ],
+      "expected": "desk_match_only",
+      "change_notice": []
+    },
+    {
+      "id": "missing-peer",
+      "observed": [
+        [
+          "toy-a",
+          "rev2"
+        ]
+      ],
+      "expected": "held_partial",
+      "change_notice": [
+        "missing:toy-b"
+      ]
+    },
+    {
+      "id": "stale-peer",
+      "observed": [
+        [
+          "toy-a",
+          "rev2"
+        ],
+        [
+          "toy-b",
+          "rev2"
+        ]
+      ],
+      "expected": "held_changed",
+      "change_notice": [
+        "changed:toy-b"
+      ]
+    },
+    {
+      "id": "unknown-peer-revision",
+      "observed": [
+        [
+          "toy-a",
+          "rev2"
+        ],
+        [
+          "toy-b",
+          null
+        ]
+      ],
+      "expected": "held_changed",
+      "change_notice": [
+        "changed:toy-b"
+      ]
+    },
+    {
+      "id": "new-peer",
+      "observed": [
+        [
+          "toy-a",
+          "rev2"
+        ],
+        [
+          "toy-b",
+          "rev3"
+        ],
+        [
+          "toy-c",
+          "rev1"
+        ]
+      ],
+      "expected": "held_inventory",
+      "change_notice": [
+        "unexpected:toy-c"
+      ]
+    },
+    {
+      "id": "duplicate-peer",
+      "observed": [
+        [
+          "toy-a",
+          "rev2"
+        ],
+        [
+          "toy-a",
+          "rev2"
+        ]
+      ],
+      "expected": "held_inventory",
+      "change_notice": [
+        "duplicate:toy-a"
+      ]
+    }
+  ],
+  "next": "R16 compare canonical notice digest and revise desk review scope, not send actual notices"
+}

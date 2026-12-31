@@ -1,0 +1,5 @@
+# LMH-PEACE-ACCESS-R09 — เปรียบเทียบช่วงความไม่แน่นอนเมื่อ scope และ denominator ตรงกัน
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · A access lane แยก R15/R329.
+
+ต่อ ACCESS-R08. เปรียบเทียบ interval เฉพาะเมื่อ N, required all-in scope และ assumptions เดียวกันครบ; หาก high unknown, denominator ต่าง, fee scope ต่าง หรือสมมติฐานต่าง ให้ hold. 7 fictional cases: A[3,4] B[5,6] แยกชัดจึง toy_a_lower_only ในขอบเขตสมมตินั้น; overlap [3,5]/[4,6] และ touch [3,4]/[4,6] ยัง hold ไม่ประกาศว่าต่ำกว่าเด็ดขาด. Unbounded/denominator mismatch/fee mismatch/assumption mismatch held. ไม่จัดอันดับ provider จริงหรือสรุปราคาปัจจุบัน. Rights-held1 จาก R08 ไม่เปลี่ยนเพราะราคา; no rights bypass.
+[JSON](r09_interval_comparisons.json), [verifier](verify_r09.py). [FSB cross-border G20 targets](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/), [World Bank RPW methodology](https://remittanceprices.worldbank.org/methodology) comparability/fee scope/snapshot; link and original synthesis; no data copied. ต่อ ACCESS-R10 wider bounds and group mix. No actual money, access, authority, peace claim.

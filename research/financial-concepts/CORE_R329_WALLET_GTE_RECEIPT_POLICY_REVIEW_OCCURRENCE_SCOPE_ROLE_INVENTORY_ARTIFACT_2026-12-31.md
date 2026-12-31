@@ -1,0 +1,3 @@
+# R329 — separate seven-role inventory artifact
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A retrieval
+ต่อ R328: independent bounded fixture file อ่านสูงสุด2049 เพื่อเพดาน2048; pin/bytes และ canonical roles ต้องตรง. Missing/altered/re-pinned/oversized held; restore bytes ผ่านโดย continuity_verified=False. [โค้ด](core-r04/wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_artifact.py), [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_artifact.py) original stdlib fixture. [Dhammasaṅgaṇī §§981–983](https://www.wisdomlib.org/buddhism/book/dhammasangani/d/doc4403.html) historical PD; [Agganyani 2016](https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html) citation only. No real funds/history/authority.

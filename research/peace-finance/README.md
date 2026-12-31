@@ -73,3 +73,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R14 pre/post request vector](R14_PRE_POST_REQUEST_VECTOR_2026-12-31.md) — fictional only.
 
 - [ACCESS-R08 unbounded fee sensitivity](access/R08_UNBOUNDED_COST_COMPARABLE_DENOMINATOR_2026-12-31.md) — independent access lane.
+
+- [R15 partial vector change notice](R15_PARTIAL_VECTOR_CHANGE_NOTICE_2026-12-31.md) — fictional only.
+
+- [ACCESS-R09 comparable intervals](access/R09_COMPARABLE_SCOPE_INTERVAL_UNCERTAINTY_2026-12-31.md) — independent access lane.

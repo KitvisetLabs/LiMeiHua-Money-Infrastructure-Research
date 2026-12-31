@@ -29,3 +29,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R07 hypothetical cost intervals](R07_HYPOTHETICAL_UNKNOWN_COST_INTERVALS_2026-12-31.md) — actual fee bounds unknown.
 
 - [ACCESS-R08 unbounded cost and comparable denominator](R08_UNBOUNDED_COST_COMPARABLE_DENOMINATOR_2026-12-31.md) — fictional only.
+
+- [ACCESS-R09 interval comparability](R09_COMPARABLE_SCOPE_INTERVAL_UNCERTAINTY_2026-12-31.md) — synthetic only.

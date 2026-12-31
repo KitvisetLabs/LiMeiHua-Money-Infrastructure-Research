@@ -1,0 +1,153 @@
+import unittest
+from tempfile import TemporaryDirectory
+from pathlib import Path
+from hashlib import sha256
+from wallet_gte_public_serialization import encode
+from wallet_gte_trace_coverage import SCOPE
+from wallet_gte_trace_receiver_context import PURPOSE,VERSION
+from wallet_gte_sample_artifact_validity import VALIDITY_SCOPE
+from wallet_gte_neutral_sample_labels import VALID
+from wallet_gte_review_mode_pin import mode_pin
+from wallet_gte_durable_mode_generation import declaration
+from wallet_gte_continuity_unavailable import CURRENT
+from wallet_gte_current_evidence_class import render_evidence
+from wallet_gte_current_receipt import receipt_bytes
+from wallet_gte_receipt_manifest_observation import observation_pin,observe
+from wallet_gte_receipt_observed_set import record,REQUESTS
+from wallet_gte_receipt_report_bytes import check_reports
+from wallet_gte_receipt_report_schema_policy import policy
+from wallet_gte_receipt_policy_report_envelope import envelope
+from wallet_gte_receipt_policy_review_set import review_set
+from wallet_gte_receipt_policy_review_metadata import snapshot
+from wallet_gte_receipt_policy_review_sample_declaration import declaration as sample_declaration
+from wallet_gte_receipt_policy_review_sample_pair import sample_pair
+from wallet_gte_receipt_policy_review_sample_declaration import check_declaration
+from wallet_gte_receipt_policy_review_sample_output import output_set
+from wallet_gte_receipt_policy_review_output_occurrence import occurrence
+from wallet_gte_receipt_policy_review_occurrence_set import check_occurrence_set,occurrence_set
+from wallet_gte_receipt_policy_review_occurrence_artifact import check_artifact
+from wallet_gte_receipt_policy_review_occurrence_file_metadata import check_metadata,sample_metadata
+from wallet_gte_receipt_policy_review_occurrence_metadata_declaration import check_metadata_declaration,metadata_declaration
+from wallet_gte_receipt_policy_review_occurrence_metadata_read_receipt import check_read_receipt,read_receipt
+from wallet_gte_receipt_policy_review_occurrence_read_receipt_artifact import check_read_receipt_artifact
+from wallet_gte_receipt_policy_review_occurrence_read_receipt_metadata import check_receipt_metadata,receipt_metadata
+from wallet_gte_receipt_policy_review_occurrence_read_receipt_metadata_declaration import check_receipt_metadata_declaration,receipt_metadata_declaration
+from wallet_gte_receipt_policy_review_occurrence_read_receipt_declaration_pair import check_declaration_pair,declaration_pair as receipt_declaration_pair
+from wallet_gte_receipt_policy_review_occurrence_declaration_pair_artifact import check_declaration_pair_artifact
+from wallet_gte_receipt_policy_review_occurrence_declaration_pair_metadata import check_pair_metadata,pair_metadata
+from wallet_gte_receipt_policy_review_occurrence_declaration_pair_metadata_declaration import check_pair_metadata_declaration,pair_metadata_declaration
+from wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_artifact import check_metadata_declaration_artifact
+from wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_metadata import check_declaration_file_metadata,declaration_file_metadata
+from wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_scope import check_file_scope,file_scope
+from wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_scope_artifact import check_scope_artifact
+from wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_scope_metadata import check_scope_metadata,scope_metadata
+from wallet_gte_receipt_policy_review_occurrence_scope_role_manifest import check_role_manifest,role_manifest
+from wallet_gte_receipt_policy_review_occurrence_scope_role_manifest_artifact import check_role_manifest_artifact
+from wallet_gte_receipt_policy_review_occurrence_scope_role_manifest_metadata import check_manifest_metadata,manifest_metadata
+from wallet_gte_receipt_policy_review_occurrence_scope_role_manifest_metadata_scope import check_manifest_scope,manifest_scope
+from wallet_gte_receipt_policy_review_occurrence_scope_role_manifest_metadata_scope_artifact import check_manifest_scope_artifact
+from wallet_gte_receipt_policy_review_occurrence_scope_role_manifest_metadata_scope_file_metadata import check_manifest_scope_metadata,manifest_scope_metadata
+from wallet_gte_receipt_policy_review_occurrence_scope_role_inventory import check_inventory,inventory_bytes
+from wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_artifact import check_inventory_artifact
+import os
+import json
+from test_wallet_gte_sample_artifact_validity import scope
+class GteReceiptPolicyReviewOccurrenceScopeRoleInventoryArtifactTests(unittest.TestCase):
+    def test_seven_role_inventory_independent_byte_artifact(self):
+        good=encode({"observation":"sequential-local-match","simultaneous_state":None,"authority":False})
+        raws=[good,good]; rows,d,r,v=scope(raws)
+        with TemporaryDirectory() as root:
+            path=Path(root)/"fixture"
+            def args(gen,loc):
+                dec=declaration(gen,mode_pin(VALID,r,v));path.write_bytes(dec)
+                a=(path,gen,sha256(dec).hexdigest(),raws,rows,SCOPE,2,d,PURPOSE,VERSION,r,VALIDITY_SCOPE,v,VALID,VALID,CURRENT,CURRENT,loc)
+                pin=sha256(receipt_bytes(render_evidence(*a),gen,a[2],d,loc)).hexdigest()
+                raw=encode({"generation":gen,"locale":loc,"receipt_digest":pin})
+                return (*a,pin,raw),sha256(raw).hexdigest()
+            a,ad=args(2,"en");b,bd=args(1,"th")
+            manifest=encode({"fixture-a":ad,"fixture-b":bd}); fixed=sha256(manifest).hexdigest()
+            records=[]; raw_reports=[]
+            for i,k in enumerate(REQUESTS,1):
+                a,_=args(2,"en") if k=="fixture-a" else args(1,"th")
+                result=observe(*a,k,k,manifest,fixed,i,observation_pin(fixed,k,i))
+                records.append(record(fixed,k,i,result))
+                raw_reports.append(encode(result))
+            raw=encode(records); pin=sha256(raw).hexdigest()
+            policy_raw=encode(policy()); policy_pin=sha256(policy_raw).hexdigest()
+            ea=envelope("fixture-review-a",policy_pin,pin,fixed); eb=envelope("fixture-review-b",policy_pin,pin,fixed)
+            pa=sha256(ea).hexdigest();pb=sha256(eb).hexdigest()
+            pins=[pa,pb]; reviews=review_set(pins); rp=sha256(reviews).hexdigest()
+            fa=Path(root)/"review-a";fb=Path(root)/"review-b"
+            fa.write_bytes(ea);fb.write_bytes(eb)
+            initial=[snapshot(fa.stat()),snapshot(fb.stat())]
+            d1=sample_declaration(1,initial,rp);d2=sample_declaration(2,initial,rp)
+            p1=sha256(d1).hexdigest();p2=sha256(d2).hexdigest()
+            ds=[d1,d2];ps=[p1,p2];pair=sample_pair(ps,rp);pp=sha256(pair).hexdigest()
+            base=(records,raw,pin,fixed,raw_reports,policy_raw,policy_pin,[fa,fb],pins,reviews,rp)
+            o1=check_declaration(*base,initial,1,1,d1,p1);o2=check_declaration(*base,initial,2,2,d2,p2)
+            b1,b2=encode(o1),encode(o2)
+            self.assertEqual(b1,b2)
+            output=output_set(ps,pp,sha256(b1).hexdigest()); op=sha256(output).hexdigest()
+            c1=occurrence(1,p1,pp,op,b1);c2=occurrence(2,p2,pp,op,b2)
+            q1=sha256(c1).hexdigest();q2=sha256(c2).hexdigest()
+            cps=[q1,q2]; cset=occurrence_set(cps,pp,op); cs=sha256(cset).hexdigest()
+            artifact=Path(root)/"occurrence-set.fixture"
+            artifact.write_bytes(cset)
+            m=sample_metadata(artifact)
+            rawdecl=metadata_declaration(m,cs,"fixture-occurrence-set")
+            dp=sha256(rawdecl).hexdigest()
+            args=(*base,[initial,initial],ds,ps,pair,pp,output,op,[b1,b2],[c1,c2],cps,cset,cs)
+            current=check_metadata_declaration(artifact,m,cs,rawdecl,dp,*args)
+            self.assertTrue(current["synthetic_metadata_declaration_match"])
+            rd=sha256(encode(current)).hexdigest()
+            receipt=read_receipt(dp,cs,rd)
+            receipt_pin=sha256(receipt).hexdigest()
+            receipt_path=Path(root)/"read-receipt.fixture"
+            receipt_path.write_bytes(receipt)
+            rm=receipt_metadata(receipt_path)
+            self.assertNotEqual(rm[2],m[2])
+            receipt_decl=receipt_metadata_declaration(rm,receipt_pin,dp,"fixture-read-receipt")
+            rdp=sha256(receipt_decl).hexdigest()
+            rawpair=receipt_declaration_pair(dp,rdp); pairpin=sha256(rawpair).hexdigest()
+            pair_path=Path(root)/"declaration-pair.fixture"
+            pair_path.write_bytes(rawpair)
+            pm=pair_metadata(pair_path)
+            pd=pair_metadata_declaration(pm,pairpin,"fixture-declaration-pair"); pdp=sha256(pd).hexdigest()
+            decl_path=Path(root)/"pair-metadata-declaration.fixture"
+            decl_path.write_bytes(pd)
+            dm=declaration_file_metadata(decl_path)
+            fs=file_scope(dm,pdp,"fixture-pair-metadata-declaration"); fp=sha256(fs).hexdigest()
+            scope_path=Path(root)/"pair-declaration-file-scope.fixture"
+            scope_path.write_bytes(fs)
+            sm=scope_metadata(scope_path)
+            roles=[m,rm,pm,dm,sm]
+            rawroles=role_manifest(roles); rolespin=sha256(rawroles).hexdigest()
+            manifest_path=Path(root)/"five-role-manifest.fixture"
+            manifest_path.write_bytes(rawroles)
+            mm=manifest_metadata(manifest_path)
+            ms=manifest_scope(mm,rolespin,"fixture-five-role-manifest"); mp=sha256(ms).hexdigest()
+            ms_path=Path(root)/"manifest-metadata-scope.fixture"
+            ms_path.write_bytes(ms)
+            msm=manifest_scope_metadata(ms_path)
+            seven=[*roles,mm,msm]
+            inv=inventory_bytes(seven); ip=sha256(inv).hexdigest()
+            path=Path(root)/"seven-role-inventory.fixture"
+            def run(raw=inv,pin=ip,filepin=ip):
+                return check_inventory_artifact(path,filepin,seven,raw,pin,ms_path,mp,manifest_path,mm,rolespin,ms,mp,roles,rawroles,rolespin,scope_path,fp,decl_path,dm,pdp,fs,fp,pair_path,pm,pairpin,pd,pdp,receipt_path,rm,receipt_pin,dp,receipt_decl,rdp,rawpair,pairpin,artifact,m,cs,rawdecl,dp,receipt,receipt_pin,*args)
+            self.assertFalse(run()["declared_observed_set_match"])
+            path.write_bytes(inv)
+            first=run()
+            self.assertTrue(first["synthetic_inventory_artifact_match"])
+            self.assertFalse(first["continuity_verified"])
+            bad=inv+b" ";bp=sha256(bad).hexdigest()
+            self.assertFalse(run(bad,bp)["declared_observed_set_match"])
+            path.write_bytes(bad)
+            self.assertFalse(run()["declared_observed_set_match"])
+            self.assertFalse(run(bad,bp,bp)["declared_observed_set_match"])
+            large=b"x"*2049;lp=sha256(large).hexdigest()
+            path.write_bytes(large)
+            self.assertFalse(run(large,lp,lp)["declared_observed_set_match"])
+            path.unlink()
+            self.assertFalse(run()["declared_observed_set_match"])
+            path.write_bytes(inv)
+            self.assertEqual(run(),first)

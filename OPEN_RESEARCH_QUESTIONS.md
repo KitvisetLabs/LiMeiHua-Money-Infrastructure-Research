@@ -91,3 +91,7 @@ Use the [Financial Concepts Research Hub](research/financial-concepts/README.md)
 - LMH-PEACE-R14: [pre/post request vector](research/peace-finance/R14_PRE_POST_REQUEST_VECTOR_2026-12-31.md) — independent A lineage lane.
 
 - LMH-PEACE-ACCESS-R08: [unbounded cost / denominator](research/peace-finance/access/R08_UNBOUNDED_COST_COMPARABLE_DENOMINATOR_2026-12-31.md); separate A access scope.
+
+- LMH-PEACE-R15: [partial vector / change notice](research/peace-finance/R15_PARTIAL_VECTOR_CHANGE_NOTICE_2026-12-31.md) — separate A lineage.
+
+- LMH-PEACE-ACCESS-R09: [comparable interval uncertainty](research/peace-finance/access/R09_COMPARABLE_SCOPE_INTERVAL_UNCERTAINTY_2026-12-31.md); separate A access scope.

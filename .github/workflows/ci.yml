@@ -69,3 +69,7 @@ jobs:
         run: python3 research/peace-finance/verify_r14.py
       - name: Verify LMH PEACE ACCESS R08 unbounded cost
         run: python3 research/peace-finance/access/verify_r08.py
+      - name: Verify LMH PEACE R15 partial vector notice
+        run: python3 research/peace-finance/verify_r15.py
+      - name: Verify LMH PEACE ACCESS R09 comparable intervals
+        run: python3 research/peace-finance/access/verify_r09.py

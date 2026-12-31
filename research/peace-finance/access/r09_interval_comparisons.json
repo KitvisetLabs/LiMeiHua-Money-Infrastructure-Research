@@ -1,0 +1,143 @@
+{
+  "task": "LMH-PEACE-ACCESS-R09",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R08",
+  "parent_commit": "15b8d05c15f6c65599cd8f41646d2b3f71d510a4",
+  "parent_fixture_blob": "8c175b73e85d213d7d273991a3b44fc2e350b766",
+  "status": "fictional interval comparison; no real provider ranking",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "cases": [
+    {
+      "id": "strictly-separated",
+      "a": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 3,
+        "high": 4,
+        "assumption": "bounded-toy"
+      },
+      "b": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 5,
+        "high": 6,
+        "assumption": "bounded-toy"
+      },
+      "expected": "toy_a_lower_only"
+    },
+    {
+      "id": "overlap",
+      "a": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 3,
+        "high": 5,
+        "assumption": "bounded-toy"
+      },
+      "b": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 4,
+        "high": 6,
+        "assumption": "bounded-toy"
+      },
+      "expected": "held_overlap"
+    },
+    {
+      "id": "touch",
+      "a": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 3,
+        "high": 4,
+        "assumption": "bounded-toy"
+      },
+      "b": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 4,
+        "high": 6,
+        "assumption": "bounded-toy"
+      },
+      "expected": "held_overlap"
+    },
+    {
+      "id": "unbounded",
+      "a": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 3,
+        "high": null,
+        "assumption": "bounded-toy"
+      },
+      "b": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 4,
+        "high": 6,
+        "assumption": "bounded-toy"
+      },
+      "expected": "held_unknown"
+    },
+    {
+      "id": "denominator-diff",
+      "a": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 3,
+        "high": 4,
+        "assumption": "bounded-toy"
+      },
+      "b": {
+        "n": 2,
+        "scope": "required-all-in",
+        "low": 5,
+        "high": 6,
+        "assumption": "bounded-toy"
+      },
+      "expected": "held_scope"
+    },
+    {
+      "id": "fee-diff",
+      "a": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 3,
+        "high": 4,
+        "assumption": "bounded-toy"
+      },
+      "b": {
+        "n": 8,
+        "scope": "sender-only",
+        "low": 5,
+        "high": 6,
+        "assumption": "bounded-toy"
+      },
+      "expected": "held_scope"
+    },
+    {
+      "id": "assumption-diff",
+      "a": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 3,
+        "high": 4,
+        "assumption": "bounded-toy"
+      },
+      "b": {
+        "n": 8,
+        "scope": "required-all-in",
+        "low": 5,
+        "high": 6,
+        "assumption": "different-bound"
+      },
+      "expected": "held_scope"
+    }
+  ],
+  "rights_held": 1,
+  "next": "ACCESS-R10 robustness to widening intervals and denominator group mix; rights unchanged"
+}
