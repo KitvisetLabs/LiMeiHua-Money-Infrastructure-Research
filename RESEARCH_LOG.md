@@ -703,3 +703,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-31 CORE R285: [current evidence class scope](research/financial-concepts/CORE_R285_WALLET_GTE_CURRENT_EVIDENCE_CLASS_SCOPE_2026-12-31.md), synthetic local only; continuity unavailable.
 
 - 2026-12-31 CORE R286: [current receipt scope](research/financial-concepts/CORE_R286_WALLET_GTE_CURRENT_RECEIPT_SCOPE_2026-12-31.md), synthetic only; no authenticated continuity.
+
+- 2026-12-31 CORE R287: [current receipt lifecycle scope](research/financial-concepts/CORE_R287_WALLET_GTE_CURRENT_RECEIPT_LIFECYCLE_SCOPE_2026-12-31.md), synthetic only; restoration is not continuity.
