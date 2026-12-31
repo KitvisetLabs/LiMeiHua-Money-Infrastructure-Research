@@ -1,0 +1,5 @@
+# LMH-PEACE-R08 — ความครบถ้วนของ peer lineage และขอบเขตการตรวจ
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A peace-finance lineage lane; แยก ACCESS-R02/R322
+ต่อ [R07](R07_MULTI_RELEASE_LINEAGE_2026-12-31.md). ตรึง inventory สมมติ candidate C ต้องตรวจ peers A,B ทั้งคู่ ไม่ให้ผู้ส่งตัดคู่เสี่ยงออก. กรณีครบแต่ B held_small_difference → held_peer; missing / duplicate / substituted peer → held_inventory; purpose release หรือ reviewer role operator → held_scope. ทั้งสอง peer review_only ก็เป็น desk_review_only ไม่ใช่อนุมัติ release. 7 กรณี fictional, หก held; role เป็น placeholder ไม่ใช่คนจริง/ลายเซ็น. 
+[JSON](r08_scope.json), [verifier](verify_r08.py) ตรวจ set exact และ status ตามลำดับ. ไม่อ้าง lineage ในโลกจริงหรือความเป็นส่วนตัวที่พิสูจน์แล้ว; ไม่มีผลสันติภาพหรือเงินจริง. [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38), [World Bank DIME Research Ethics](https://dimewiki.worldbank.org/Research_Ethics), [UN SDG16](https://sdgs.un.org/goals/goal16): link and original synthesis, no data redistribution.
+ต่อ R09 purpose/role pins แยก release request ออกจาก desk evidence.

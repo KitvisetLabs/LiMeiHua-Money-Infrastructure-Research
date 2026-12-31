@@ -45,3 +45,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R07 multi-release lineage](R07_MULTI_RELEASE_LINEAGE_2026-12-31.md) — fictional only.
 
 - [Independent ACCESS-R01 recipient usability and cost](access/README.md) — additional sublane, does not replace R07.
+
+- [R08 peer lineage completeness](R08_LINEAGE_PEER_COMPLETENESS_SCOPE_2026-12-31.md) — fictional only.
+
+- [ACCESS-R02 required cashout / missingness](access/R02_CASHOUT_MISSING_DENOMINATORS_2026-12-31.md) — independent access sublane.

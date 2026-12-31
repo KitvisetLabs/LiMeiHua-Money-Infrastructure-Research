@@ -15,3 +15,5 @@ Kanutsanan Pongpanna · 31 ธันวาคม 2026 · ชุด A สาย�
 
 All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-required 2.5 =4; B 2+1+0 =3. ไม่คิด FX สองครั้ง; ถ้ารายงานค่ารวม conversion แล้วให้แยกนิยามก่อนรวม. Optional cash withdrawal แยกออกจาก required cost; ถ้าผู้รับจำเป็นต้องถอนเพื่อใช้จริง ให้สร้างสถานการณ์ required cash-out ใหม่พร้อมเงื่อนไขและไม่แทนค่าที่หายเป็น 0. Optional fees ไม่ทราบในทั้งสอง จึงไม่สรุปราคาการถอน. 
 สิทธิและ access/appeal/privacy/voluntary gates จาก PEACE ไม่ถูกชดเชยด้วยค่าธรรมเนียมหรือความเร็ว. ไม่มีการเลือกผู้รับตามความเชื่อหรือการบังคับ token. [JSON](r01_access.json), [verifier](verify_r01.py) คำนวณซ้ำ. ต่อ ACCESS-R02 unknown required fees and missing usability denominators, คง R07 เดิมทำต่ออิสระ. No real funds, people, authority or peace causality.
+
+- [ACCESS-R02 cashout and missing denominator](R02_CASHOUT_MISSING_DENOMINATORS_2026-12-31.md) — synthetic sensitivity only.

@@ -663,3 +663,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R320: [separate bounded synthetic scope artifact](../../financial-concepts/CORE_R320_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_SCOPE_ARTIFACT_2026-12-31.md); original retrieval lane.
 
 - R321: [separate scope artifact metadata](../../financial-concepts/CORE_R321_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_PAIR_METADATA_DECLARATION_FILE_SCOPE_METADATA_2026-12-31.md); original retrieval lane.
+
+- R322: [five-role synthetic metadata manifest](../../financial-concepts/CORE_R322_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_MANIFEST_2026-12-31.md); original retrieval lane.

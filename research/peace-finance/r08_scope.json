@@ -1,0 +1,121 @@
+{
+  "task": "LMH-PEACE-R08",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R07",
+  "parent_commit": "d7d0472c7176d7e1613c9b1d149860c8eb4cac6f",
+  "parent_fixture_blob": "3b9a789e75286b107b9b8a96902003c37e0a148e",
+  "status": "fictional review inventory",
+  "actual_participants": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_rights_review": null,
+  "empirical_peace_effect": null,
+  "inventory": {
+    "candidate": "toy-c",
+    "expected_peers": [
+      "toy-a",
+      "toy-b"
+    ],
+    "expected_purpose": "desk-review",
+    "expected_reviewer_role": "independent-review-placeholder"
+  },
+  "cases": [
+    {
+      "id": "complete",
+      "peers": [
+        "toy-a",
+        "toy-b"
+      ],
+      "purpose": "desk-review",
+      "reviewer_role": "independent-review-placeholder",
+      "evidence": [
+        "review_only",
+        "held_small_difference"
+      ],
+      "expected": "held_peer"
+    },
+    {
+      "id": "missing",
+      "peers": [
+        "toy-a"
+      ],
+      "purpose": "desk-review",
+      "reviewer_role": "independent-review-placeholder",
+      "evidence": [
+        "review_only"
+      ],
+      "expected": "held_inventory"
+    },
+    {
+      "id": "duplicate",
+      "peers": [
+        "toy-a",
+        "toy-a"
+      ],
+      "purpose": "desk-review",
+      "reviewer_role": "independent-review-placeholder",
+      "evidence": [
+        "review_only",
+        "review_only"
+      ],
+      "expected": "held_inventory"
+    },
+    {
+      "id": "substitute",
+      "peers": [
+        "toy-a",
+        "toy-x"
+      ],
+      "purpose": "desk-review",
+      "reviewer_role": "independent-review-placeholder",
+      "evidence": [
+        "review_only",
+        "review_only"
+      ],
+      "expected": "held_inventory"
+    },
+    {
+      "id": "wrong-purpose",
+      "peers": [
+        "toy-a",
+        "toy-b"
+      ],
+      "purpose": "release",
+      "reviewer_role": "independent-review-placeholder",
+      "evidence": [
+        "review_only",
+        "review_only"
+      ],
+      "expected": "held_scope"
+    },
+    {
+      "id": "wrong-role",
+      "peers": [
+        "toy-a",
+        "toy-b"
+      ],
+      "purpose": "desk-review",
+      "reviewer_role": "operator",
+      "evidence": [
+        "review_only",
+        "review_only"
+      ],
+      "expected": "held_scope"
+    },
+    {
+      "id": "all-review",
+      "peers": [
+        "toy-a",
+        "toy-b"
+      ],
+      "purpose": "desk-review",
+      "reviewer_role": "independent-review-placeholder",
+      "evidence": [
+        "review_only",
+        "review_only"
+      ],
+      "expected": "desk_review_only"
+    }
+  ],
+  "next": "R09 distinguish release-request and evidence-candidate role/purpose pins; no release approval"
+}

@@ -41,3 +41,7 @@ jobs:
         run: python3 research/peace-finance/verify_r07.py
       - name: Verify LMH PEACE ACCESS R01 recipient usability arithmetic
         run: python3 research/peace-finance/access/verify_r01.py
+      - name: Verify LMH PEACE R08 peer lineage scope
+        run: python3 research/peace-finance/verify_r08.py
+      - name: Verify LMH PEACE ACCESS R02 cashout and missingness
+        run: python3 research/peace-finance/access/verify_r02.py

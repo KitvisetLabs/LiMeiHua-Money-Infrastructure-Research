@@ -63,3 +63,7 @@ Use the [Financial Concepts Research Hub](research/financial-concepts/README.md)
 - LMH-PEACE-R07: [multi-release lineage](research/peace-finance/R07_MULTI_RELEASE_LINEAGE_2026-12-31.md) — separate A sublane, no actual release.
 
 - LMH-PEACE-ACCESS-R01: [recipient availability and required cost](research/peace-finance/access/README.md); distinct A peace sublane; R07 and R321 unchanged.
+
+- LMH-PEACE-R08: [peer completeness scope](research/peace-finance/R08_LINEAGE_PEER_COMPLETENESS_SCOPE_2026-12-31.md) — separate A lineage sublane.
+
+- LMH-PEACE-ACCESS-R02: [cashout and missing denominators](research/peace-finance/access/R02_CASHOUT_MISSING_DENOMINATORS_2026-12-31.md); original A access lane, R08/R322 unaffected.

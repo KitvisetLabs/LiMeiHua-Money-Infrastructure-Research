@@ -1,0 +1,156 @@
+{
+  "task": "LMH-PEACE-ACCESS-R02",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R01",
+  "parent_commit": "d7d0472c7176d7e1613c9b1d149860c8eb4cac6f",
+  "parent_fixture_blob": "a44effd548a09c2b647af14ac21f59799fb57971",
+  "status": "invented sensitivity, no actual users",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_peace_effect": null,
+  "deadline": "same fictional deadline",
+  "group_sizes": [
+    50,
+    50
+  ],
+  "scenarios": [
+    {
+      "id": "A",
+      "usable": [
+        45,
+        25
+      ],
+      "known_unusable": [
+        2,
+        15
+      ],
+      "unknown": [
+        3,
+        10
+      ],
+      "base_required": 4,
+      "optional_cashout": null
+    },
+    {
+      "id": "B",
+      "usable": [
+        43,
+        41
+      ],
+      "known_unusable": [
+        5,
+        5
+      ],
+      "unknown": [
+        2,
+        4
+      ],
+      "base_required": 3,
+      "optional_cashout": 1
+    }
+  ],
+  "expected_bounds": [
+    {
+      "id": "A",
+      "overall": [
+        70,
+        83
+      ],
+      "groups": [
+        [
+          90,
+          96
+        ],
+        [
+          50,
+          70
+        ]
+      ]
+    },
+    {
+      "id": "B",
+      "overall": [
+        84,
+        90
+      ],
+      "groups": [
+        [
+          86,
+          90
+        ],
+        [
+          82,
+          90
+        ]
+      ]
+    }
+  ],
+  "cashout_cases": [
+    {
+      "id": "voluntary-wallet-use",
+      "required": false,
+      "base": [
+        4,
+        3
+      ],
+      "cashout": [
+        null,
+        1
+      ],
+      "expected": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "cash-required-fee-unknown",
+      "required": true,
+      "base": [
+        4,
+        3
+      ],
+      "cashout": [
+        null,
+        1
+      ],
+      "expected": [
+        null,
+        4
+      ]
+    },
+    {
+      "id": "cash-required-fee-complete",
+      "required": true,
+      "base": [
+        4,
+        3
+      ],
+      "cashout": [
+        1,
+        2
+      ],
+      "expected": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "cash-need-unknown",
+      "required": null,
+      "base": [
+        4,
+        3
+      ],
+      "cashout": [
+        1,
+        2
+      ],
+      "expected": [
+        null,
+        null
+      ]
+    }
+  ],
+  "next": "ACCESS-R03 deadline and required cashout operational definitions with hold on unavailable/unknown status; independent of lineage"
+}
