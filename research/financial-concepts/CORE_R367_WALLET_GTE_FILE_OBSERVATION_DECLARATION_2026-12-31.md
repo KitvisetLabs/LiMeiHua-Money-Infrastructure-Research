@@ -1,0 +1,2 @@
+# R367 canonical synthetic file observation declaration
+Kanutsanan Pongpanna · original A. Exact canonical tuple and file digest, role, ≤1024; five stale/mutated/re-pinned controls. Local source R366 2da95586afa780e92e8e45d750f0d91b5543ba4d, no actual continuity/authority. [Code](core-r04/wallet_gte_r367_file_obs_decl.py) [test](core-r04/test_wallet_gte_r367_file_obs_decl.py). Next R368 named bounded declaration artifact.
