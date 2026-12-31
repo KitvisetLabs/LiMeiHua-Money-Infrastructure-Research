@@ -31,3 +31,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [World Bank Global Findex 2025](https://www.worldbank.org/en/publication/globalfindex) กรอบข้อมูล survey ด้านการเข้าถึงบริการเงิน/ดิจิทัล.
 - [United Nations SDG16](https://sdgs.un.org/goals/goal16) ตัวชี้วัดสิทธิ/ความยุติธรรม; [metadata16.3.3](https://unstats.un.org/sdgs/metadata/files/Metadata-16-03-03.pdf) นิยามตัวชี้วัด.
 แหล่งข้างต้นอ้างลิงก์และสังเคราะห์เอง ไม่มีการคัดลอกตัวฉบับหรือ microdata; ไม่กล่าวว่าเป็น open source license ทั้งหมด. Original synthetic data under repository terms; external sources retain respective rights. No live finance or empirical peace efficacy.
+
+- [R02 adverse gates and weighting](R02_ADVERSE_WEIGHT_GATES_2026-12-31.md) — pre-registered synthetic constraints and next task R03.

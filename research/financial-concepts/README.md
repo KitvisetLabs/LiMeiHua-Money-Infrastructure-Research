@@ -669,3 +669,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R314: [separate synthetic declaration-pair artifact](CORE_R314_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_DECLARATION_PAIR_ARTIFACT_SCOPE_2026-12-31.md); original stream; no trusted history.
 
 - R315: [separate synthetic declaration pair metadata](CORE_R315_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_DECLARATION_PAIR_METADATA_SCOPE_2026-12-31.md); original retrieval lane, no trusted history.
+
+- R316: [canonical pair metadata declaration](CORE_R316_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_DECLARATION_PAIR_METADATA_DECLARATION_SCOPE_2026-12-31.md); original retrieval lane, no trusted history.

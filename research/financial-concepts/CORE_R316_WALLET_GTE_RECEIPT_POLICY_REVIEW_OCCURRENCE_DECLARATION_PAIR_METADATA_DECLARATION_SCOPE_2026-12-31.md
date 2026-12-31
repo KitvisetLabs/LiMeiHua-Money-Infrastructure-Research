@@ -1,0 +1,4 @@
+# R316 — canonical declaration ของ metadata ไฟล์คู่
+
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · ชุด A original retrieval lane
+ต่อ R315: จับคู่ metadata 4 ช่อง, pair digest และ fixture label ใน canonical bytes แยก pin. ผิด fixture/digest/trailing byte หรือสลับ metadata ของ receipt แม้ re-pin ไม่ผ่าน. ผ่านเป็น synthetic match เท่านั้น continuity_verified=False. [โค้ด](core-r04/wallet_gte_receipt_policy_review_occurrence_declaration_pair_metadata_declaration.py), [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_declaration_pair_metadata_declaration.py) original Python standard-library fixture; ต่อ independent byte artifact. [Dhammasaṅgaṇī §§981–983](https://www.wisdomlib.org/buddhism/book/dhammasangani/d/doc4403.html) historical public domain; [Agganyani 2016](https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html) citation only. No actual payment, finance or authority.

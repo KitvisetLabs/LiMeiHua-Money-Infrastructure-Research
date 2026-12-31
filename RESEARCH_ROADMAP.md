@@ -63,3 +63,5 @@ This roadmap is subordinate to [MASTER_COMPLETION_PLAN.md](MASTER_COMPLETION_PLA
 Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_2026-12-29.md) and its next task LMH-CORE-R02: requirement→code→test matrix for original nine deliverables. Keep P0 ledger/security correctness and P1 controlled Lightning payment on their existing gate order. In parallel research synthetic UBI eligibility/unique claims, multilingual usability, and portable interoperable components; do not deploy or infer successful distribution from a simulation.
 
 - LMH-PEACE-R01: [global peace-supportive finance research sublane](research/peace-finance/README.md); separate original A task and roadmap, synthetic scenario comparison only; no peace causality or funds.
+
+- LMH-PEACE-R02: [adverse gates and weighted sensitivity](research/peace-finance/R02_ADVERSE_WEIGHT_GATES_2026-12-31.md) — separate A sublane, synthetic evidence only.

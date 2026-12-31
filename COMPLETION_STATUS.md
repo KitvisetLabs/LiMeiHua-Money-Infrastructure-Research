@@ -711,3 +711,7 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R315: [separate synthetic declaration pair metadata](research/financial-concepts/CORE_R315_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_DECLARATION_PAIR_METADATA_SCOPE_2026-12-31.md); original retrieval lane, no trusted history.
 
 - LMH-PEACE-R01: [global peace-supportive finance research sublane](research/peace-finance/README.md); separate original A task and roadmap, synthetic scenario comparison only; no peace causality or funds.
+
+- R316: [canonical pair metadata declaration](research/financial-concepts/CORE_R316_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_DECLARATION_PAIR_METADATA_DECLARATION_SCOPE_2026-12-31.md); original retrieval lane, no trusted history.
+
+- LMH-PEACE-R02: [adverse gates and weighted sensitivity](research/peace-finance/R02_ADVERSE_WEIGHT_GATES_2026-12-31.md) — separate A sublane, synthetic evidence only.

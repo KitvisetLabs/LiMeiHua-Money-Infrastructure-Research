@@ -49,3 +49,5 @@ Anyone may propose additional questions through issues or pull requests. Record 
 Use the [Financial Concepts Research Hub](research/financial-concepts/README.md) for the full structured question bank, grouped across money and ledger, payment systems, Bitcoin/Taproot Assets/Lightning, custody and identity, exchange/bridge/swaps, open economy and service marketplaces, multi-asset trading, AI automation, governance, and jurisdictional research.
 
 - LMH-PEACE-R01: [global peace-supportive finance research sublane](research/peace-finance/README.md); separate original A task and roadmap, synthetic scenario comparison only; no peace causality or funds.
+
+- LMH-PEACE-R02: [adverse gates and weighted sensitivity](research/peace-finance/R02_ADVERSE_WEIGHT_GATES_2026-12-31.md) — separate A sublane, synthetic evidence only.

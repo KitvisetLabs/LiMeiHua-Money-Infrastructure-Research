@@ -1,0 +1,163 @@
+{
+  "task": "LMH-PEACE-R02",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R01",
+  "parent_commit": "c277ab7d6b27a7a18889eb220c0ca7cac7a4fbcf",
+  "source_hypotheses_blob": "e3eee07a8b318a4acbe9449cfd37029a712737e3",
+  "status": "desk preregistered fixture plan and arithmetic, not human experiment",
+  "group1_weights_pct": [
+    20,
+    50,
+    80
+  ],
+  "gate_rule": "all seven exact true; false/null/other held; never actual clearance",
+  "cases": [
+    {
+      "id": "reference",
+      "access": true,
+      "appeal": true,
+      "privacy": true,
+      "voluntary": true,
+      "fx_disclosure": true,
+      "liquidity": true,
+      "consent": true,
+      "expected": "synthetic_pass"
+    },
+    {
+      "id": "outage-no-fallback",
+      "access": false,
+      "appeal": true,
+      "privacy": true,
+      "voluntary": true,
+      "fx_disclosure": true,
+      "liquidity": true,
+      "consent": true,
+      "expected": "held"
+    },
+    {
+      "id": "wrong-denial-no-appeal",
+      "access": true,
+      "appeal": false,
+      "privacy": true,
+      "voluntary": true,
+      "fx_disclosure": true,
+      "liquidity": true,
+      "consent": true,
+      "expected": "held"
+    },
+    {
+      "id": "leaked-identifier",
+      "access": true,
+      "appeal": true,
+      "privacy": false,
+      "voluntary": true,
+      "fx_disclosure": true,
+      "liquidity": true,
+      "consent": true,
+      "expected": "held"
+    },
+    {
+      "id": "mandatory-token",
+      "access": true,
+      "appeal": true,
+      "privacy": true,
+      "voluntary": false,
+      "fx_disclosure": true,
+      "liquidity": true,
+      "consent": true,
+      "expected": "held"
+    },
+    {
+      "id": "hidden-fx-spread",
+      "access": true,
+      "appeal": true,
+      "privacy": true,
+      "voluntary": true,
+      "fx_disclosure": false,
+      "liquidity": true,
+      "consent": true,
+      "expected": "held"
+    },
+    {
+      "id": "liquidity-outage",
+      "access": true,
+      "appeal": true,
+      "privacy": true,
+      "voluntary": true,
+      "fx_disclosure": true,
+      "liquidity": false,
+      "consent": true,
+      "expected": "held"
+    },
+    {
+      "id": "missing-research-consent",
+      "access": true,
+      "appeal": true,
+      "privacy": true,
+      "voluntary": true,
+      "fx_disclosure": true,
+      "liquidity": true,
+      "consent": null,
+      "expected": "held"
+    }
+  ],
+  "weighted": [
+    {
+      "id": "A",
+      "success_pct": [
+        66,
+        75,
+        84
+      ],
+      "fee_pct": [
+        5.4,
+        4.5,
+        3.6
+      ],
+      "appeal_resolution_pct": [
+        32,
+        50,
+        68
+      ]
+    },
+    {
+      "id": "B",
+      "success_pct": [
+        80,
+        86,
+        92
+      ],
+      "fee_pct": [
+        3.6,
+        3,
+        2.4
+      ],
+      "appeal_resolution_pct": [
+        40,
+        55,
+        70
+      ]
+    },
+    {
+      "id": "C",
+      "success_pct": [
+        89.2,
+        91,
+        92.8
+      ],
+      "fee_pct": [
+        2.9,
+        2.75,
+        2.6
+      ],
+      "appeal_resolution_pct": [
+        80,
+        80,
+        80
+      ]
+    }
+  ],
+  "actual_finance": null,
+  "peace_causality": null,
+  "production_readiness": null
+}
