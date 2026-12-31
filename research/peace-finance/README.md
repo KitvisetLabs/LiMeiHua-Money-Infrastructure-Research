@@ -37,3 +37,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R03 consent and independent rights review](R03_CONSENT_RIGHTS_REVIEW_PROTOCOL_2026-12-31.md) — draft only, no actual approval.
 
 - [R04 tabletop appeals and missingness](R04_TABLETOP_APPEALS_MISSINGNESS_2026-12-31.md) — fictional only.
+
+- [R05 conflicting records and aggregate privacy](R05_CONFLICTING_RECORDS_PRIVACY_AGGREGATES_2026-12-31.md) — fictional only.

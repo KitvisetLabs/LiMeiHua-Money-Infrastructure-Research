@@ -1,0 +1,4 @@
+# R319 — canonical scope ของ metadata declaration file
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · ชุด A retrieval lane เดิม
+
+ต่อ R318: จับคู่ metadata 4 ช่อง, file digest และ fixture role ใน canonical scope และ pin แยก. Wrong fixture/digest/trailing bytes/สลับ metadata ของ pair ไม่ผ่านแม้ re-pin. ไม่รับรองความต่อเนื่องหรือแหล่งอิสระ. [โค้ด](core-r04/wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_scope.py), [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_pair_metadata_declaration_file_scope.py) original Python stdlib fixture; ต่อ separate scope file if substantive. [Dhammasaṅgaṇī §§981–983](https://www.wisdomlib.org/buddhism/book/dhammasangani/d/doc4403.html) historical PD; [Agganyani 2016](https://dhammatalks.net/suttacentral/sc2016/sc/en/patthana1.1.html) citation only. No actual payments, history or authority.

@@ -69,3 +69,5 @@ Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_
 - LMH-PEACE-R03: [draft consent / independent rights review](research/peace-finance/R03_CONSENT_RIGHTS_REVIEW_PROTOCOL_2026-12-31.md) — separate A sublane, no actual human study.
 
 - LMH-PEACE-R04: [tabletop appeals and missingness](research/peace-finance/R04_TABLETOP_APPEALS_MISSINGNESS_2026-12-31.md) — separate original A sublane.
+
+- LMH-PEACE-R05: [conflicting records and aggregate privacy](research/peace-finance/R05_CONFLICTING_RECORDS_PRIVACY_AGGREGATES_2026-12-31.md) — separate A sublane.

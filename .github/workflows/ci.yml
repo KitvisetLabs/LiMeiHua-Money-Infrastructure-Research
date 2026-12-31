@@ -33,3 +33,5 @@ jobs:
         run: python3 research/peace-finance/verify_r03.py
       - name: Verify LMH PEACE R04 synthetic appeals and missingness
         run: python3 research/peace-finance/verify_r04.py
+      - name: Verify LMH PEACE R05 conflicting records and privacy
+        run: python3 research/peace-finance/verify_r05.py

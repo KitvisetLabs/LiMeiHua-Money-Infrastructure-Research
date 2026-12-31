@@ -1,0 +1,141 @@
+{
+  "task": "LMH-PEACE-R05",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R04",
+  "parent_commit": "8073a1db1a1114b51094c234bed75f3c8adfffab",
+  "parent_fixture_blob": "8566acbddedb0fd523a42b6b984856ceef270b06",
+  "status": "fictional desk fixture only",
+  "actual_participants": 0,
+  "actual_finance": null,
+  "actual_appeals": null,
+  "empirical_peace_effect": null,
+  "synthetic_records": [
+    {
+      "id": "toy-a",
+      "report": [
+        "resolved",
+        "resolved"
+      ],
+      "independent": true,
+      "eligible": true,
+      "expected": "resolved"
+    },
+    {
+      "id": "toy-b",
+      "report": [
+        "resolved",
+        "unresolved"
+      ],
+      "independent": true,
+      "eligible": true,
+      "expected": "unknown_conflict"
+    },
+    {
+      "id": "toy-c",
+      "report": [
+        "pending",
+        null
+      ],
+      "independent": true,
+      "eligible": true,
+      "expected": "unknown_conflict"
+    },
+    {
+      "id": "toy-d",
+      "report": [
+        "resolved",
+        "resolved"
+      ],
+      "independent": false,
+      "eligible": true,
+      "expected": "unknown_conflict"
+    },
+    {
+      "id": "toy-e",
+      "report": [
+        "pending",
+        "pending"
+      ],
+      "independent": true,
+      "eligible": true,
+      "expected": "pending"
+    },
+    {
+      "id": "toy-f",
+      "report": [
+        "unresolved",
+        "unresolved"
+      ],
+      "independent": true,
+      "eligible": true,
+      "expected": "unresolved"
+    }
+  ],
+  "aggregate": {
+    "eligible": 6,
+    "resolved": 1,
+    "unresolved": 1,
+    "pending": 1,
+    "unknown_conflict": 3,
+    "lower_fraction": "1/6",
+    "upper_fraction": "5/6"
+  },
+  "privacy_cases": [
+    {
+      "id": "small-primary",
+      "cells": [
+        8,
+        20
+      ],
+      "total": 28,
+      "k": 10,
+      "companion_previously_released": false,
+      "expected": "hold_total_and_cells"
+    },
+    {
+      "id": "small-complement",
+      "cells": [
+        12,
+        9
+      ],
+      "total": 21,
+      "k": 10,
+      "companion_previously_released": true,
+      "expected": "hold_linked_total_and_cells"
+    },
+    {
+      "id": "all-large",
+      "cells": [
+        12,
+        15
+      ],
+      "total": 27,
+      "k": 10,
+      "companion_previously_released": false,
+      "expected": "review_only"
+    },
+    {
+      "id": "inconsistent-total",
+      "cells": [
+        12,
+        15
+      ],
+      "total": 26,
+      "k": 10,
+      "companion_previously_released": false,
+      "expected": "hold_inconsistent"
+    },
+    {
+      "id": "linked-release-unresolved",
+      "cells": [
+        15,
+        25
+      ],
+      "total": 40,
+      "k": 10,
+      "companion_previously_released": true,
+      "expected": "hold_linked_total_and_cells"
+    }
+  ],
+  "next": "R06 independent review receipt, record-resolution scope and differencing threat model; no actual release or participants"
+}
