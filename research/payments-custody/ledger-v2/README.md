@@ -617,3 +617,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-31 CORE R297: [ตรวจไฟล์ทบทวนชุดทดสอบ](../../financial-concepts/CORE_R297_WALLET_GTE_RECEIPT_POLICY_REVIEW_ARTIFACT_SCOPE_2026-12-31.md), synthetic only; ไม่ยืนยันประวัติ.
 
 - 2026-12-31 CORE R298: [ตัวระบุไฟล์ชุดทดสอบ](../../financial-concepts/CORE_R298_WALLET_GTE_RECEIPT_POLICY_REVIEW_FILE_IDENTITY_SCOPE_2026-12-31.md), synthetic only; ไม่ยืนยันประวัติ.
+
+- 2026-12-31 CORE R299: [metadata ไฟล์ชุดทดสอบ](../../financial-concepts/CORE_R299_WALLET_GTE_RECEIPT_POLICY_REVIEW_METADATA_SCOPE_2026-12-31.md), synthetic only; ไม่ยืนยันประวัติ.
