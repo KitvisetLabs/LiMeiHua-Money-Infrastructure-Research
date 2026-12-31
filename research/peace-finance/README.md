@@ -111,3 +111,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R29](R29_REVIEW_SCOPE_RESERVE_UNCERTAINTY_2026-12-31.md) bounded reserve uncertainty desk only.
 
 - [PEACE-R30](R30_RESERVE_CEILING_INDEPENDENT_EVIDENCE_2026-12-31.md) reserve ceilings and evidence desk only.
+
+- [PEACE-R31](R31_RECONCILED_RESERVE_EVIDENCE_LOCAL_REVIEW_2026-12-31.md) reconciled reserve with local review desk only.

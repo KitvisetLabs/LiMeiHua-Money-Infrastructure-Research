@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R25",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "431edfc3ef78b546be5c432f753466ba623f7712",
+  "parent_fixture_blob": "6e270669e4873f40f9f332e750f404bd28042659",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R26 independent role provenance and missing evidence"
+}

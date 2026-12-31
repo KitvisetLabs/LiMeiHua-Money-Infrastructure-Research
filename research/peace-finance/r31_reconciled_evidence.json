@@ -1,0 +1,31 @@
+{
+  "task": "LMH-PEACE-R31",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "431edfc3ef78b546be5c432f753466ba623f7712",
+  "parent_fixture_blob": "1f696bf7b01e545f5dc5e4d98257a75b35420688",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "desk_bounds": [
+    6,
+    8
+  ],
+  "second_bounds": [
+    [
+      7,
+      9
+    ],
+    [
+      0,
+      5
+    ],
+    [
+      6,
+      8
+    ]
+  ],
+  "next": "R32 separate local review request category and reserve range"
+}

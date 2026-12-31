@@ -1,0 +1,3 @@
+# CORE R345 — metadata declaration artifact snapshot
+Kanutsanan Pongpanna · original A · 2026-12-31 UTC / 2027-01-01 ICT
+R344 synthetic file now separately observed metadata before/after current read. Four changed fields, boolean, wrong role and missing file held. No actual authority, funds, people, continuity or model operation. Prior 431edfc3ef78b546be5c432f753466ba623f7712; [Python pathlib](https://docs.python.org/3/library/pathlib.html#pathlib.Path.stat), original fixture. Next scoped metadata declaration. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata.py).
