@@ -1,0 +1,3 @@
+# CORE R341 — bounded metadata declaration file
+Kanutsanan Pongpanna · original A · 31 ธันวาคม 2026
+R340 canonical current synthetic artifact metadata declaration now separately named local bounded file. Missing, caller/file changes, jointly re-pinned noncanonical bytes, oversized/wrong filename held. Exact local scope only, not actual financial action, authority, people, model execution or durable continuity. Prior 1ff089bb080c041b33549073f3f676f479f09803; [Python pathlib](https://docs.python.org/3/library/pathlib.html), original code. Next metadata observation. [test](core-r04/test_wallet_gte_receipt_policy_review_occurrence_scope_role_inventory_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact_metadata_declaration_artifact.py).

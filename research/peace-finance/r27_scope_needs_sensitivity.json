@@ -1,0 +1,35 @@
+{
+  "task": "LMH-PEACE-R27",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "1ff089bb080c041b33549073f3f676f479f09803",
+  "parent_fixture_blob": "79201b0513d1679b8e2485d4cae778abdd5fd7da",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "needs_scenarios": [
+    [
+      30,
+      40,
+      50
+    ],
+    [
+      40,
+      40,
+      40
+    ],
+    [
+      20,
+      60,
+      40
+    ],
+    [
+      40,
+      20,
+      60
+    ]
+  ],
+  "next": "R28 review scope and reserve activation criteria, desk only"
+}

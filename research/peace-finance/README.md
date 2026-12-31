@@ -103,3 +103,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R25](R25_CONFLICT_LABEL_SET_INDEPENDENT_SCOPE_2026-12-31.md) scoped label set + UN PBF/IDA conceptual architecture direction.
 
 - [PEACE-R26](R26_LABEL_SCOPE_AND_CATEGORY_NEEDS_2026-12-31.md) declared scope and category-specific civilian needs desk only.
+
+- [PEACE-R27](R27_SCOPE_DECLARATION_AND_NEEDS_SENSITIVITY_2026-12-31.md) separate scope declaration and category needs sensitivity desk only.

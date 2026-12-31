@@ -117,3 +117,7 @@ jobs:
         run: python3 research/peace-finance/verify_r26.py
       - name: Verify LMH PEACE ACCESS R20 asymmetric exclusions
         run: python3 research/peace-finance/access/verify_r20.py
+      - name: Verify LMH PEACE R27 scoped needs sensitivity
+        run: python3 research/peace-finance/verify_r27.py
+      - name: Verify LMH PEACE ACCESS R21 exclusion relation
+        run: python3 research/peace-finance/access/verify_r21.py
