@@ -169,3 +169,7 @@ jobs:
         run: python3 research/peace-finance/verify_r39.py
       - name: Verify LMH PEACE ACCESS R33 candidate snapshot
         run: python3 research/peace-finance/access/verify_r33.py
+      - name: Verify LMH PEACE R40 request receipt
+        run: python3 research/peace-finance/verify_r40.py
+      - name: Verify LMH PEACE ACCESS R34 version scope
+        run: python3 research/peace-finance/access/verify_r34.py

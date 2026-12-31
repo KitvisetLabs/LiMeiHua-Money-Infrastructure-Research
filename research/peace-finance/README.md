@@ -129,3 +129,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R38](R38_CONFLICT_FRESHNESS_DECLARATION_2026-12-31.md) freshness declaration desk only.
 
 - [PEACE-R39](R39_CURRENT_CONFLICT_DECLARATION_ROLE_STALE_2026-12-31.md) current conflict declaration desk only.
+
+- [PEACE-R40](R40_CURRENT_CONFLICT_REQUEST_RECEIPT_SCOPE_2026-12-31.md) conflict request receipt scope desk only.

@@ -1,0 +1,74 @@
+from pathlib import Path
+from fractions import Fraction as F
+import json,hashlib
+h=Path(__file__).parent
+p=json.loads((h/"r34_snapshot_version.json").read_text(encoding="utf-8"))
+r=(h/"r33_candidate_snapshot.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(r)).encode()+b"\0"+r).hexdigest()==p["parent_fixture_blob"]
+prior=json.loads(r)
+assert prior["rights_held"]==p["rights_held"]==1
+assert p["actual_people"]==0 and p["actual_finance"] is p["actual_access"] is p["actual_mean"] is p["empirical_peace_effect"] is None
+def entry(role,values,revision):
+    return {"role":role,"values":values,"revision":revision,"source":p["parent_fixture_blob"],"scope":"toy-target-10/common-exclusion-count"}
+a=entry("fictional-evidence-a",[0,1],2);b=entry("fictional-evidence-b",[1,2],3)
+def correlate(a,b):
+    if not a or not b:return "held_missing"
+    if [a["role"],b["role"]]!=["fictional-evidence-a","fictional-evidence-b"] or any(v["source"]!=p["parent_fixture_blob"] or v["scope"]!="toy-target-10/common-exclusion-count" for v in (a,b)):return "held_scope"
+    if any(type(v["revision"]) is not int for v in (a,b)) or [a["revision"],b["revision"]]!=[2,3]:return "held_stale"
+    if any(not v["values"] or any(type(c) is not int or not 0<=c<=2 for c in v["values"]) for v in (a,b)):return "held_invalid"
+    cs=set(a["values"])&set(b["values"])
+    if not cs:return "held_conflict"
+    return F(min(3+c for c in cs),10),F(max(min(6,5+c) for c in cs),10)
+def enc(record):return json.dumps(record,sort_keys=True,separators=(",",":")).encode()
+def pin(record):return hashlib.sha256(enc(record)).hexdigest()
+expected_a,expected_b=pin(a),pin(b)
+def checked(a,b,pa,pb):
+    if not a or not b:return "held_missing"
+    if pin(a)!=pa or pin(b)!=pb or pa!=expected_a or pb!=expected_b:return "held_digest"
+    return correlate(a,b)
+def reference(role,revision,digest):
+    return {"scope":"fictional-expected-role-revision","role":role,"revision":revision,"digest":digest,"source":p["parent_fixture_blob"]}
+ra=reference(a["role"],2,expected_a);rb=reference(b["role"],3,expected_b)
+rpa,rpb=pin(ra),pin(rb)
+def scoped(a,b,ra,rb,pa,pb):
+    if not ra or not rb:return "held_missing"
+    if ra!=reference("fictional-evidence-a",2,expected_a) or rb!=reference("fictional-evidence-b",3,expected_b) or pin(ra)!=pa or pin(rb)!=pb or pa!=rpa or pb!=rpb:return "held_reference"
+    if type(ra["revision"]) is not int or type(rb["revision"]) is not int:return "held_reference"
+    return checked(a,b,ra["digest"],rb["digest"])
+def declaration(ra_pin,rb_pin,source,revision):
+    return {"scope":"fictional-independent-expected-revision-declaration","role":"fictional-declaration-desk","references":[ra_pin,rb_pin],"source":source,"revision":revision}
+expected=declaration(rpa,rpb,p["parent_fixture_blob"],1);ed=pin(expected)
+def declared(a,b,ra,rb,pa,pb,decl,dp):
+    if decl is None:return "held_missing"
+    if decl!=expected or type(decl["revision"]) is not int or dp!=ed or pin(decl)!=dp:return "held_declaration"
+    return scoped(a,b,ra,rb,pa,pb)
+def candidate_record(role,decl_digest,candidate_digests):
+    return {"scope":"fictional-candidate-evidence-link","role":role,"decl_digest":decl_digest,"candidate_digests":candidate_digests,"source":p["parent_fixture_blob"]}
+link=candidate_record("fictional-candidate-evidence-desk",ed,[expected_a,expected_b]);ld=pin(link)
+def verify_link(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=link or pin(record)!=digest or digest!=ld:return "held_link"
+    return declared(a,b,ra,rb,rpa,rpb,expected,ed)
+def revision_crosscheck(a,b,revision_a,revision_b):
+    if type(revision_a) is not int or type(revision_b) is not int or not a or not b:return "held_revision"
+    if [revision_a,revision_b]!=[2,3] or [a["revision"],b["revision"]]!=[revision_a,revision_b]:return "held_revision"
+    return verify_link(a,b,link,ld)
+def snapshot_declaration(revisions,digests,source):
+    return {"scope":"fictional-candidate-snapshot-revision","role":"fictional-snapshot-declaration-desk","revisions":revisions,"digests":digests,"source":source}
+snap=snapshot_declaration([2,3],[expected_a,expected_b],p["parent_fixture_blob"]);sd=pin(snap)
+def check_snapshot(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=snap or digest!=sd or pin(record)!=digest or any(type(n) is not int for n in record["revisions"]):return "held_snapshot"
+    return revision_crosscheck(a,b,*record["revisions"])
+def versioned_snapshot(version,digest):
+    return {"scope":"fictional-versioned-candidate-snapshot","role":"fictional-snapshot-version-desk","version":1 if version==1 else version,"snapshot_digest":digest,"source":p["parent_fixture_blob"]}
+sv=versioned_snapshot(1,sd);svp=pin(sv)
+def check_versioned(a,b,versioned,digest,snap_ref,snap_pin):
+    if versioned is None:return "held_missing"
+    if type(versioned["version"]) is not int or versioned!=sv or digest!=svp or pin(versioned)!=digest:return "held_version"
+    return check_snapshot(a,b,snap_ref,snap_pin)
+assert check_versioned(a,b,sv,svp,snap,sd)==(F(4,10),F(6,10))
+for k,val in (("version",0),("version",2),("version",True),("snapshot_digest","wrong"),("source","wrong"),("role","requester")):
+    bad=dict(sv);bad[k]=val;assert check_versioned(a,b,bad,pin(bad),snap,sd)=="held_version"
+assert check_versioned(a,b,None,svp,snap,sd)=="held_missing"
+bad=dict(snap);bad["revisions"]=[2,2];assert check_versioned(a,b,sv,svp,bad,pin(bad))=="held_snapshot"
+print("ACCESS R34: versioned snapshot current reference, eight stale/mismatch holds.")
