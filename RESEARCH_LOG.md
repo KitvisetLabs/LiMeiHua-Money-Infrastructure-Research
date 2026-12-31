@@ -737,3 +737,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - 2026-12-31 CORE R302: [digest ผลตัวอย่าง](research/financial-concepts/CORE_R302_WALLET_GTE_RECEIPT_POLICY_REVIEW_SAMPLE_OUTPUT_SCOPE_2026-12-31.md), synthetic only; ไม่ยืนยันประวัติ.
 
 - 2026-12-31 CORE R303: [ไบต์ผลตัวอย่าง](research/financial-concepts/CORE_R303_WALLET_GTE_RECEIPT_POLICY_REVIEW_SAMPLE_OUTPUT_BYTES_SCOPE_2026-12-31.md), synthetic only; ความเหมือนไม่ยืนยันแหล่งกำเนิด.
+
+- 2026-12-31 CORE R304: [ตำแหน่งผลตัวอย่าง](research/financial-concepts/CORE_R304_WALLET_GTE_RECEIPT_POLICY_REVIEW_OUTPUT_OCCURRENCE_SCOPE_2026-12-31.md), synthetic only; ความเหมือนไม่ยืนยันแหล่งกำเนิด.
