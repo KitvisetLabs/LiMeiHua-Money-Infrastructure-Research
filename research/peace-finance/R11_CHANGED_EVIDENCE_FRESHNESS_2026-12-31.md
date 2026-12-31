@@ -1,0 +1,5 @@
+# LMH-PEACE-R11 — หลักฐานเปลี่ยนแม้ review ยังคงสด
+Kanutsanan Pongpanna · 31 ธันวาคม 2026 · original A lineage แยก R325/ACCESS-R05.
+
+ต่อ R10: receipt เวลาแต่งขึ้น observed95/now100/max20 ยัง fresh แต่ถ้าข้อมูลที่ตรวจ v1 เปลี่ยนเป็น v2 ต้อง hold_changed_evidence แม้ผล peer ดูดีขึ้น. จับ digest canonical evidence รวม candidate/peer inventory/status/revision. Review v2 สมมติตรงและสดให้เพียง desk_fresh_only; v2 ตรงแต่79 stale; inventory unknown ถือไว้; เวลา unknown และ missing review ถือไว้. 6 cases 5 held. ถ้า re-pin bytes ที่ไม่ได้รับการตรวจจริงไม่ทำให้ independent review เกิดขึ้น. ไม่มี reviewer จริง ไม่มี trusted time หรืออนุมัติเผยแพร่. 
+[JSON](r11_changed_evidence.json), [verifier](verify_r11.py). [OHCHR UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38), [World Bank research ethics](https://dimewiki.worldbank.org/Research_Ethics), [UN SDG16](https://sdgs.un.org/goals/goal16) link and original synthesis. ต่อ R12 peer revision vectors. No actual participants, finance, approval or peace effect.

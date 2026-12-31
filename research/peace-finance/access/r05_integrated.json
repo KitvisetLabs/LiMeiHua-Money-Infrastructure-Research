@@ -1,0 +1,224 @@
+{
+  "task": "LMH-PEACE-ACCESS-R05",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-ACCESS-R04",
+  "parent_commit": "c10a7f83ea986445f707b243b819ad27a42124f6",
+  "parent_fixture_blob": "13b3df9f199dd0f9e3b3d1313c6bf847faf8df14",
+  "status": "fictional integration fixture",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "empirical_peace_effect": null,
+  "deadline": 60,
+  "cases": [
+    {
+      "id": "wallet",
+      "cashout_required": false,
+      "base_fee": 3,
+      "cash_fee": null,
+      "rights": true,
+      "stages": [
+        [
+          "wallet",
+          "init",
+          0
+        ],
+        [
+          "wallet",
+          "credit",
+          15
+        ],
+        [
+          "wallet",
+          "wallet-use",
+          30
+        ]
+      ],
+      "expected": "usable_toy",
+      "required_cost": 3
+    },
+    {
+      "id": "cash",
+      "cashout_required": true,
+      "base_fee": 3,
+      "cash_fee": 1,
+      "rights": true,
+      "stages": [
+        [
+          "cash",
+          "init",
+          0
+        ],
+        [
+          "cash",
+          "credit",
+          15
+        ],
+        [
+          "cash",
+          "cashout",
+          60
+        ]
+      ],
+      "expected": "usable_toy",
+      "required_cost": 4
+    },
+    {
+      "id": "late",
+      "cashout_required": true,
+      "base_fee": 3,
+      "cash_fee": 1,
+      "rights": true,
+      "stages": [
+        [
+          "late",
+          "init",
+          0
+        ],
+        [
+          "late",
+          "credit",
+          15
+        ],
+        [
+          "late",
+          "cashout",
+          61
+        ]
+      ],
+      "expected": "late_toy",
+      "required_cost": 4
+    },
+    {
+      "id": "unknown-fee",
+      "cashout_required": true,
+      "base_fee": 3,
+      "cash_fee": null,
+      "rights": true,
+      "stages": [
+        [
+          "unknown-fee",
+          "init",
+          0
+        ],
+        [
+          "unknown-fee",
+          "credit",
+          15
+        ],
+        [
+          "unknown-fee",
+          "cashout",
+          50
+        ]
+      ],
+      "expected": "held_fee",
+      "required_cost": null
+    },
+    {
+      "id": "wrong-endpoint",
+      "cashout_required": true,
+      "base_fee": 3,
+      "cash_fee": 1,
+      "rights": true,
+      "stages": [
+        [
+          "wrong-endpoint",
+          "init",
+          0
+        ],
+        [
+          "wrong-endpoint",
+          "credit",
+          15
+        ],
+        [
+          "wrong-endpoint",
+          "wallet-use",
+          30
+        ]
+      ],
+      "expected": "held_scope",
+      "required_cost": 4
+    },
+    {
+      "id": "rights-fail",
+      "cashout_required": false,
+      "base_fee": 3,
+      "cash_fee": null,
+      "rights": false,
+      "stages": [
+        [
+          "rights-fail",
+          "init",
+          0
+        ],
+        [
+          "rights-fail",
+          "credit",
+          15
+        ],
+        [
+          "rights-fail",
+          "wallet-use",
+          30
+        ]
+      ],
+      "expected": "held_rights",
+      "required_cost": 3
+    },
+    {
+      "id": "missing-need",
+      "cashout_required": null,
+      "base_fee": 3,
+      "cash_fee": 1,
+      "rights": true,
+      "stages": [
+        [
+          "missing-need",
+          "init",
+          0
+        ],
+        [
+          "missing-need",
+          "credit",
+          15
+        ],
+        [
+          "missing-need",
+          "cashout",
+          50
+        ]
+      ],
+      "expected": "held_need",
+      "required_cost": null
+    },
+    {
+      "id": "wrong-id",
+      "cashout_required": true,
+      "base_fee": 3,
+      "cash_fee": 1,
+      "rights": true,
+      "stages": [
+        [
+          "wrong-id",
+          "init",
+          0
+        ],
+        [
+          "wrong-id",
+          "credit",
+          15
+        ],
+        [
+          "other",
+          "cashout",
+          50
+        ]
+      ],
+      "expected": "held_scope",
+      "required_cost": 4
+    }
+  ],
+  "next": "ACCESS-R06 aggregate bounds with cost-known/unknown and rights-held separately"
+}

@@ -1,0 +1,93 @@
+{
+  "task": "LMH-PEACE-R11",
+  "owner": "Kanutsanan Pongpanna",
+  "parent": "LMH-PEACE-R10",
+  "parent_commit": "c10a7f83ea986445f707b243b819ad27a42124f6",
+  "parent_fixture_blob": "260ef2920a92c1b1498387c528113b6849c4b1e0",
+  "status": "fictional evidence revision only",
+  "actual_participants": 0,
+  "actual_finance": null,
+  "actual_release": null,
+  "actual_approval": null,
+  "empirical_peace_effect": null,
+  "evidence_v1": {
+    "candidate": "toy-c",
+    "inventory": [
+      "a",
+      "b"
+    ],
+    "peer_status": [
+      "review_only",
+      "held"
+    ],
+    "revision": "toy-v1"
+  },
+  "evidence_v2": {
+    "candidate": "toy-c",
+    "inventory": [
+      "a",
+      "b"
+    ],
+    "peer_status": [
+      "review_only",
+      "review_only"
+    ],
+    "revision": "toy-v2"
+  },
+  "clock": {
+    "kind": "fictional-counter",
+    "now": 100,
+    "max_age": 20
+  },
+  "cases": [
+    {
+      "id": "fresh-old-review",
+      "observed": 95,
+      "reviewed": "v1",
+      "current": "v2",
+      "inventory_known": true,
+      "expected": "held_changed_evidence"
+    },
+    {
+      "id": "fresh-matching",
+      "observed": 95,
+      "reviewed": "v2",
+      "current": "v2",
+      "inventory_known": true,
+      "expected": "desk_fresh_only"
+    },
+    {
+      "id": "stale-matching",
+      "observed": 79,
+      "reviewed": "v2",
+      "current": "v2",
+      "inventory_known": true,
+      "expected": "held_stale"
+    },
+    {
+      "id": "unknown-inventory",
+      "observed": 95,
+      "reviewed": "v2",
+      "current": "v2",
+      "inventory_known": null,
+      "expected": "held_inventory"
+    },
+    {
+      "id": "unknown-time",
+      "observed": null,
+      "reviewed": "v2",
+      "current": "v2",
+      "inventory_known": true,
+      "expected": "held_unknown"
+    },
+    {
+      "id": "missing-review",
+      "observed": 95,
+      "reviewed": null,
+      "current": "v2",
+      "inventory_known": true,
+      "expected": "held_changed_evidence"
+    }
+  ],
+  "next": "R12 independent peer evidence revision vector and stale scope check; no release"
+}

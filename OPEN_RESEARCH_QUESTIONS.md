@@ -75,3 +75,7 @@ Use the [Financial Concepts Research Hub](research/financial-concepts/README.md)
 - LMH-PEACE-R10: [review freshness](research/peace-finance/R10_REVIEW_FRESHNESS_SCOPE_2026-12-31.md) — separate A lineage sublane.
 
 - LMH-PEACE-ACCESS-R04: [stage receipt denominator](research/peace-finance/access/R04_MULTISTAGE_RECEIPT_DENOMINATOR_2026-12-31.md); original A separate access scope.
+
+- LMH-PEACE-R11: [changed evidence freshness](research/peace-finance/R11_CHANGED_EVIDENCE_FRESHNESS_2026-12-31.md) — separate A lineage sublane.
+
+- LMH-PEACE-ACCESS-R05: [integrated cashout/fee/rights](research/peace-finance/access/R05_CASHOUT_STAGE_FEE_RIGHTS_2026-12-31.md); separate A access scope.

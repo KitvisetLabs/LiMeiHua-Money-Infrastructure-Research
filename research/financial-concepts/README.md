@@ -687,3 +687,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R323: [separate five-role manifest artifact](CORE_R323_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_MANIFEST_ARTIFACT_2026-12-31.md); original retrieval lane.
 
 - R324: [separate manifest metadata](CORE_R324_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_MANIFEST_METADATA_SCOPE_2026-12-31.md); original retrieval lane.
+
+- R325: [canonical manifest metadata scope](CORE_R325_WALLET_GTE_RECEIPT_POLICY_REVIEW_OCCURRENCE_SCOPE_ROLE_MANIFEST_METADATA_SCOPE_DECLARATION_2026-12-31.md); original retrieval lane.

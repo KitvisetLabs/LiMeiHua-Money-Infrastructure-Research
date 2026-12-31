@@ -57,3 +57,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [R10 review freshness scope](R10_REVIEW_FRESHNESS_SCOPE_2026-12-31.md) — fictional only.
 
 - [ACCESS-R04 multistage receipt/denominator](access/R04_MULTISTAGE_RECEIPT_DENOMINATOR_2026-12-31.md) — independent access lane.
+
+- [R11 changed evidence freshness](R11_CHANGED_EVIDENCE_FRESHNESS_2026-12-31.md) — fictional only.
+
+- [ACCESS-R05 required cashout and rights](access/R05_CASHOUT_STAGE_FEE_RIGHTS_2026-12-31.md) — independent access lane.
