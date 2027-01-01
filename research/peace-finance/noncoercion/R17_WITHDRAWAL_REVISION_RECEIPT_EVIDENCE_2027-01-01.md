@@ -1,0 +1,2 @@
+# NONCOERCION R17 independent withdrawal revision receipt evidence
+Kanutsanan Pongpanna · additive A. Fictional independent evidence role P checks receipt O, revision5 withdrawal unchanged, minimized visibility/service/48h. Twelve adverse held. No actual person/funds/authority/notice/peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R18 declaration. [Fixture](r17_fixture.json) [verify](verify_r17.py).

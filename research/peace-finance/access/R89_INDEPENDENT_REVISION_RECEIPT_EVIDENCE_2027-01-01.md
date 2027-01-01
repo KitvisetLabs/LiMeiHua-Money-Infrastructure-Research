@@ -1,0 +1,2 @@
+# ACCESS R89 independent revision receipt evidence
+Kanutsanan Pongpanna · additive A · fictional exact evidence/receipt/revision/source, six held, conditional4/10–6/10. No actual funds/person/authority/access. Next R90 declaration. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) [WB RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r89_decl_revision_receipt_evidence.json) [verify](verify_r89.py).
