@@ -452,3 +452,9 @@ jobs:
           python research/peace-finance/verify_r97.py
           python research/peace-finance/access/verify_r91.py
           python research/peace-finance/noncoercion/verify_r19.py
+
+      - name: Verify PEACE R98 ACCESS R92 and NONCOERCION R20
+        run: |
+          python research/peace-finance/verify_r98.py
+          python research/peace-finance/access/verify_r92.py
+          python research/peace-finance/noncoercion/verify_r20.py

@@ -957,3 +957,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R410 / PEACE96 / ACCESS90 / ARCH42 / NONCOERCION18 (distinct): [CORE R410](research/financial-concepts/CORE_R410_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md) · [R96 INDEPENDENT](research/peace-finance/R96_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md) · [R90 INDEPENDENT](research/peace-finance/access/R90_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md) · [ARCH R42](research/peace-finance/ARCH_R42_RRW_TARGET_BASELINE_SCOPE_2027-01-01.md) · [R18 WITHDRAWAL](research/peace-finance/noncoercion/R18_WITHDRAWAL_REVISION_EVIDENCE_DECLARATION_2027-01-01.md). Next respective scopes, no actual authority/funds/peace.
 
 - R411 / PEACE97 / ACCESS91 / ARCH43 / NONCOERCION19: distinct metadata, revision, scope and source-grounded comparator; next separate lanes.
+
+- R412 / PEACE98 / ACCESS92 / ARCH44 / NONCOERCION20: independent capsule, receipt, eligibility comparison, no actual authority/funds/peace.
