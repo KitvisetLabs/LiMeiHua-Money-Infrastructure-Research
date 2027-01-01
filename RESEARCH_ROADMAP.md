@@ -289,3 +289,5 @@ Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_
 - R416 / PEACE102 / ACCESS96 / ARCH48 / NONCOERCION24 independent lanes, no actual authority/funds/peace.
 
 - R417 / PEACE103 / ACCESS97 / ARCH49 / NONCOERCION25 independent lanes, no actual authority/funds/peace.
+
+- R254 A: core R418, PEACE104, ACCESS98, ARCH50, NONCOERCION26 distinct source/fixture scopes; next419/105/99/51/27.
