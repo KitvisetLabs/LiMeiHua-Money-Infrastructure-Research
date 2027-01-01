@@ -259,3 +259,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - R278 A: core442, PEACE128, ACCESS122, ARCH74, NONCOERCION50; distinct next443/129/123/75/51.
 
 - R279 A: core443, PEACE129, ACCESS123, ARCH75, NONCOERCION51; distinct next444/130/124/76/52.
+
+- R280 A: core444, PEACE130, ACCESS124, ARCH76, NONCOERCION52; distinct next445/131/125/77/53.
