@@ -301,3 +301,5 @@ Use the [Financial Concepts Research Hub](research/financial-concepts/README.md)
 - R265 A: core429, PEACE115, ACCESS109, ARCH61, NONCOERCION37; distinct next430/116/110/62/38.
 
 - R266 A: core430, PEACE116, ACCESS110, ARCH62, NONCOERCION38; distinct next431/117/111/63/39.
+
+- R267 A: core431, PEACE117, ACCESS111, ARCH63, NONCOERCION39; distinct next432/118/112/64/40.
