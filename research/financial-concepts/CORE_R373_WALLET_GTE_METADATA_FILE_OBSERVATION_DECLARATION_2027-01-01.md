@@ -1,0 +1,2 @@
+# R373 canonical synthetic metadata file observation declaration
+Kanutsanan Pongpanna · original A. Exact tuple/digest role ≤1024, five wrong role/bytes/oversize/repin guards. Local R372 source edd2f8e5f8c42fb49552e4901749ff826d8d472d. No continuity or actual authority. [Code](core-r04/wallet_gte_r373_file_obs_decl.py) [Test](core-r04/test_wallet_gte_r373_file_obs_decl.py). Next R374 bounded named file.
