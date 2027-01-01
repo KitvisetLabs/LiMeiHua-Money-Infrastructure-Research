@@ -205,3 +205,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - R415 / PEACE101 / ACCESS95 / ARCH47 / NONCOERCION23 independent lanes; no actual authority/funds/peace.
 
 - R416 / PEACE102 / ACCESS96 / ARCH48 / NONCOERCION24 independent lanes, no actual authority/funds/peace.
+
+- R417 / PEACE103 / ACCESS97 / ARCH49 / NONCOERCION25 independent lanes, no actual authority/funds/peace.
