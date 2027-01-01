@@ -4,6 +4,9 @@
 
 Repository: [KitvisetLabs/LiMeiHua-Money-Infrastructure-Research](https://github.com/KitvisetLabs/LiMeiHua-Money-Infrastructure-Research)
 
+## แนวจริยธรรมข้ามงาน: บารมีและการลดมานะ
+[กรอบจริยธรรมของงานการเงินเพื่อสันติภาพ](research/peace-finance/OWNER_ETHICS_CROSSWALK_PARAMI_2027-01-01.md) เชื่อมงานคัมภีร์โลกาธิบดี แต่ไม่ใช้ความเชื่อหรือสถานะทางสังคมจัดอันดับสิทธิทางการเงิน.
+
 ## Mission
 
 **Original core mission (source-audited, 2026-12-29):** [LMH-SCOPE-R01 owner-intent and handoff](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_2026-12-29.md) restores the originating Bitcoin/Taproot Assets/Lightning token-creation, verified-human UBI distribution, nine interoperable source components, and accessible multilingual/portable interface goals. The broader financial and trading portfolio complements this core. This is owner intent, not evidence of funded or operational distribution.

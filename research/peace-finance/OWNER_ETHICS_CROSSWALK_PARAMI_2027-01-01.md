@@ -1,0 +1,8 @@
+# บารมี การลดมานะ และการออกแบบสถาบันการเงินเพื่อสันติภาพ
+Kanutsanan Pongpanna · 2027-01-01 UTC/ICT · แนวจริยธรรมข้ามงาน เพิ่มเติมใน PEACE ไม่ทดแทนสายเดิม.
+แหล่งที่เจ้าของกำหนด [Lokathibodi: บารมีผ่านการยับยั้งตน](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/dbe24054e01cb6401f6f045dad046b6b1cb440c5/PHILOSOPHY/PARAMI_RESTRAINT_MANA_NONHARM_2027-01-01.md), exact blob e976bc7488a11b84987adbf32e23511dfedb09d7. AN6.63 เจตนา, SN22.89 ลดมานะ, Dhp5 ไม่จองเวร, Dhp184 ขันติและไม่เบียดเบียน ใช้เป็นแนวคิดพัฒนาตนและการกำกับดูแลที่ไม่บังคับ ไม่ใช่หลักฐานผลทางการเงินหรือสันติภาพ.
+- ความสามารถยับยั้งการใช้อำนาจ: ไม่มีการให้สิทธิพิเศษแก่ผู้มีอำนาจ ไม่มีการตอบโต้ผู้ร้องเรียน; อิสระจากความเชื่อและสถานะสังคม.
+- ความอดทนและเมตตา: เวลาพิจารณาที่เป็นธรรม การอุทธรณ์อิสระ การเข้าถึงสิ่งจำเป็นโดยไม่ต้องยอมรับความเชื่อหรือทฤษฎี.
+- ลดมานะ: ยอมรับข้อผิดพลาดและความไม่แน่นอน; แยกผู้เสนอ ผู้ตรวจ และผู้อนุมัติในแบบจำลอง; ผลประโยชน์ทับซ้อนต้องเปิดเผย.
+- แนวคิดผลสะท้อนเจตนาตามความบริสุทธิ์และการไต่บันไดสังคมเป็นอุปมาวรรณกรรมของเจ้าของ ไม่ใช้จัดอันดับคนจริง กำหนดเครดิต/สิทธิ/วงเงิน/UBI หรือสิทธิการเข้าถึง; ไม่รับรองการลงโทษ ผลตอบแทน หรืออำนาจ.
+หลักอ้างอิงเชิงสถาบันเพิ่มเติม [UN Guiding Principles on Business and Human Rights, principle31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38), [UN PBF TOR](https://mptf.undp.org/sites/default/files/documents/2025-12/revised_tor_final_2024.pdf#page=6), [IDA FCV](https://ida.worldbank.org/en/financing/resource-management/fcv-envelope). ไม่ได้อ้างว่าสถาบันเหล่านี้รับรองอภิธรรม. หลักฐานและผลวัดทางสังคมต้องแยกจากข้อเสนอปรัชญา. No actual funding, eligibility decision, rights restriction, or causal peace evidence.
