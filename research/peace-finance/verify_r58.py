@@ -1,0 +1,437 @@
+from pathlib import Path
+import json,hashlib
+here=Path(__file__).parent
+q=json.loads((here/"r18_review_reference.json").read_text(encoding="utf-8"))
+raw=(here/"r17_notice_provenance.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==q["parent_fixture_blob"]
+p=json.loads(raw)
+assert q["actual_people"]==0 and q["actual_finance"] is q["actual_notice_sent"] is q["actual_approval"] is q["actual_release"] is q["empirical_peace_effect"] is None
+assert p["actual_people"]==0 and p["actual_finance"] is p["actual_notice_sent"] is p["actual_release"] is p["actual_approval"] is p["empirical_peace_effect"] is None
+def read(path,pin):
+    raw=path.read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==pin
+    return json.loads(raw)
+s=read(here/"r16_notice_scope.json",p["parent_fixture_blob"])
+r=read(here/"r15_partial_vector.json",p["vector_fixture_blob"])
+by_id={c["id"]:c for c in r["cases"]}
+def enc(v):return json.dumps(v,sort_keys=True,separators=(",",":")).encode()
+def pin(v):return hashlib.sha256(v).hexdigest()
+def notice(c):
+    return dict(s["scope"],case=c["id"],vector_digest=pin(enc(c["observed"])),changes=c["change_notice"],status=c["expected"],scope_blob=p["parent_fixture_blob"],vector_blob=p["vector_fixture_blob"])
+def check(c,raw,digest):
+    want=enc(notice(c));return "desk_match_only" if raw==want and digest==pin(want) else "held"
+a,b=[by_id[p[k]] for k in ("expected_case","changed_case")]
+def reference(c):
+    return {"role":q["review_role"],"notice_digest":pin(enc(notice(c))),"source_blob":q["parent_fixture_blob"],"status":"desk_reference_only","approval":None}
+def check_review(c,raw,digest):
+    expected=enc(reference(c));return "desk_reference_only" if raw==expected and digest==pin(expected) else "held"
+h=json.loads((here/"r19_review_history.json").read_text(encoding="utf-8"))
+raw=(here/"r18_review_reference.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==h["parent_fixture_blob"]
+assert h["actual_people"]==0 and h["actual_finance"] is h["actual_notice_sent"] is h["actual_approval"] is h["actual_release"] is h["empirical_peace_effect"] is None
+def revision(c,seq,prior):
+    return {"role":q["review_role"],"sequence":seq,"prior":prior,"review_digest":pin(enc(reference(c))),"source":h["parent_fixture_blob"],"approval":None}
+first=revision(a,1,None);one=pin(enc(first));second=revision(b,2,one)
+def compare(history):
+    return "desk_history_only" if history==[enc(first),enc(second)] else "held"
+j=json.loads((here/"r20_history_checkpoint.json").read_text(encoding="utf-8"))
+raw=(here/"r19_review_history.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==j["parent_fixture_blob"]
+assert j["actual_people"]==0 and j["actual_finance"] is j["actual_notice_sent"] is j["actual_approval"] is j["actual_release"] is j["empirical_peace_effect"] is None
+def checkpoint(history):
+    return {"scope":"fictional-history-checkpoint","length":len(history),"ordered_digest":pin(enc([pin(x) for x in history])),"source":j["parent_fixture_blob"],"approval":None}
+full=[enc(first),enc(second)];expected=enc(checkpoint(full))
+def check(history,raw,digest):
+    return "desk_checkpoint_only" if compare(history)=="desk_history_only" and raw==expected and digest==pin(expected) else "held"
+o=json.loads((here/"r21_expected_prefix.json").read_text(encoding="utf-8"))
+raw=(here/"r20_history_checkpoint.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==o["parent_fixture_blob"]
+assert o["actual_people"]==0 and o["actual_finance"] is o["actual_notice_sent"] is o["actual_approval"] is o["actual_release"] is o["empirical_peace_effect"] is None
+def prefix_record(history):
+    return {"scope":"fictional-expected-prefix","length":len(history),"prefix_digest":pin(enc([pin(x) for x in history])),"source":o["parent_fixture_blob"],"approval":None}
+ref=enc(prefix_record(full[:1]));rp=pin(ref)
+def check_prefix(history,raw,digest):
+    return "desk_prefix_only" if compare(history)=="desk_history_only" and raw==ref and digest==rp else "held"
+u=json.loads((here/"r22_prefix_revision.json").read_text(encoding="utf-8"))
+raw=(here/"r21_expected_prefix.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==u["parent_fixture_blob"]
+assert u["actual_people"]==0 and u["actual_finance"] is u["actual_notice_sent"] is u["actual_approval"] is u["actual_release"] is u["empirical_peace_effect"] is None
+z=json.loads((here/"r23_revision_label.json").read_text(encoding="utf-8"))
+raw=(here/"r22_prefix_revision.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==z["parent_fixture_blob"]
+assert z["actual_people"]==0 and z["actual_finance"] is z["actual_notice_sent"] is z["actual_approval"] is z["actual_release"] is z["empirical_peace_effect"] is None
+def label(n,expected):
+    return {"scope":"fictional-expected-revision-label","revision":n,"expected_prefix":expected,"source":z["parent_fixture_blob"],"approval":None}
+canonical=enc(label(1,rp));lp=pin(canonical)
+def check_label(raw,digest,prefix,prefix_pin):
+    return "desk_label_only" if raw==canonical and digest==lp and check_prefix(full,prefix,prefix_pin)=="desk_prefix_only" else "held"
+j=json.loads((here/"r24_label_conflict.json").read_text(encoding="utf-8"))
+raw=(here/"r23_revision_label.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==j["parent_fixture_blob"]
+assert j["actual_people"]==0 and j["actual_finance"] is j["actual_notice_sent"] is j["actual_approval"] is j["actual_release"] is j["empirical_peace_effect"] is None
+def check_set(items):
+    if len(items)!=1:return "held_ambiguous"
+    raw,digest=items[0]
+    return check_label(raw,digest,ref,rp)
+v25=json.loads((here/"r25_label_set_scope.json").read_text(encoding="utf-8"))
+raw=(here/"r24_label_conflict.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v25["parent_fixture_blob"]
+assert v25["actual_people"]==0 and v25["actual_finance"] is v25["actual_notice_sent"] is v25["actual_approval"] is v25["actual_release"] is v25["empirical_peace_effect"] is None
+def set_ref(items,role):
+    return {"scope":"fictional-label-set","role":role,"count":len(items),"ordered_digests":[digest for _,digest in items],"source":v25["parent_fixture_blob"],"approval":None}
+items=[(canonical,lp)];expected=enc(set_ref(items,"fictional-independent-desk"))
+def verify_set(items,raw,digest):
+    return "desk_set_scope_only" if raw==expected and pin(expected)==digest and check_set(items)=="desk_label_only" else "held"
+v26=json.loads((here/"r26_label_category_scope.json").read_text(encoding="utf-8"))
+raw=(here/"r25_label_set_scope.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v26["parent_fixture_blob"]
+assert v26["actual_people"]==0 and v26["actual_finance"] is v26["actual_notice_sent"] is v26["actual_approval"] is v26["actual_release"] is v26["empirical_peace_effect"] is None
+def declared_scope(items):
+    return {"scope":"fictional-candidate-set-scope","role":"fictional-independent-desk","count":len(items),"set_digest":pin(enc(set_ref(items,"fictional-independent-desk"))),"source":v26["parent_fixture_blob"],"approval":None}
+sc=enc(declared_scope(items));scp=pin(sc)
+def verify_declared(items,raw,digest):
+    return "desk_declared_scope_only" if raw==sc and digest==scp and verify_set(items,expected,pin(expected))=="desk_set_scope_only" else "held"
+v27=json.loads((here/"r27_scope_needs_sensitivity.json").read_text(encoding="utf-8"))
+raw=(here/"r26_label_category_scope.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v27["parent_fixture_blob"]
+assert v27["actual_people"]==0 and v27["actual_finance"] is v27["actual_notice_sent"] is v27["actual_approval"] is v27["actual_release"] is v27["empirical_peace_effect"] is None
+def declaration(role,scope_digest):
+    return {"role":role,"scope":"fictional-independent-set-scope-declaration","declared_scope_digest":scope_digest,"source":v27["parent_fixture_blob"],"approval":None}
+want=enc(declaration("fictional-independent-desk",scp));wp=pin(want)
+def check_declaration(raw,digest,prior,prior_pin):
+    return "desk_declaration_only" if raw==want and digest==wp and verify_declared(items,prior,prior_pin)=="desk_declared_scope_only" else "held"
+v28=json.loads((here/"r28_reserve_review.json").read_text(encoding="utf-8"))
+raw=(here/"r27_scope_needs_sensitivity.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v28["parent_fixture_blob"]
+assert v28["actual_people"]==0 and v28["actual_finance"] is v28["actual_notice_sent"] is v28["actual_approval"] is v28["actual_release"] is v28["empirical_peace_effect"] is None
+def review_scope(reviewer,request,category):
+    return {"scope":"fictional-reserve-review-desk","role":reviewer,"request":request,"category":category,"decl_digest":wp,"source":v28["parent_fixture_blob"],"approval":None}
+good=enc(review_scope("fictional-independent-desk","request-01","civilian-continuity"));gp=pin(good)
+def check_review(raw,digest):
+    return "desk_scope_only" if raw==good and digest==gp and check_declaration(want,wp,sc,scp)=="desk_declaration_only" else "held"
+v29=json.loads((here/"r29_reserve_uncertainty.json").read_text(encoding="utf-8"))
+raw=(here/"r28_reserve_review.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v29["parent_fixture_blob"]
+assert v29["actual_people"]==0 and v29["actual_finance"] is v29["actual_notice_sent"] is v29["actual_approval"] is v29["actual_release"] is v29["empirical_peace_effect"] is None
+def scope(bounds,needs):
+    return {"scope":"fictional-reserve-uncertainty","review_digest":gp,"source":v29["parent_fixture_blob"],"reserve_bounds":bounds,"needs_bounds":needs,"approval":None}
+want29=enc(scope(v29["reserve_bounds"],v29["needs_bounds"]));pin29=pin(want29)
+def check_scope(raw,digest):
+    return "desk_bounds_only" if raw==want29 and digest==pin29 and check_review(good,gp)=="desk_scope_only" else "held"
+v30=json.loads((here/"r30_ceiling_evidence.json").read_text(encoding="utf-8"))
+raw=(here/"r29_reserve_uncertainty.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v30["parent_fixture_blob"]
+assert v30["actual_people"]==0 and v30["actual_finance"] is v30["actual_notice_sent"] is v30["actual_approval"] is v30["actual_release"] is v30["empirical_peace_effect"] is None
+def evidence(bounds,role,source):
+    return {"scope":"fictional-reserve-evidence","bounds":bounds,"role":role,"source":source,"approval":None}
+claim=evidence([6,8],"fictional-independent-desk",v30["parent_fixture_blob"])
+expected30=enc(claim);ep=pin(expected30)
+def check_evidence(raw,digest):
+    return "desk_evidence_only" if raw==expected30 and digest==ep and check_scope(want29,pin29)=="desk_bounds_only" else "held"
+v31=json.loads((here/"r31_reconciled_evidence.json").read_text(encoding="utf-8"))
+raw=(here/"r30_ceiling_evidence.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v31["parent_fixture_blob"]
+assert v31["actual_people"]==0 and v31["actual_finance"] is v31["actual_notice_sent"] is v31["actual_approval"] is v31["actual_release"] is v31["empirical_peace_effect"] is None
+def secondary_observation(bounds,role):
+    return {"scope":"fictional-secondary-reserve-observation","bounds":bounds,"role":role,"primary_digest":ep,"source":v31["parent_fixture_blob"],"approval":None}
+def reconcile(bounds,role):
+    if role!="fictional-second-desk" or check_evidence(expected30,ep)!="desk_evidence_only":return "held_scope"
+    lo=max(v31["desk_bounds"][0],bounds[0]);hi=min(v31["desk_bounds"][1],bounds[1])
+    return (lo,hi,"held_local_review") if lo<=hi else "held_conflict"
+assert [reconcile(b,"fictional-second-desk") for b in v31["second_bounds"]]==[(7,8,"held_local_review"),"held_conflict",(6,8,"held_local_review")]
+assert reconcile([7,9],"fictional-independent-desk")=="held_scope"
+secondary=enc(secondary_observation([7,9],"fictional-second-desk"));sr=pin(secondary)
+def review(raw,digest):
+    return "held_local_review" if raw==secondary and digest==sr else "held_scope"
+v32=json.loads((here/"r32_local_review_request.json").read_text(encoding="utf-8"))
+raw=(here/"r31_reconciled_evidence.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v32["parent_fixture_blob"]
+assert v32["actual_people"]==0 and v32["actual_finance"] is v32["actual_notice_sent"] is v32["actual_approval"] is v32["actual_release"] is v32["empirical_peace_effect"] is None
+def local_request(category,amount,bounds):
+    return {"scope":"fictional-local-review-request","role":"fictional-local-reviewer","category":category,"amount":amount,"bounds":bounds,"reserve_evidence":sr,"source":v32["parent_fixture_blob"],"approval":None}
+expected32=enc(local_request(v32["review_category"],7,v32["reserve_bounds"]));e32=pin(expected32)
+def validate_local_request(raw,digest):
+    return "held_local_review" if raw==expected32 and digest==e32 and review(secondary,sr)=="held_local_review" else "held_scope"
+v33=json.loads((here/"r33_review_version.json").read_text(encoding="utf-8"))
+raw=(here/"r32_local_review_request.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v33["parent_fixture_blob"]
+assert v33["actual_people"]==0 and v33["actual_finance"] is v33["actual_notice_sent"] is v33["actual_approval"] is v33["actual_release"] is v33["empirical_peace_effect"] is None
+def versioned(category,version):
+    return {"scope":"fictional-versioned-local-review","category":category,"version":version,"request_digest":e32,"source":v33["parent_fixture_blob"],"approval":None}
+want33=enc(versioned(v33["category"],v33["review_version"]));p33=pin(want33)
+def check_version(raw,digest):
+    return "held_local_review" if raw==want33 and digest==p33 and validate_local_request(expected32,e32)=="held_local_review" else "held_scope"
+v34=json.loads((here/"r34_revision_conflict.json").read_text(encoding="utf-8"))
+raw=(here/"r33_review_version.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v34["parent_fixture_blob"]
+assert v34["actual_people"]==0 and v34["actual_finance"] is v34["actual_notice_sent"] is v34["actual_approval"] is v34["actual_release"] is v34["empirical_peace_effect"] is None
+def revision_set(records):
+    if len(records)!=1:return "held_conflict"
+    raw,digest=records[0]
+    return check_version(raw,digest)
+v35=json.loads((here/"r35_conflict_resolution.json").read_text(encoding="utf-8"))
+raw=(here/"r34_revision_conflict.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v35["parent_fixture_blob"]
+assert v35["actual_people"]==0 and v35["actual_finance"] is v35["actual_notice_sent"] is v35["actual_approval"] is v35["actual_release"] is v35["empirical_peace_effect"] is None
+alternate=versioned(v33["category"],2);ar=enc(alternate);ap=pin(ar)
+records=[(want33,p33),(ar,ap)]
+assert revision_set(records)=="held_conflict"
+def conflict_record(role,candidate_digests):
+    return {"scope":"fictional-conflict-review","role":role,"candidates":candidate_digests,"source":v35["parent_fixture_blob"],"status":"unresolved","approval":None}
+cr=enc(conflict_record("fictional-independent-conflict-desk",[p33,ap]));cp=pin(cr)
+def check_conflict(raw,digest,candidates):
+    return "held_unresolved_review" if raw==cr and digest==cp and candidates==records and revision_set(candidates)=="held_conflict" else "held_scope"
+v36=json.loads((here/"r36_conflict_evidence.json").read_text(encoding="utf-8"))
+raw=(here/"r35_conflict_resolution.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v36["parent_fixture_blob"]
+assert v36["actual_people"]==0 and v36["actual_finance"] is v36["actual_notice_sent"] is v36["actual_approval"] is v36["actual_release"] is v36["empirical_peace_effect"] is None
+def conflict_evidence(candidates,digest):
+    return {"scope":"fictional-conflict-review-evidence","role":"fictional-independent-review-evidence","candidate_digests":[x[1] for x in candidates],"review_digest":digest,"source":v36["parent_fixture_blob"],"approval":None}
+want36=enc(conflict_evidence(records,cp));p36=pin(want36)
+def verify_evidence(candidates,review_raw,review_pin,raw,digest):
+    return "held_unresolved_review" if raw==want36 and digest==p36 and check_conflict(review_raw,review_pin,candidates)=="held_unresolved_review" else "held_scope"
+v37=json.loads((here/"r37_conflict_freshness.json").read_text(encoding="utf-8"))
+raw=(here/"r36_conflict_evidence.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v37["parent_fixture_blob"]
+assert v37["actual_people"]==0 and v37["actual_finance"] is v37["actual_notice_sent"] is v37["actual_approval"] is v37["actual_release"] is v37["empirical_peace_effect"] is None
+def freshness(role,revision):
+    return {"scope":"fictional-conflict-review-evidence-freshness","role":role,"revision":revision,"evidence_digest":p36,"source":v37["parent_fixture_blob"],"approval":None}
+want37=enc(freshness("fictional-independent-freshness-desk",v37["expected_revision"]));p37=pin(want37)
+def verify_fresh(raw,digest):
+    return "held_unresolved_review" if raw==want37 and digest==p37 and verify_evidence(records,cr,cp,want36,p36)=="held_unresolved_review" else "held_scope"
+v38=json.loads((here/"r38_freshness_declaration.json").read_text(encoding="utf-8"))
+raw=(here/"r37_conflict_freshness.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v38["parent_fixture_blob"]
+assert v38["actual_people"]==0 and v38["actual_finance"] is v38["actual_notice_sent"] is v38["actual_approval"] is v38["actual_release"] is v38["empirical_peace_effect"] is None
+def freshness_decl(role,digest):
+    return {"scope":"fictional-conflict-freshness-declaration","role":role,"freshness_digest":digest,"expected_revision":2,"source":v38["parent_fixture_blob"],"approval":None}
+want38=enc(freshness_decl("fictional-independent-freshness-declaration-desk",p37));p38=pin(want38)
+def check_freshness_decl(raw,digest,prior,prior_pin):
+    return "held_unresolved_review" if raw==want38 and digest==p38 and verify_fresh(prior,prior_pin)=="held_unresolved_review" else "held_scope"
+v39=json.loads((here/"r39_current_conflict_decl.json").read_text(encoding="utf-8"))
+raw=(here/"r38_freshness_declaration.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v39["parent_fixture_blob"]
+assert v39["actual_people"]==0 and v39["actual_finance"] is v39["actual_notice_sent"] is v39["actual_approval"] is v39["actual_release"] is v39["empirical_peace_effect"] is None
+def current_conflict(role,revision,digest):
+    return {"scope":"fictional-current-conflict-declaration","role":role,"revision":revision,"freshness_declaration_digest":digest,"source":v39["parent_fixture_blob"],"approval":None}
+want39=enc(current_conflict("fictional-independent-current-desk",2,p38));p39=pin(want39)
+def check_current_conflict(raw,digest,prior,prior_pin):
+    return "held_unresolved_review" if raw==want39 and digest==p39 and check_freshness_decl(prior,prior_pin,want37,p37)=="held_unresolved_review" else "held_scope"
+v40=json.loads((here/"r40_request_receipt.json").read_text(encoding="utf-8"))
+raw=(here/"r39_current_conflict_decl.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v40["parent_fixture_blob"]
+assert v40["actual_people"]==0 and v40["actual_finance"] is v40["actual_notice_sent"] is v40["actual_approval"] is v40["actual_release"] is v40["empirical_peace_effect"] is None
+def request_receipt(role,request_digest,conflict_digest):
+    return {"scope":"fictional-request-receipt","role":role,"request_digest":request_digest,"conflict_digest":conflict_digest,"source":v40["parent_fixture_blob"],"status":"unresolved","approval":None}
+rec40=enc(request_receipt("fictional-conflict-receipt-desk",e32,p39));rp40=pin(rec40)
+def check_request_receipt(raw,digest):
+    return "held_unresolved_review" if raw==rec40 and digest==rp40 and check_current_conflict(want39,p39,want38,p38)=="held_unresolved_review" else "held_scope"
+v41=json.loads((here/"r41_receipt_revision.json").read_text(encoding="utf-8"))
+raw=(here/"r40_request_receipt.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v41["parent_fixture_blob"]
+assert v41["actual_people"]==0 and v41["actual_finance"] is v41["actual_notice_sent"] is v41["actual_approval"] is v41["actual_release"] is v41["empirical_peace_effect"] is None
+def receipt_revision(role,revision,digest):
+    return {"scope":"fictional-current-request-receipt-revision","role":role,"revision":revision,"receipt_digest":digest,"source":v41["parent_fixture_blob"],"approval":None}
+rv41=enc(receipt_revision("fictional-receipt-revision-desk",1,rp40));rpin41=pin(rv41)
+def check_receipt_revision(raw,digest):
+    return "held_unresolved_review" if raw==rv41 and digest==rpin41 and check_request_receipt(rec40,rp40)=="held_unresolved_review" else "held_scope"
+v42=json.loads((here/"r42_receipt_evidence.json").read_text(encoding="utf-8"))
+raw=(here/"r41_receipt_revision.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v42["parent_fixture_blob"]
+assert v42["actual_people"]==0 and v42["actual_finance"] is v42["actual_notice_sent"] is v42["actual_approval"] is v42["actual_release"] is v42["empirical_peace_effect"] is None
+def receipt_evidence(role,revision_digest,receipt_digest):
+    return {"scope":"fictional-receipt-revision-evidence","role":role,"revision_digest":revision_digest,"receipt_digest":receipt_digest,"source":v42["parent_fixture_blob"],"approval":None}
+want42=enc(receipt_evidence("fictional-independent-receipt-evidence-desk",rpin41,rp40));p42=pin(want42)
+def check_receipt_evidence(raw,digest):
+    return "held_unresolved_review" if raw==want42 and digest==p42 and check_receipt_revision(rv41,rpin41)=="held_unresolved_review" else "held_scope"
+v43=json.loads((here/"r43_receipt_evidence_decl.json").read_text(encoding="utf-8"))
+raw=(here/"r42_receipt_evidence.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v43["parent_fixture_blob"]
+assert v43["actual_people"]==0 and v43["actual_finance"] is v43["actual_notice_sent"] is v43["actual_approval"] is v43["actual_release"] is v43["empirical_peace_effect"] is None
+def receipt_evidence_decl(role,evidence_digest):
+    return {"scope":"fictional-receipt-evidence-declaration","role":role,"evidence_digest":evidence_digest,"source":v43["parent_fixture_blob"],"approval":None}
+want43=enc(receipt_evidence_decl("fictional-independent-receipt-declaration-desk",p42));p43=pin(want43)
+def check_receipt_evidence_decl(raw,digest,prior,prior_pin):
+    return "held_unresolved_review" if raw==want43 and digest==p43 and check_receipt_evidence(prior,prior_pin)=="held_unresolved_review" else "held_scope"
+v44=json.loads((here/"r44_evidence_revision.json").read_text(encoding="utf-8"))
+raw=(here/"r43_receipt_evidence_decl.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==v44["parent_fixture_blob"]
+assert v44["actual_people"]==0 and v44["actual_finance"] is v44["actual_notice_sent"] is v44["actual_approval"] is v44["actual_release"] is v44["empirical_peace_effect"] is None
+def independent_evidence_revision(role,revision,digest):
+    return {"scope":"fictional-independent-evidence-revision","role":role,"revision":revision,"declaration_digest":digest,"source":v44["parent_fixture_blob"],"approval":None}
+want44=enc(independent_evidence_revision("fictional-independent-evidence-revision-desk",2,p43));p44=pin(want44)
+def check_evidence_revision(raw,digest):
+    return "held_unresolved_review" if raw==want44 and digest==p44 and check_receipt_evidence_decl(want43,p43,want42,p42)=="held_unresolved_review" else "held_scope"
+assert check_evidence_revision(want44,p44)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-receipt-declaration-desk"),("revision",1),("revision",3),("revision",True),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad=independent_evidence_revision("fictional-independent-evidence-revision-desk",2,p43);bad[k]=val;r=enc(bad);assert check_evidence_revision(r,pin(r))=="held_scope"
+print("PEACE R44: independent fictional evidence revision2, seven controls held; unresolved remains.")
+
+v45=json.loads((here/"r45_evidence_revision_receipt.json").read_text(encoding="utf-8"))
+raw45=(here/"r44_evidence_revision.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw45)).encode()+b"\0"+raw45).hexdigest()==v45["parent_fixture_blob"]
+assert v45["actual_people"]==0 and v45["actual_finance"] is v45["actual_notice_sent"] is v45["actual_approval"] is v45["actual_release"] is v45["empirical_peace_effect"] is None
+def receipt45(role,revision_digest,declaration_digest):
+    return {"scope":"fictional-independent-revision-receipt","role":role,"revision_digest":revision_digest,"declaration_digest":declaration_digest,"source":v45["parent_fixture_blob"],"approval":None}
+want45=enc(receipt45("fictional-independent-revision-receipt-desk",p44,p43));p45=pin(want45)
+def check45(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want45 and digest==p45 and check_evidence_revision(prior,prior_digest)=="held_unresolved_review" else "held_scope"
+assert check45(want45,p45,want44,p44)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-evidence-revision-desk"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad45=receipt45("fictional-independent-revision-receipt-desk",p44,p43);bad45[k]=val;r45=enc(bad45);assert check45(r45,pin(r45),want44,p44)=="held_scope"
+assert check45(want45,p45,want43,p43)=="held_scope"
+print("PEACE R45: separate revision receipt, six controls held, unresolved remains.")
+
+v46=json.loads((here/"r46_revision_receipt_decl.json").read_text(encoding="utf-8"))
+raw46=(here/"r45_evidence_revision_receipt.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw46)).encode()+b"\0"+raw46).hexdigest()==v46["parent_fixture_blob"]
+assert v46["actual_people"]==0 and v46["actual_finance"] is v46["actual_notice_sent"] is v46["actual_approval"] is v46["actual_release"] is v46["empirical_peace_effect"] is None
+def declaration46(role,receipt_pin,revision_pin):
+    return {"scope":"fictional-current-revision-receipt-declaration","role":role,"receipt_digest":receipt_pin,"revision_digest":revision_pin,"source":v46["parent_fixture_blob"],"approval":None}
+want46=enc(declaration46("fictional-independent-current-declaration-desk",p45,p44));p46=pin(want46)
+def check46(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if type(raw) is bytes and len(raw)<=1024 and raw==want46 and digest==p46 and check45(prior,prior_digest,want44,p44)=="held_unresolved_review" else "held_scope"
+assert check46(want46,p46,want45,p45)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-revision-receipt-desk"),("receipt_digest","wrong"),("revision_digest","wrong"),("source","wrong"),("approval",True)):
+    bad46=declaration46("fictional-independent-current-declaration-desk",p45,p44);bad46[k]=val;r46=enc(bad46);assert check46(r46,pin(r46),want45,p45)=="held_scope"
+assert check46(want46,p46,want44,p44)=="held_scope"
+assert check46(b"x"*1025,p46,want45,p45)=="held_scope"
+print("PEACE R46: bounded current declaration, seven holds; review unresolved.")
+
+v47=json.loads((here/"r47_decl_revision.json").read_text(encoding="utf-8"))
+raw47=(here/"r46_revision_receipt_decl.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw47)).encode()+b"\0"+raw47).hexdigest()==v47["parent_fixture_blob"]
+assert v47["actual_people"]==0 and v47["actual_finance"] is v47["actual_notice_sent"] is v47["actual_approval"] is v47["actual_release"] is v47["empirical_peace_effect"] is None
+def revision47(role,revision,declaration_pin):
+    return {"scope":"fictional-current-receipt-declaration-revision","role":role,"revision":revision,"declaration_digest":declaration_pin,"source":v47["parent_fixture_blob"],"approval":None}
+want47=enc(revision47("fictional-independent-declaration-revision-desk",2,p46));p47=pin(want47)
+def check47(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want47 and digest==p47 and check46(prior,prior_digest,want45,p45)=="held_unresolved_review" else "held_scope"
+assert check47(want47,p47,want46,p46)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-current-declaration-desk"),("revision",1),("revision",3),("revision",True),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad47=revision47("fictional-independent-declaration-revision-desk",2,p46);bad47[k]=val;r47=enc(bad47);assert check47(r47,pin(r47),want46,p46)=="held_scope"
+assert check47(want47,p47,want45,p45)=="held_scope"
+print("PEACE R47: independent declaration revision2, eight scope holds; unresolved.")
+
+v48=json.loads((here/"r48_decl_revision_receipt.json").read_text(encoding="utf-8"))
+raw48=(here/"r47_decl_revision.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw48)).encode()+b"\0"+raw48).hexdigest()==v48["parent_fixture_blob"]
+assert v48["actual_people"]==0 and v48["actual_finance"] is v48["actual_notice_sent"] is v48["actual_approval"] is v48["actual_release"] is v48["empirical_peace_effect"] is None
+def receipt48(role,revision_pin,declaration_pin):
+    return {"scope":"fictional-declaration-revision-evidence-receipt","role":role,"revision_digest":revision_pin,"declaration_digest":declaration_pin,"source":v48["parent_fixture_blob"],"approval":None}
+want48=enc(receipt48("fictional-independent-revision-evidence-receipt-desk",p47,p46));p48=pin(want48)
+def check48(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want48 and digest==p48 and check47(prior,prior_digest,want46,p46)=="held_unresolved_review" else "held_scope"
+assert check48(want48,p48,want47,p47)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-declaration-revision-desk"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad48=receipt48("fictional-independent-revision-evidence-receipt-desk",p47,p46);bad48[k]=val;r48=enc(bad48);assert check48(r48,pin(r48),want47,p47)=="held_scope"
+assert check48(want48,p48,want46,p46)=="held_scope"
+print("PEACE R48: independent revision evidence receipt, six holds, unresolved.")
+
+v49=json.loads((here/"r49_receipt_evidence_decl.json").read_text(encoding="utf-8"))
+raw49=(here/"r48_decl_revision_receipt.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw49)).encode()+b"\0"+raw49).hexdigest()==v49["parent_fixture_blob"]
+assert v49["actual_people"]==0 and v49["actual_finance"] is v49["actual_notice_sent"] is v49["actual_approval"] is v49["actual_release"] is v49["empirical_peace_effect"] is None
+def declaration49(role,receipt_pin,revision_pin):
+    return {"scope":"fictional-declaration-revision-receipt-evidence-declaration","role":role,"receipt_digest":receipt_pin,"revision_digest":revision_pin,"source":v49["parent_fixture_blob"],"approval":None}
+want49=enc(declaration49("fictional-independent-receipt-evidence-declaration-desk",p48,p47));p49=pin(want49)
+def check49(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want49 and digest==p49 and check48(prior,prior_digest,want47,p47)=="held_unresolved_review" else "held_scope"
+assert check49(want49,p49,want48,p48)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-revision-evidence-receipt-desk"),("receipt_digest","wrong"),("revision_digest","wrong"),("source","wrong"),("approval",True)):
+    bad49=declaration49("fictional-independent-receipt-evidence-declaration-desk",p48,p47);bad49[k]=val;r49=enc(bad49);assert check49(r49,pin(r49),want48,p48)=="held_scope"
+assert check49(want49,p49,want47,p47)=="held_scope"
+print("PEACE R49: independent receipt evidence declaration, six holds, unresolved.")
+
+v50=json.loads((here/"r50_receipt_decl_revision.json").read_text(encoding="utf-8"))
+raw50=(here/"r49_receipt_evidence_decl.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw50)).encode()+b"\0"+raw50).hexdigest()==v50["parent_fixture_blob"]
+assert v50["actual_people"]==0 and v50["actual_finance"] is v50["actual_notice_sent"] is v50["actual_approval"] is v50["actual_release"] is v50["empirical_peace_effect"] is None
+def revision50(role,revision,decl_pin):
+    return {"scope":"fictional-receipt-evidence-declaration-revision","role":role,"revision":revision,"declaration_digest":decl_pin,"source":v50["parent_fixture_blob"],"approval":None}
+want50=enc(revision50("fictional-independent-receipt-declaration-revision-desk",2,p49));p50=pin(want50)
+def check50(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want50 and digest==p50 and check49(prior,prior_digest,want48,p48)=="held_unresolved_review" else "held_scope"
+assert check50(want50,p50,want49,p49)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-receipt-evidence-declaration-desk"),("revision",1),("revision",3),("revision",True),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad50=revision50("fictional-independent-receipt-declaration-revision-desk",2,p49);bad50[k]=val;r50=enc(bad50);assert check50(r50,pin(r50),want49,p49)=="held_scope"
+assert check50(want50,p50,want48,p48)=="held_scope"
+print("PEACE R50: receipt evidence declaration revision2; eight holds, unresolved.")
+
+v51=json.loads((here/"r51_decl_revision_evidence.json").read_text(encoding="utf-8"))
+raw51=(here/"r50_receipt_decl_revision.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw51)).encode()+b"\0"+raw51).hexdigest()==v51["parent_fixture_blob"]
+assert v51["actual_people"]==0 and v51["actual_finance"] is v51["actual_notice_sent"] is v51["actual_approval"] is v51["actual_release"] is v51["empirical_peace_effect"] is None
+def evidence51(role,revision_pin,decl_pin):
+    return {"scope":"fictional-receipt-declaration-revision-evidence","role":role,"revision_digest":revision_pin,"declaration_digest":decl_pin,"source":v51["parent_fixture_blob"],"approval":None}
+want51=enc(evidence51("fictional-independent-receipt-declaration-revision-evidence-desk",p50,p49));p51=pin(want51)
+def check51(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want51 and digest==p51 and check50(prior,prior_digest,want49,p49)=="held_unresolved_review" else "held_scope"
+assert check51(want51,p51,want50,p50)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-receipt-declaration-revision-desk"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad51=evidence51("fictional-independent-receipt-declaration-revision-evidence-desk",p50,p49);bad51[k]=val;r51=enc(bad51);assert check51(r51,pin(r51),want50,p50)=="held_scope"
+assert check51(want51,p51,want49,p49)=="held_scope"
+print("PEACE R51: independent declaration revision evidence, six controls held, unresolved.")
+
+v52=json.loads((here/"r52_revision_evidence_decl.json").read_text(encoding="utf-8"))
+raw52=(here/"r51_decl_revision_evidence.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw52)).encode()+b"\0"+raw52).hexdigest()==v52["parent_fixture_blob"]
+assert v52["actual_people"]==0 and v52["actual_finance"] is v52["actual_notice_sent"] is v52["actual_approval"] is v52["actual_release"] is v52["empirical_peace_effect"] is None
+def declaration52(role,evidence_pin,revision_pin):
+    return {"scope":"fictional-independent-declaration-revision-evidence-declaration","role":role,"evidence_digest":evidence_pin,"revision_digest":revision_pin,"source":v52["parent_fixture_blob"],"approval":None}
+want52=enc(declaration52("fictional-independent-revision-evidence-declaration-desk",p51,p50));p52=pin(want52)
+def check52(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want52 and digest==p52 and check51(prior,prior_digest,want50,p50)=="held_unresolved_review" else "held_scope"
+assert check52(want52,p52,want51,p51)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-receipt-declaration-revision-evidence-desk"),("evidence_digest","wrong"),("revision_digest","wrong"),("source","wrong"),("approval",True)):
+    bad52=declaration52("fictional-independent-revision-evidence-declaration-desk",p51,p50);bad52[k]=val;r52=enc(bad52);assert check52(r52,pin(r52),want51,p51)=="held_scope"
+assert check52(want52,p52,want50,p50)=="held_scope"
+print("PEACE R52: independent revision evidence declaration, six controls held, unresolved.")
+
+v53=json.loads((here/"r53_evidence_decl_revision.json").read_text(encoding="utf-8"))
+raw53=(here/"r52_revision_evidence_decl.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw53)).encode()+b"\0"+raw53).hexdigest()==v53["parent_fixture_blob"]
+assert v53["actual_people"]==0 and v53["actual_finance"] is v53["actual_notice_sent"] is v53["actual_approval"] is v53["actual_release"] is v53["empirical_peace_effect"] is None
+def rev53(role,revision,decl_pin):
+    return {"scope":"fictional-independent-revision-evidence-declaration-revision","role":role,"revision":revision,"declaration_digest":decl_pin,"source":v53["parent_fixture_blob"],"approval":None}
+want53=enc(rev53("fictional-independent-evidence-declaration-revision-desk",2,p52));p53=pin(want53)
+def check53(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want53 and digest==p53 and check52(prior,prior_digest,want51,p51)=="held_unresolved_review" else "held_scope"
+assert check53(want53,p53,want52,p52)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-revision-evidence-declaration-desk"),("revision",1),("revision",3),("revision",True),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad53=rev53("fictional-independent-evidence-declaration-revision-desk",2,p52);bad53[k]=val;r53=enc(bad53);assert check53(r53,pin(r53),want52,p52)=="held_scope"
+assert check53(want53,p53,want51,p51)=="held_scope"
+print("PEACE R53: evidence declaration revision2, eight holds, unresolved.")
+
+v54=json.loads((here/"r54_decl_revision_receipt.json").read_text(encoding="utf-8"))
+raw54=(here/"r53_evidence_decl_revision.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw54)).encode()+b"\0"+raw54).hexdigest()==v54["parent_fixture_blob"]
+assert v54["actual_people"]==0 and v54["actual_finance"] is v54["actual_notice_sent"] is v54["actual_approval"] is v54["actual_release"] is v54["empirical_peace_effect"] is None
+def receipt54(role,revision_pin,decl_pin):
+    return {"scope":"fictional-independent-evidence-declaration-revision-receipt","role":role,"revision_digest":revision_pin,"declaration_digest":decl_pin,"source":v54["parent_fixture_blob"],"approval":None}
+want54=enc(receipt54("fictional-independent-evidence-declaration-revision-receipt-desk",p53,p52));p54=pin(want54)
+def check54(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want54 and digest==p54 and check53(prior,prior_digest,want52,p52)=="held_unresolved_review" else "held_scope"
+assert check54(want54,p54,want53,p53)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-evidence-declaration-revision-desk"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad54=receipt54("fictional-independent-evidence-declaration-revision-receipt-desk",p53,p52);bad54[k]=val;r54=enc(bad54);assert check54(r54,pin(r54),want53,p53)=="held_scope"
+assert check54(want54,p54,want52,p52)=="held_scope"
+print("PEACE R54: independent evidence declaration revision receipt; six controls, unresolved.")
+
+v55=json.loads((here/"r55_revision_receipt_evidence.json").read_text(encoding="utf-8"))
+raw55=(here/"r54_decl_revision_receipt.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw55)).encode()+b"\0"+raw55).hexdigest()==v55["parent_fixture_blob"]
+assert v55["actual_people"]==0 and v55["actual_finance"] is v55["actual_notice_sent"] is v55["actual_approval"] is v55["actual_release"] is v55["empirical_peace_effect"] is None
+def evidence55(role,receipt_pin,revision_pin):
+    return {"scope":"fictional-independent-evidence-declaration-revision-receipt-evidence","role":role,"receipt_digest":receipt_pin,"revision_digest":revision_pin,"source":v55["parent_fixture_blob"],"approval":None}
+want55=enc(evidence55("fictional-independent-declaration-revision-receipt-evidence-desk",p54,p53));p55=pin(want55)
+def check55(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want55 and digest==p55 and check54(prior,prior_digest,want53,p53)=="held_unresolved_review" else "held_scope"
+assert check55(want55,p55,want54,p54)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-evidence-declaration-revision-receipt-desk"),("receipt_digest","wrong"),("revision_digest","wrong"),("source","wrong"),("approval",True)):
+    bad55=evidence55("fictional-independent-declaration-revision-receipt-evidence-desk",p54,p53);bad55[k]=val;r55=enc(bad55);assert check55(r55,pin(r55),want54,p54)=="held_scope"
+assert check55(want55,p55,want53,p53)=="held_scope"
+print("PEACE R55: separate receipt evidence, six holds, unresolved.")
+
+v56=json.loads((here/"r56_receipt_evidence_decl.json").read_text(encoding="utf-8"))
+raw56=(here/"r55_revision_receipt_evidence.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw56)).encode()+b"\0"+raw56).hexdigest()==v56["parent_fixture_blob"]
+assert v56["actual_people"]==0 and v56["actual_finance"] is v56["actual_notice_sent"] is v56["actual_approval"] is v56["actual_release"] is v56["empirical_peace_effect"] is None
+def decl56(role,evidence_pin,receipt_pin):
+    return {"scope":"fictional-independent-revision-receipt-evidence-declaration","role":role,"evidence_digest":evidence_pin,"receipt_digest":receipt_pin,"source":v56["parent_fixture_blob"],"approval":None}
+want56=enc(decl56("fictional-independent-revision-receipt-evidence-declaration-desk",p55,p54));p56=pin(want56)
+def check56(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want56 and digest==p56 and check55(prior,prior_digest,want54,p54)=="held_unresolved_review" else "held_scope"
+assert check56(want56,p56,want55,p55)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-declaration-revision-receipt-evidence-desk"),("evidence_digest","wrong"),("receipt_digest","wrong"),("source","wrong"),("approval",True)):
+    bad56=decl56("fictional-independent-revision-receipt-evidence-declaration-desk",p55,p54);bad56[k]=val;r56=enc(bad56);assert check56(r56,pin(r56),want55,p55)=="held_scope"
+assert check56(want56,p56,want54,p54)=="held_scope"
+print("PEACE R56: independent receipt evidence declaration, six holds, unresolved.")
+
+v57=json.loads((here/"r57_evidence_decl_revision.json").read_text(encoding="utf-8"))
+raw57=(here/"r56_receipt_evidence_decl.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw57)).encode()+b"\0"+raw57).hexdigest()==v57["parent_fixture_blob"]
+assert v57["actual_people"]==0 and v57["actual_finance"] is v57["actual_notice_sent"] is v57["actual_approval"] is v57["actual_release"] is v57["empirical_peace_effect"] is None
+def rev57(role,revision,decl_pin):
+    return {"scope":"fictional-independent-receipt-evidence-declaration-revision","role":role,"revision":revision,"declaration_digest":decl_pin,"source":v57["parent_fixture_blob"],"approval":None}
+want57=enc(rev57("fictional-independent-receipt-evidence-declaration-revision-desk",2,p56));p57=pin(want57)
+def check57(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want57 and digest==p57 and check56(prior,prior_digest,want55,p55)=="held_unresolved_review" else "held_scope"
+assert check57(want57,p57,want56,p56)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-revision-receipt-evidence-declaration-desk"),("revision",1),("revision",3),("revision",True),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad57=rev57("fictional-independent-receipt-evidence-declaration-revision-desk",2,p56);bad57[k]=val;r57=enc(bad57);assert check57(r57,pin(r57),want56,p56)=="held_scope"
+assert check57(want57,p57,want55,p55)=="held_scope"
+print("PEACE R57: independent declaration revision2, eight held, unresolved.")
+
+v58=json.loads((here/"r58_decl_revision_receipt.json").read_text(encoding="utf-8"))
+raw58=(here/"r57_evidence_decl_revision.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(raw58)).encode()+b"\0"+raw58).hexdigest()==v58["parent_fixture_blob"]
+assert v58["actual_people"]==0 and v58["actual_finance"] is v58["actual_notice_sent"] is v58["actual_approval"] is v58["actual_release"] is v58["empirical_peace_effect"] is None
+def receipt58(role,revision_pin,decl_pin):
+    return {"scope":"fictional-independent-receipt-evidence-declaration-revision-receipt","role":role,"revision_digest":revision_pin,"declaration_digest":decl_pin,"source":v58["parent_fixture_blob"],"approval":None}
+want58=enc(receipt58("fictional-independent-declaration-revision-receipt-desk",p57,p56));p58=pin(want58)
+def check58(raw,digest,prior,prior_digest):
+    return "held_unresolved_review" if raw==want58 and digest==p58 and check57(prior,prior_digest,want56,p56)=="held_unresolved_review" else "held_scope"
+assert check58(want58,p58,want57,p57)=="held_unresolved_review"
+for k,val in (("role","fictional-independent-receipt-evidence-declaration-revision-desk"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong"),("approval",True)):
+    bad58=receipt58("fictional-independent-declaration-revision-receipt-desk",p57,p56);bad58[k]=val;r58=enc(bad58);assert check58(r58,pin(r58),want57,p57)=="held_scope"
+assert check58(want58,p58,want56,p56)=="held_scope"
+print("PEACE R58: independent declaration revision receipt, six held, unresolved.")

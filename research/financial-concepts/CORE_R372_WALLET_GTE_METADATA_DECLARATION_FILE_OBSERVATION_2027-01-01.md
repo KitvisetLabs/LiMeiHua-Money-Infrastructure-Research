@@ -1,0 +1,2 @@
+# R372 synthetic named metadata declaration file observation
+Kanutsanan Pongpanna · original A. Device/inode/size/mtime before and after prior bounded named validation, six field/boolean/wrong-name holds. Not full race protection, actual continuity or authority. Local R371 source 91f6a08ce278431c39a0152c69c99d19641e1f52. [Code](core-r04/wallet_gte_r372_meta_decl_file_obs.py) [Test](core-r04/test_wallet_gte_r372_meta_decl_file_obs.py). Next R373 canonical declaration.
