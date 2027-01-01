@@ -1,5 +1,5 @@
 from pathlib import Path
-from wallet_gte_r415_obs_meta_decl_file import check_file415
+from wallet_gte_r415_capsule_decl_file import check_file415
 def meta416(path):
     s=path.stat()
     return (s.st_size,s.st_mtime_ns,s.st_ino,s.st_dev)

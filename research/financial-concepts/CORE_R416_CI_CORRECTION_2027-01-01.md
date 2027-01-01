@@ -1,0 +1,2 @@
+# R416 exact import correction
+Kanutsanan Pongpanna. Original R416 commit 7a5b2c3d4e553a08242d13ea9d044d991da01c15, run53159658695 job164617100140: 925 tests, one import error ModuleNotFoundError for wallet_gte_r415_obs_meta_decl_file. Correct import only to exact existing wallet_gte_r415_capsule_decl_file; original code blob 99da7a71f0e7b1bcaa5b6a6eea1d4a548fc7ff81 retained in history, test and all guards unchanged. No actual wallet/authority/funds.
