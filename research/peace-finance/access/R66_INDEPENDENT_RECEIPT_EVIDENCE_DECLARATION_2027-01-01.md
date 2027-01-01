@@ -1,0 +1,2 @@
+# ACCESS R66 independent receipt evidence declaration
+Kanutsanan Pongpanna · additive synthetic. R65 evidence/R64 receipt exact independent scope, six adverse holds, toy4–6/10 rights-held1. No actual funds/participants/authority/peace. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/), [WB RPW](https://remittanceprices.worldbank.org/methodology). Next R67 declaration revision.

@@ -1,0 +1,2 @@
+# R386 bounded named synthetic metadata declaration file (original A)
+Kanutsanan Pongpanna · 2027-01-01 UTC/ICT. R385 CI53119991053 passed. Required basename, no symlink, bounded read exact bytes/hash and inherited canonical metadata. Missing, mutated, oversized and wrong basename denied. No actual funds, wallet authority, custody or continuity. [Python pathlib](https://docs.python.org/3/library/pathlib.html), [hashlib](https://docs.python.org/3/library/hashlib.html). Next R387 stat scope.
