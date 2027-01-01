@@ -1,0 +1,2 @@
+# R377 bounded named synthetic metadata declaration artifact
+Kanutsanan Pongpanna · original A. Exact name, non-symlink, ≤1024 bytes and caller bytes/digest plus previous canonical statement; six adverse controls held. R376 source c24c054d96897714c73d795f90a1c7fd17ed3962. No continuity or actual authority. [Code](core-r04/wallet_gte_r377_obs_meta_decl_file.py) [Test](core-r04/test_wallet_gte_r377_obs_meta_decl_file.py). Next R378 metadata observation.
