@@ -1,0 +1,2 @@
+# R400 independent observation stat declaration
+Kanutsanan Pongpanna · original A · R399 CI53134605968 passed. Exact declared stat, role, prior digest and bounded canonical bytes. Altered role, digest, stat, excess bytes held. No real wallet, money, authority or continuity. Next R401 bounded named artifact. [Code](core-r04/wallet_gte_r400_obs_meta_decl.py) [test](core-r04/test_wallet_gte_r400_obs_meta_decl.py).

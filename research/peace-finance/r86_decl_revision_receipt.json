@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R86",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "28f3f42d73264336d5faab835b9220710798eb35",
+  "parent_fixture_blob": "4c75d758c0d7c56ff7c0a093217d541a312a8cd5",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R87 independent revision receipt evidence"
+}

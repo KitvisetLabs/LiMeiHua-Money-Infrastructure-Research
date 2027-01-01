@@ -380,3 +380,9 @@ jobs:
           python research/peace-finance/verify_r85.py
           python research/peace-finance/access/verify_r79.py
           python research/peace-finance/noncoercion/verify_r07.py
+
+      - name: Verify PEACE R86 ACCESS R80 and NONCOERCION R08
+        run: |
+          python research/peace-finance/verify_r86.py
+          python research/peace-finance/access/verify_r80.py
+          python research/peace-finance/noncoercion/verify_r08.py

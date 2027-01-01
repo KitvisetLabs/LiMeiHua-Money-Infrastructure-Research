@@ -1,0 +1,2 @@
+# ACCESS R80 independent revision receipt
+Kanutsanan Pongpanna · additive A · fictional receipt binds revision/declaration/source and retains 4/10–6/10 conditional interval; six adverse held. No actual individuals/funds/authority/access. Next R81 evidence. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) [WB RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r80_decl_revision_receipt.json) [verify](verify_r80.py).
