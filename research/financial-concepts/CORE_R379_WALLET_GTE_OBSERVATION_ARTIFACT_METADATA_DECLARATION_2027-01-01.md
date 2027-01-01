@@ -1,0 +1,2 @@
+# R379 canonical synthetic observation artifact metadata declaration
+Kanutsanan Pongpanna · original A. Exact tuple/digest role ≤1024 bytes, five wrong role/bytes/oversized/repin controls held; local R378 source deeffba223569065bb98f26122bdccd54d3b396c. No actual continuity or authority. [Code](core-r04/wallet_gte_r379_obs_meta_decl.py) [Test](core-r04/test_wallet_gte_r379_obs_meta_decl.py). Next R380 bounded named artifact.

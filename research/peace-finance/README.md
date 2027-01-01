@@ -179,3 +179,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R63](R63_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md) separate synthetic desk; [ARCH-R09](ARCH_R09_COUNTRY_INDICATOR_COHORT_RECONCILIATION_2027-01-01.md) primary country indicator reconciliation.
 
 - [PEACE-R64](R64_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md) separate synthetic desk; [ARCH-R10](ARCH_R10_COUNTRY_RANGE_AND_NOT_APPLICABLE_SCOPE_2027-01-01.md) primary country range and N/A scope.
+
+- [PEACE-R65](R65_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md) separate synthetic desk; [ARCH-R11](ARCH_R11_OBSERVED_DURATION_VS_PROJECTION_2027-01-01.md) primary duration/projection scope.
