@@ -133,3 +133,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R59](R59_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md) independent declaration revision toy only.
 
 - R380 / PEACE66 / ACCESS60 / ARCH12 independent outputs: [R60_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md](R60_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md). Synthetic controls held; country scope unresolved.
+
+- R381 / PEACE67 / ACCESS61 / ARCH13 independent outputs: [R61_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md](R61_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md). Synthetic holds; country header not actual cohort.

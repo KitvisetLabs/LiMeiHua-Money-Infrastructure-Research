@@ -799,3 +799,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R379](CORE_R379_WALLET_GTE_OBSERVATION_ARTIFACT_METADATA_DECLARATION_2027-01-01.md) canonical metadata declaration synthetic only.
 
 - R380 / PEACE66 / ACCESS60 / ARCH12 independent outputs: [CORE_R380_WALLET_GTE_OBSERVATION_DECLARATION_FILE_2027-01-01.md](CORE_R380_WALLET_GTE_OBSERVATION_DECLARATION_FILE_2027-01-01.md). Synthetic controls held; country scope unresolved.
+
+- R381 / PEACE67 / ACCESS61 / ARCH13 independent outputs: [CORE_R381_WALLET_GTE_OBSERVATION_DECLARATION_FILE_META_2027-01-01.md](CORE_R381_WALLET_GTE_OBSERVATION_DECLARATION_FILE_META_2027-01-01.md). Synthetic holds; country header not actual cohort.
