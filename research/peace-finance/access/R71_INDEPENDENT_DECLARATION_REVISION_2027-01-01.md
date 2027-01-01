@@ -1,0 +1,2 @@
+# ACCESS R71 independent declaration revision
+Kanutsanan Pongpanna · additive synthetic desk. R70 declaration revision2, eight held, toy4–6/10 rights-held1. No actual finance/participants/authority/peace. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/), [WB RPW](https://remittanceprices.worldbank.org/methodology). Next R72 receipt.

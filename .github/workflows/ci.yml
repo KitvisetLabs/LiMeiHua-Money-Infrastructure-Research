@@ -328,3 +328,8 @@ jobs:
         run: |
           python research/peace-finance/verify_r76.py
           python research/peace-finance/access/verify_r70.py
+
+      - name: Verify PEACE R77 and ACCESS R71 independent declaration revision
+        run: |
+          python research/peace-finance/verify_r77.py
+          python research/peace-finance/access/verify_r71.py
