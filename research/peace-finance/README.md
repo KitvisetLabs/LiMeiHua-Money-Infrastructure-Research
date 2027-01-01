@@ -250,3 +250,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - R411 / PEACE97 / ACCESS91 / ARCH43 / NONCOERCION19: distinct metadata, revision, scope and source-grounded comparator; next separate lanes.
 
 - R412 / PEACE98 / ACCESS92 / ARCH44 / NONCOERCION20: independent capsule, receipt, eligibility comparison, no actual authority/funds/peace.
+
+- R413 / PEACE99 / ACCESS93 / ARCH45 / NONCOERCION21: independent stat, receipt evidence, fee denominator; no actual funds/authority/peace.
