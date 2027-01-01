@@ -1,0 +1,2 @@
+# NONCOERCION R12 withdrawal declaration revision receipt
+Kanutsanan Pongpanna · additive A. Fictional independent receipt K binds revision4 and withdrawal; no extra visibility, no service restriction and 48h. Eleven held. No actual individuals/funds/authority/notice/peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R13 receipt evidence. [Fixture](r12_fixture.json) [verify](verify_r12.py).
