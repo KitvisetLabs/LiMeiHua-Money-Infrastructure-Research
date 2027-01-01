@@ -1,0 +1,31 @@
+{
+  "task": "LMH-PEACE-NONCOERCION-R09",
+  "parent": "888b0b1298b8b0cc27940e8796db72d12390b795",
+  "parent_fixture_blob": "dd79da23e289da63c55116cdebdd8e4f81787fc5",
+  "scope": "fictional withdrawal revision receipt evidence",
+  "request": {
+    "case_id": "toy-r03",
+    "revision": 3,
+    "declaration_role": "review-E",
+    "evidence_role": "review-D",
+    "receipt_role": "protected-intake",
+    "review_role": "review-C",
+    "visible_fields": [
+      "case_id",
+      "revision",
+      "withdrawal_received"
+    ],
+    "consent": "withdrawn",
+    "service_preserved": true,
+    "review_hours": 48,
+    "actual_notice_sent": null,
+    "revision_role": "review-F",
+    "revision_receipt_role": "review-G",
+    "revision_evidence_role": "review-H"
+  },
+  "actual_people": 0,
+  "actual_funds": null,
+  "actual_authority": null,
+  "empirical_peace": null,
+  "next": "R10 independent receipt evidence declaration"
+}

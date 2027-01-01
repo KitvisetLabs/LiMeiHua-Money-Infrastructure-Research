@@ -1,0 +1,2 @@
+# NONCOERCION R09 withdrawal revision receipt evidence
+Kanutsanan Pongpanna · additive A. Fictional role H independently checks receipt G and revision3, withdrawal unchanged, only minimized metadata; service and review deadline preserved. Twelve adverse held; no actual people/funds/notice/authority/peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R10 declaration. [Fixture](r09_fixture.json) [verify](verify_r09.py).

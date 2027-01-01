@@ -1,0 +1,2 @@
+# R401 bounded metadata declaration file
+Kanutsanan Pongpanna · original A · R400 CI53135950228 passed. Named local regular artifact <=1024 bytes with exact bytes/digest against R400; missing/wrong name/changed/oversize held. No actual wallet, funds, authority or continuity. Next R402 stat. [Code](core-r04/wallet_gte_r401_obs_meta_decl_file.py) [test](core-r04/test_wallet_gte_r401_obs_meta_decl_file.py).

@@ -1,0 +1,2 @@
+# ACCESS R81 independent revision receipt evidence
+Kanutsanan Pongpanna · additive A · fictional evidence current role, receipt/revision/source; six holds, conditional 4/10–6/10 only. No real funds/person/authority/access. Next R82 declaration. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) [WB RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r81_decl_revision_receipt_evidence.json) [verify](verify_r81.py).
