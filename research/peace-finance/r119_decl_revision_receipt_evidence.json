@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R119",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "afca1fb7615ad25b989f61078a3e36e6fe10ae83",
+  "parent_fixture_blob": "9f7366bc0fb5245aa297fd5fc5e5500d000a8426",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R120 declaration"
+}
