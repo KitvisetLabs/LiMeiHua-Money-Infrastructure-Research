@@ -1,0 +1,2 @@
+# NONCOERCION R10 withdrawal revision evidence declaration
+Kanutsanan Pongpanna · additive A. Fictional independent declaration I checks minimized evidence H exact revision3/withdrawal; no expansion or service restriction, review48h. Twelve adverse held. No actual people, funds, authority, notices or peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R11 revision. [Fixture](r10_fixture.json) [verify](verify_r10.py).
