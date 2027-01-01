@@ -283,3 +283,5 @@ Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_
 - R413 / PEACE99 / ACCESS93 / ARCH45 / NONCOERCION21: independent stat, receipt evidence, fee denominator; no actual funds/authority/peace.
 
 - R414 / PEACE100 / ACCESS94 / ARCH46 / NONCOERCION22: independent declaration, expense evidence, no actual authority/funds/peace.
+
+- R415 / PEACE101 / ACCESS95 / ARCH47 / NONCOERCION23 independent lanes; no actual authority/funds/peace.
