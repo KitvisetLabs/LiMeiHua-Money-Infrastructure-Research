@@ -1,0 +1,2 @@
+# NONCOERCION R14 withdrawal revision evidence declaration
+Kanutsanan Pongpanna · additive A. Fictional declaration M independently checks evidence L; exact revision4 and withdrawn consent, scope/service/48h unchanged. Twelve adverse held. No actual people, funds, authority, notice or peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R15 revision. [Fixture](r14_fixture.json) [verify](verify_r14.py).

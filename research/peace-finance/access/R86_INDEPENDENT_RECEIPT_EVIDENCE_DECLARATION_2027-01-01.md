@@ -1,0 +1,2 @@
+# ACCESS R86 independent receipt evidence declaration
+Kanutsanan Pongpanna · additive A · fictional exact role/source/evidence/receipt, six held, conditional 4/10–6/10. No actual money/person/authority/access. Next R87 revision. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) [WB RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r86_receipt_evidence_decl.json) [verify](verify_r86.py).

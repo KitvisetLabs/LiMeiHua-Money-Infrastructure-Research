@@ -1,0 +1,24 @@
+from pathlib import Path
+from hashlib import sha1,sha256
+import json
+here=Path(__file__).parent
+p=json.loads((here/"r14_fixture.json").read_text())
+raw=(here/"r13_fixture.json").read_bytes()
+assert sha1(b"blob "+str(len(raw)).encode()+b"\0"+raw).hexdigest()==p["parent_fixture_blob"]
+assert p["actual_people"]==0 and p["actual_funds"] is p["actual_authority"] is p["empirical_peace"] is None
+prior=json.loads(raw)["request"];base=p["request"]
+assert prior["revision"]==base["revision"]==4 and prior["consent"]==base["consent"]=="withdrawn"
+def enc(c):return json.dumps(c,sort_keys=True,separators=(",",":")).encode()
+def digest(c):return sha256(enc(c)).hexdigest()
+wanted=dict(base,current_revision_evidence_digest=digest(prior));want=digest(wanted)
+def check(c,pin):
+    if type(c) is not dict or set(c)!=set(wanted) or digest(c)!=pin:return "held_scope"
+    if c["service_preserved"] is not True or type(c["review_hours"]) is not int or c["review_hours"]!=48:return "held_restriction"
+    if (c["next_revision_declaration_role"],c["next_revision_evidence_role"],c["next_revision_receipt_role"],c["next_revision_role"],c["revision_declaration_role"],c["revision_evidence_role"],c["revision_receipt_role"],c["revision_role"],c["declaration_role"],c["evidence_role"],c["receipt_role"],c["review_role"])!=("review-M","review-L","review-K","review-J","review-I","review-H","review-G","review-F","review-E","review-D","protected-intake","review-C") or c["visible_fields"]!=["case_id","revision","withdrawal_received"]:return "held_privacy"
+    if type(c["revision"]) is not int or c["revision"]!=4 or c["case_id"]!="toy-r03" or c["consent"]!="withdrawn" or c["actual_notice_sent"] is not None or c["current_revision_evidence_digest"]!=digest(prior) or pin!=want:return "held_scope"
+    return "matched_synthetic_only"
+assert check(wanted,want)=="matched_synthetic_only"
+for key,value,expected in (("revision",3,"held_scope"),("revision",True,"held_scope"),("consent","silence","held_scope"),("current_revision_evidence_digest","wrong","held_scope"),("next_revision_declaration_role","review-L","held_privacy"),("next_revision_declaration_role","decision-A","held_privacy"),("next_revision_declaration_role","review-C","held_privacy"),("visible_fields",["case_id","revision","withdrawal_received","complaint_text"],"held_privacy"),("service_preserved",False,"held_restriction"),("review_hours",72,"held_restriction"),("actual_notice_sent",True,"held_scope")):
+    c=dict(wanted);c[key]=value;assert check(c,digest(c))==expected
+assert check(wanted,"wrong")=="held_scope"
+print("NONCOERCION R14: independent withdrawal revision receipt evidence declaration, twelve held, fictional.")
