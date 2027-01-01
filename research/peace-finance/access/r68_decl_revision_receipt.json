@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R68",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "d7136eb41562fadf9828efd6d9ef5cf28ce84ca1",
+  "parent_fixture_blob": "b76dacd75b1d259326e7249039afb627eab7cc81",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R69 independent revision receipt evidence"
+}
