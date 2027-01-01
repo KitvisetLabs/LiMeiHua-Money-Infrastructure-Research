@@ -1,0 +1,2 @@
+# NONCOERCION R15 independent evidence declaration revision
+Kanutsanan Pongpanna · additive A. Fictional distinct revision5 role N binds previous declaration4 while withdrawal, minimized metadata, service and 48h stay unchanged; twelve adverse held. No actual funds/person/authority/notice/peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R16 receipt. [Fixture](r15_fixture.json) [verify](verify_r15.py).
