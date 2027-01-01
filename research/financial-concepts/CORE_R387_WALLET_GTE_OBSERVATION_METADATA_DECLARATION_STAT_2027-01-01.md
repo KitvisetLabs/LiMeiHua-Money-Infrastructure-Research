@@ -1,0 +1,2 @@
+# R387 separate synthetic declaration artifact stat (original A)
+Kanutsanan Pongpanna · 2027-01-01 UTC/ICT. R386 CI53120894158 passed. Exact pre/post stat tuple size,mtime ns,inode,device and inherited bounded artifact byte scope. Four field changes, bool/list denied. Not production race guarantee; no real funds, wallet authority, custody or continuity. [Python stat](https://docs.python.org/3/library/os.html#os.stat_result). Next R388 independent declaration.

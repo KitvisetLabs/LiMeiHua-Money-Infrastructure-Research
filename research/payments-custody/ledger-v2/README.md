@@ -793,3 +793,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R385 / PEACE71 / ACCESS65 / ARCH17 independent outputs: [CORE_R385_WALLET_GTE_OBSERVATION_STAT_METADATA_DECLARATION_2027-01-01.md](../../financial-concepts/CORE_R385_WALLET_GTE_OBSERVATION_STAT_METADATA_DECLARATION_2027-01-01.md). Synthetic holds; retention and training scopes separate.
 
 - R386 / PEACE72 / ACCESS66 / ARCH18 independent outputs: [CORE_R386_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md](../../financial-concepts/CORE_R386_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md). Synthetic holds; formal versus narrative duration distinct.
+
+- R387 / PEACE73 / ACCESS67 / ARCH19 independent outputs: [CORE_R387_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_STAT_2027-01-01.md](../../financial-concepts/CORE_R387_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_STAT_2027-01-01.md). Synthetic holds; approval not implementation.

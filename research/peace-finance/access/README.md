@@ -145,3 +145,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - R385 / PEACE71 / ACCESS65 / ARCH17 independent outputs: [R65_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md](R65_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md). Synthetic holds; retention and training scopes separate.
 
 - R386 / PEACE72 / ACCESS66 / ARCH18 independent outputs: [R66_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md](R66_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md). Synthetic holds; formal versus narrative duration distinct.
+
+- R387 / PEACE73 / ACCESS67 / ARCH19 independent outputs: [R67_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md](R67_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md). Synthetic holds; approval not implementation.
