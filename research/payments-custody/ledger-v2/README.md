@@ -913,3 +913,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R281 A: core445, PEACE131, ACCESS125, ARCH77, NONCOERCION53; distinct next446/132/126/78/54.
 
 - R282 A: core446, PEACE132, ACCESS126, ARCH78, NONCOERCION54; distinct next447/133/127/79/55.
+
+- R283 A: core447, PEACE133, ACCESS127, ARCH79, NONCOERCION55; next448/134/128/80/56.
