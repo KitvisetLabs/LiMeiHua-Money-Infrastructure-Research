@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R101",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "c11f404aa6ddb9a47f91709fb2d63903f0719d5e",
+  "parent_fixture_blob": "2dcd584055afaabaf82b1a886253668d11425c0e",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R102 declaration"
+}

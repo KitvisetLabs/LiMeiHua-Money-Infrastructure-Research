@@ -281,3 +281,5 @@ Use the [Financial Concepts Research Hub](research/financial-concepts/README.md)
 - R255 A: core419, PEACE105, ACCESS99, ARCH51, NONCOERCION27; distinct next420/106/100/52/28.
 
 - R256 A: core420, PEACE106, ACCESS100, ARCH52, NONCOERCION28; distinct next421/107/101/53/29.
+
+- R257 A: core421, PEACE107, ACCESS101, ARCH53, NONCOERCION29; distinct next422/108/102/54/30.
