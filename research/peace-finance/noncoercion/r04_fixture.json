@@ -1,0 +1,26 @@
+{
+  "task": "LMH-PEACE-NONCOERCION-R04",
+  "parent": "2af622e7ff721a428694ec40333c43607df98843",
+  "parent_fixture_blob": "7c12186b4b374aaf0131ffdfc22c9e4e662a2567",
+  "scope": "fictional consent withdrawal receipt",
+  "request": {
+    "case_id": "toy-r03",
+    "revision": 2,
+    "consent": "withdrawn",
+    "receipt_role": "protected-intake",
+    "review_role": "review-C",
+    "visibility": [
+      "protected-intake",
+      "review-C"
+    ],
+    "scope_change": "none",
+    "service_preserved": true,
+    "review_hours": 48,
+    "actual_notice_sent": null
+  },
+  "actual_people": 0,
+  "actual_funds": null,
+  "actual_authority": null,
+  "empirical_peace": null,
+  "next": "R05 independent withdrawal receipt evidence"
+}

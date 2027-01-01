@@ -1,0 +1,2 @@
+# ACCESS R76 independent revision receipt
+Kanutsanan Pongpanna · additive A · fictional receipt binds exact revision/declaration source, preserves 4/10–6/10 interval, six adverse held, no real authority/funds/access. Next R77 evidence. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) [WB RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r76_decl_revision_receipt.json) [verify](verify_r76.py).

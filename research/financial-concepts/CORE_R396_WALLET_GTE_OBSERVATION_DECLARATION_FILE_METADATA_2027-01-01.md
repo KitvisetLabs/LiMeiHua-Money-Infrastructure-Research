@@ -1,0 +1,2 @@
+# R396 bounded artifact metadata observation
+Kanutsanan Pongpanna · original A · R395 CI53130390820 passed. Named artifact before/after exact size/mtime/inode/device; four changed fields, bool and list held. No actual money, wallet, authority or continuity. Next R397 independent metadata declaration. [Code](core-r04/wallet_gte_r396_obs_decl_file_meta.py) [test](core-r04/test_wallet_gte_r396_obs_decl_file_meta.py).
