@@ -799,3 +799,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R388 / PEACE74 / ACCESS68 / ARCH20 independent outputs: [CORE_R388_WALLET_GTE_OBSERVATION_STAT_METADATA_DECLARATION_2027-01-01.md](../../financial-concepts/CORE_R388_WALLET_GTE_OBSERVATION_STAT_METADATA_DECLARATION_2027-01-01.md). Synthetic holds; direct and indirect reach distinguished.
 
 - R389 / PEACE75 / ACCESS69 / ARCH21 independent outputs: [CORE_R389_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md](../../financial-concepts/CORE_R389_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md). Synthetic holds; estimated reach separate.
+
+- R390 / PEACE76 / ACCESS70 / ARCH22 independent outputs: [CORE_R390_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_STAT_2027-01-01.md](../../financial-concepts/CORE_R390_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_STAT_2027-01-01.md). Synthetic holds; estimator and overlap separated.

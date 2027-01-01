@@ -1,0 +1,2 @@
+# R390 separate synthetic declaration artifact stat (original A)
+Kanutsanan Pongpanna · 2027-01-01. R389 CI53123939818 and supplementary ethics CI53124458469 passed. Exact pre/post stat tuple size,mtime ns,inode,device and inherited named bounded artifact. Four changed fields, bool/list refused. Not production race guarantee; no actual funds, authority, custody or continuity. [Python stat](https://docs.python.org/3/library/os.html#os.stat_result). Next R391 independent declaration.
