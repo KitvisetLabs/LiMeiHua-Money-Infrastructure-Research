@@ -17,3 +17,5 @@ Kanutsanan Pongpanna · 2027-01-01 UTC/ICT · แนวจริยธรรม�
 กรณีออกแบบสมมติ ผู้ให้ทุนถามผู้ขอรับบริการว่าจะบริจาคกลับให้โครงการหรือไม่ หากเขาเงียบ ต้องไม่มีการหักเงิน ผูกคำมั่น หรือเปลี่ยนลำดับสิทธิ การรับบริการและการบริจาคเป็นคนละการตัดสินใจ ทดสอบกรณีไม่ตอบ ปฏิเสธ และถอนความยินยอมแยกกัน ตรวจว่าสิทธิพื้นฐานยังเหมือนเดิมและไม่มีการตอบโต้
 
 แนวคิดเรื่องทรัพย์เดินทางเข้าหาผู้สำรวมเป็นส่วนหนึ่งของปรัชญาโลกาธิบดี ยังไม่มีผลการเงินที่ยืนยันจากบันทึกนี้ ห้ามใช้เป็นประมาณการรายรับ หลักประกันผลตอบแทน หรือเหตุเรียกเก็บเงิน
+
+**Owner central source (17:29 ICT):** [ไม่ครอบงำ ไม่ด้อยค่า และศักดิ์ศรีมนุษย์](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/d07787b011623dc0c023ef5d077d63b0963b283f/research/integration/OWNER_PARAMI_NONCOERCION_DIGNITY_2027-01-01.md), exact blob `6f6b9339f39668272cf5b9a08bd70e0466ba65b1`. Verified directly. Anti-exploitation, equal dignity, freedom to decline and independent appeal; no inferred intent, spiritual rank, retaliation, financial privilege or causal efficacy.
