@@ -199,3 +199,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - R412 / PEACE98 / ACCESS92 / ARCH44 / NONCOERCION20: independent capsule, receipt, eligibility comparison, no actual authority/funds/peace.
 
 - R413 / PEACE99 / ACCESS93 / ARCH45 / NONCOERCION21: independent stat, receipt evidence, fee denominator; no actual funds/authority/peace.
+
+- R414 / PEACE100 / ACCESS94 / ARCH46 / NONCOERCION22: independent declaration, expense evidence, no actual authority/funds/peace.
