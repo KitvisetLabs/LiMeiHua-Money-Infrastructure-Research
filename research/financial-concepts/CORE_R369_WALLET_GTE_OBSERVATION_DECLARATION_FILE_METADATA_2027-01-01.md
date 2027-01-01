@@ -1,0 +1,2 @@
+# R369 metadata observation before and after bounded file check
+Kanutsanan Pongpanna · original A. Exact device/inode/size/mtime metadata before and after R368 validation; six field/boolean/wrong-file negatives. This is a local synthetic observation, not race-proof continuity or authority. Source R368 55d45e37cd4fc20b08c9a113f71365764619cd7d. [Code](core-r04/wallet_gte_r369_obs_decl_file_meta.py) [Test](core-r04/test_wallet_gte_r369_obs_decl_file_meta.py). Next R370 canonical metadata declaration.

@@ -159,3 +159,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R53](R53_EVIDENCE_DECLARATION_REVISION_2026-12-31.md) evidence declaration revision desk only.
 
 - [PEACE-R54](R54_EVIDENCE_DECLARATION_REVISION_RECEIPT_2026-12-31.md) evidence declaration revision receipt desk only.
+
+- [PEACE-R55](R55_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md) independent receipt evidence desk only; [ARCH-R01](ARCH_R01_POOLED_FUNDS_DENOMINATORS_2027-01-01.md) separate primary-source architecture.

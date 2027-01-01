@@ -191,3 +191,5 @@ Start from [LMH-SCOPE-R01](research/financial-concepts/OWNER_INTENT_AND_HANDOFF_
 - [Original R367](research/financial-concepts/CORE_R367_WALLET_GTE_FILE_OBSERVATION_DECLARATION_2026-12-31.md); [PEACE-R53](research/peace-finance/R53_EVIDENCE_DECLARATION_REVISION_2026-12-31.md); [ACCESS-R47](research/peace-finance/access/R47_INDEPENDENT_EVIDENCE_DECLARATION_REVISION_2026-12-31.md) independent synthetic scopes.
 
 - [Original R368](research/financial-concepts/CORE_R368_WALLET_GTE_FILE_OBSERVATION_DECLARATION_FILE_2026-12-31.md); [PEACE-R54](research/peace-finance/R54_EVIDENCE_DECLARATION_REVISION_RECEIPT_2026-12-31.md); [ACCESS-R48](research/peace-finance/access/R48_EVIDENCE_DECLARATION_REVISION_RECEIPT_2026-12-31.md) independent synthetic scopes.
+
+- [Original R369](research/financial-concepts/CORE_R369_WALLET_GTE_OBSERVATION_DECLARATION_FILE_METADATA_2027-01-01.md); [PEACE-R55](research/peace-finance/R55_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md); [ACCESS-R49](research/peace-finance/access/R49_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md); [ARCH-R01](research/peace-finance/ARCH_R01_POOLED_FUNDS_DENOMINATORS_2027-01-01.md) independent scopes.
