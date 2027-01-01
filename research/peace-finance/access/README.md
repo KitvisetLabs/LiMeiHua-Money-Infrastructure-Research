@@ -149,3 +149,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - R387 / PEACE73 / ACCESS67 / ARCH19 independent outputs: [R67_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md](R67_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md). Synthetic holds; approval not implementation.
 
 - R388 / PEACE74 / ACCESS68 / ARCH20 independent outputs: [R68_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md](R68_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md). Synthetic holds; direct and indirect reach distinguished.
+
+- R389 / PEACE75 / ACCESS69 / ARCH21 independent outputs: [R69_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md](R69_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md). Synthetic holds; estimated reach separate.
