@@ -1,0 +1,2 @@
+# NONCOERCION R11 independent evidence declaration revision
+Kanutsanan Pongpanna · additive A. Fictional revision4 declaration J binds prior revision3, withdrawal remains, restricted metadata/service and 48h unchanged; twelve adverse held. No actual persons/funds/authority/notice/peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R12 receipt. [Fixture](r11_fixture.json) [verify](verify_r11.py).

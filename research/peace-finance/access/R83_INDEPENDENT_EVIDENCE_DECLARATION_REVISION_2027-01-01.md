@@ -1,0 +1,2 @@
+# ACCESS R83 independent declaration revision
+Kanutsanan Pongpanna · additive A · fictional independent revision2, eight held, 4/10–6/10 conditional. No actual person/funds/authority/access. Next R84 receipt. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) [WB RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r83_evidence_decl_revision.json) [verify](verify_r83.py).
