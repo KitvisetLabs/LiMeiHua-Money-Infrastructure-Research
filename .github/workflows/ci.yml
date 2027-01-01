@@ -333,3 +333,8 @@ jobs:
         run: |
           python research/peace-finance/verify_r77.py
           python research/peace-finance/access/verify_r71.py
+
+      - name: Verify PEACE R78 and ACCESS R72 independent revision receipt
+        run: |
+          python research/peace-finance/verify_r78.py
+          python research/peace-finance/access/verify_r72.py
