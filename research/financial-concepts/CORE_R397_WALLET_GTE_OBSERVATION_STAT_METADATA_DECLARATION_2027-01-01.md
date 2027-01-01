@@ -1,0 +1,2 @@
+# R397 independent metadata declaration
+Kanutsanan Pongpanna · original A · R396 CI53131350438 passed. Exact declared current observation tuple, role, parent digest, canonical bounded bytes; altered role/digest/tuple/bytes held. No actual wallet, funds, authority or continuity. Next R398 bounded named artifact. [Code](core-r04/wallet_gte_r397_obs_meta_decl.py) [test](core-r04/test_wallet_gte_r397_obs_meta_decl.py).

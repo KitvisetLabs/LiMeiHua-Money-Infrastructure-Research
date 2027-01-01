@@ -1,0 +1,2 @@
+# ACCESS R77 independent revision receipt evidence
+Kanutsanan Pongpanna · additive A · fictional independent receipt evidence exact scope keeps 4/10–6/10 interval and six holds. No actual money, people, authority or access. Next R78 declaration. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) [WB RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r77_decl_revision_receipt_evidence.json) [verify](verify_r77.py).
