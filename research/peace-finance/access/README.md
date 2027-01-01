@@ -159,3 +159,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - R392 / PEACE78 / ACCESS72 / ARCH24 independent outputs: [R72_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md](R72_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md). Synthetic holds; agency count and survey denominator distinct.
 
 - R393 / PEACE79 / ACCESS73 / ARCH25 / NONCOERCION01 independent outputs: [R73_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md](R73_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md). Synthetic holds; agency and survey scope distinct.
+
+- R394 / PEACE80 / ACCESS74 / ARCH26 / NONCOERCION02 independent outputs: [R74_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md](R74_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md). Synthetic holds; survey item scope distinct.

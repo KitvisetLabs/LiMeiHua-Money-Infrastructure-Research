@@ -1,0 +1,25 @@
+{
+  "task": "LMH-PEACE-NONCOERCION-R02",
+  "parent": "c02d124b8c245608a278957f5190890a6a7b929a",
+  "parent_fixture_blob": "8da68083dcd7a5047e359a65798ad1317eaba9c4",
+  "scope": "fictional reviewer conflict and confidential intake desk",
+  "request": {
+    "case_id": "toy-r02",
+    "challenged_role": "decision-A",
+    "independent_reviewer": "review-B",
+    "alternate_reviewer": "review-C",
+    "intake_role": "protected-intake",
+    "permitted_visibility": [
+      "protected-intake",
+      "review-B"
+    ],
+    "consent_to_share": false,
+    "service_preserved": true,
+    "review_hours": 48
+  },
+  "actual_people": 0,
+  "actual_funds": null,
+  "actual_authority": null,
+  "empirical_peace": null,
+  "next": "R03 independent route fallback and consent-scope change"
+}
