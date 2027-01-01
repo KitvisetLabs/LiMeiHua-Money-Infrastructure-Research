@@ -805,3 +805,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R391 / PEACE77 / ACCESS71 / ARCH23 independent outputs: [CORE_R391_WALLET_GTE_OBSERVATION_STAT_METADATA_DECLARATION_2027-01-01.md](../../financial-concepts/CORE_R391_WALLET_GTE_OBSERVATION_STAT_METADATA_DECLARATION_2027-01-01.md). Synthetic holds; guidance edition scopes distinct.
 
 - R392 / PEACE78 / ACCESS72 / ARCH24 independent outputs: [CORE_R392_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md](../../financial-concepts/CORE_R392_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_FILE_2027-01-01.md). Synthetic holds; agency count and survey denominator distinct.
+
+- R393 / PEACE79 / ACCESS73 / ARCH25 / NONCOERCION01 independent outputs: [CORE_R393_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_STAT_2027-01-01.md](../../financial-concepts/CORE_R393_WALLET_GTE_OBSERVATION_METADATA_DECLARATION_STAT_2027-01-01.md). Synthetic holds; agency and survey scope distinct.

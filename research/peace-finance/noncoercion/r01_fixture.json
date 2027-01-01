@@ -1,0 +1,54 @@
+{
+  "task": "LMH-PEACE-NONCOERCION-R01",
+  "parent": "ea6f184ee3b0350b6d2552dc3ba80a0ee471fac0",
+  "scope": "fictional matched policy desk only",
+  "cases": [
+    {
+      "choice": "opt_in",
+      "consent": true,
+      "eligible": true,
+      "review_hours": 48,
+      "route": "independent",
+      "complaint": false,
+      "service": true,
+      "intake_visible_to_challenged": false
+    },
+    {
+      "choice": "decline",
+      "consent": false,
+      "eligible": true,
+      "review_hours": 48,
+      "route": "independent",
+      "complaint": false,
+      "service": true,
+      "intake_visible_to_challenged": false
+    },
+    {
+      "choice": "silence",
+      "consent": false,
+      "eligible": true,
+      "review_hours": 48,
+      "route": "independent",
+      "complaint": false,
+      "service": true,
+      "intake_visible_to_challenged": false
+    }
+  ],
+  "complaint_rate_example": [
+    {
+      "eligible": 100,
+      "reported": 5,
+      "accessible": 100
+    },
+    {
+      "eligible": 100,
+      "reported": 5,
+      "accessible": 25
+    }
+  ],
+  "actual_people": 0,
+  "actual_funds": null,
+  "actual_authority": null,
+  "empirical_peace": null,
+  "next": "R02 independent reviewer conflict and confidential intake scope"
+}
