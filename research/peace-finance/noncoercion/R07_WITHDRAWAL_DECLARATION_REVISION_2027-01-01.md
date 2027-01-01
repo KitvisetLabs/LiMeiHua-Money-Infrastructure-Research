@@ -1,0 +1,2 @@
+# NONCOERCION R07 withdrawal declaration revision
+Kanutsanan Pongpanna · additive A. Fictional distinct revision role F binds revision3 to prior declaration2 while withdrawal and restricted visibility/service remain unchanged. Twelve adverses held, no real people/funds/authority/notice/peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R08 receipt. [Fixture](r07_fixture.json) [verify](verify_r07.py).
