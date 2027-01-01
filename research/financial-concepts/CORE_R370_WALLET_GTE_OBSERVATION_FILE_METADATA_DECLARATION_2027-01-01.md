@@ -1,0 +1,2 @@
+# R370 bounded canonical observation file metadata declaration
+Kanutsanan Pongpanna · original A. Exact tuple/digest role ≤1024, five wrong role/bytes/oversize/repinned digest/stat controls. Local source R369 92d29ec67f28e7e249e869e3de6cc562aeb44d69. No actual continuity or authority. [Code](core-r04/wallet_gte_r370_obs_meta_decl.py) [Test](core-r04/test_wallet_gte_r370_obs_meta_decl.py). Next R371 named bounded file.

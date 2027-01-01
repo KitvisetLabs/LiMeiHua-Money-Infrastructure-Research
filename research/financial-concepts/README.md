@@ -777,3 +777,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - [R368](CORE_R368_WALLET_GTE_FILE_OBSERVATION_DECLARATION_FILE_2026-12-31.md) bounded named observation declaration synthetic only.
 
 - [R369](CORE_R369_WALLET_GTE_OBSERVATION_DECLARATION_FILE_METADATA_2027-01-01.md) synthetic metadata pre/post.
+
+- [R370](CORE_R370_WALLET_GTE_OBSERVATION_FILE_METADATA_DECLARATION_2027-01-01.md) bounded canonical metadata declaration synthetic only.
