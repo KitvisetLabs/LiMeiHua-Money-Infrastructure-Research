@@ -1,0 +1,2 @@
+# R371 bounded named file metadata declaration
+Kanutsanan Pongpanna · original A synthetic. Named file ≤1024 bytes, no symlink, exact caller bytes/digest and prior canonical statement; six adverse controls. R370 source a8583f28f4a08da0c9cdb2d438c296325374eab0. No actual continuity or authority. [Code](core-r04/wallet_gte_r371_obs_meta_decl_file.py) [Test](core-r04/test_wallet_gte_r371_obs_meta_decl_file.py). Next R372 metadata observation.

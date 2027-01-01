@@ -163,3 +163,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - [PEACE-R55](R55_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md) independent receipt evidence desk only; [ARCH-R01](ARCH_R01_POOLED_FUNDS_DENOMINATORS_2027-01-01.md) separate primary-source architecture.
 
 - [PEACE-R56](R56_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md) separate synthetic desk; [ARCH-R02](ARCH_R02_FUNDING_OUTPUT_DENOMINATORS_2027-01-01.md) source comparison.
+
+- [PEACE-R57](R57_INDEPENDENT_EVIDENCE_DECLARATION_REVISION_2027-01-01.md) separate synthetic desk; [ARCH-R03](ARCH_R03_CSO_SURVEY_CONTINUITY_DENOMINATORS_2027-01-01.md) actual scoped survey source.
