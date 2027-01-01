@@ -1,0 +1,41 @@
+{
+  "task": "LMH-PEACE-NONCOERCION-R19",
+  "parent": "b7a1a3c2a161bdcf668d9a66557873fdd6e25279",
+  "parent_fixture_blob": "a78e22c1b32453caa6ecd620d8c3ef1a4d9767a2",
+  "scope": "fictional withdrawal revision receipt evidence declaration",
+  "request": {
+    "case_id": "toy-r03",
+    "revision": 6,
+    "declaration_role": "review-E",
+    "evidence_role": "review-D",
+    "receipt_role": "protected-intake",
+    "review_role": "review-C",
+    "visible_fields": [
+      "case_id",
+      "revision",
+      "withdrawal_received"
+    ],
+    "consent": "withdrawn",
+    "service_preserved": true,
+    "review_hours": 48,
+    "actual_notice_sent": null,
+    "revision_role": "review-F",
+    "revision_receipt_role": "review-G",
+    "revision_evidence_role": "review-H",
+    "revision_declaration_role": "review-I",
+    "next_revision_role": "review-J",
+    "next_revision_receipt_role": "review-K",
+    "next_revision_evidence_role": "review-L",
+    "next_revision_declaration_role": "review-M",
+    "final_revision_role": "review-N",
+    "final_revision_receipt_role": "review-O",
+    "final_revision_evidence_role": "review-P",
+    "final_revision_declaration_role": "review-Q",
+    "new_revision_role": "review-R"
+  },
+  "actual_people": 0,
+  "actual_funds": null,
+  "actual_authority": null,
+  "empirical_peace": null,
+  "next": "R20 receipt"
+}
