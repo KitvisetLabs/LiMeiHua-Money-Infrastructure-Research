@@ -1,0 +1,2 @@
+# R410 bounded metadata declaration file
+Kanutsanan Pongpanna · original A · R409 CI53148010185 passed. Named synthetic local regular artifact <=1024 bytes; exact raw/digest and prior declaration, missing/wrong name/mutation/oversize held. No actual money/authority/wallet/continuity. Next R411 stat. [Code](core-r04/wallet_gte_r410_obs_meta_decl_file.py) [test](core-r04/test_wallet_gte_r410_obs_meta_decl_file.py).

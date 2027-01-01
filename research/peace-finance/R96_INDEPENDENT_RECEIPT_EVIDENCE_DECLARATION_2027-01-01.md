@@ -1,0 +1,2 @@
+# PEACE R96 independent receipt evidence declaration
+Kanutsanan Pongpanna · additive A · fictional exact role/evidence/receipt/source, six held, unresolved. No real funds/person/authority/peace. Next R97 revision. [UN PBF](https://mptf.undp.org/sites/default/files/documents/2025-12/revised_tor_final_2024.pdf#page=6) [IDA FCV](https://ida.worldbank.org/en/financing/resource-management/fcv-envelope) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. [Fixture](r96_receipt_evidence_decl.json) [verify](verify_r96.py).

@@ -1,0 +1,2 @@
+# NONCOERCION R18 independent withdrawal revision evidence declaration
+Kanutsanan Pongpanna · additive A. Fictional independent role Q checks evidence P; revision5, withdrawal, minimized visibility and service unchanged; twelve adverse held. No actual funds/person/authority/notice/peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R19 revision. [Fixture](r18_fixture.json) [verify](verify_r18.py).

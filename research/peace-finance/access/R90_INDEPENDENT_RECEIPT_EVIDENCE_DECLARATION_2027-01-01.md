@@ -1,0 +1,2 @@
+# ACCESS R90 independent receipt evidence declaration
+Kanutsanan Pongpanna · additive A · fictional exact role/evidence/receipt/source, six held, conditional4/10–6/10. No actual funds/person/authority/access. Next R91 revision. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) [WB RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r90_receipt_evidence_decl.json) [verify](verify_r90.py).
