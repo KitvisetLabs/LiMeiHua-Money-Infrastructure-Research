@@ -1,0 +1,35 @@
+{
+  "task": "LMH-PEACE-NONCOERCION-R13",
+  "parent": "8559dac1901f91c3985b1657165a6aedc7a679a5",
+  "parent_fixture_blob": "a3a21d888e0c29767a434bf9b91639bad6ed9cdc",
+  "scope": "fictional withdrawal declaration revision receipt evidence",
+  "request": {
+    "case_id": "toy-r03",
+    "revision": 4,
+    "declaration_role": "review-E",
+    "evidence_role": "review-D",
+    "receipt_role": "protected-intake",
+    "review_role": "review-C",
+    "visible_fields": [
+      "case_id",
+      "revision",
+      "withdrawal_received"
+    ],
+    "consent": "withdrawn",
+    "service_preserved": true,
+    "review_hours": 48,
+    "actual_notice_sent": null,
+    "revision_role": "review-F",
+    "revision_receipt_role": "review-G",
+    "revision_evidence_role": "review-H",
+    "revision_declaration_role": "review-I",
+    "next_revision_role": "review-J",
+    "next_revision_receipt_role": "review-K",
+    "next_revision_evidence_role": "review-L"
+  },
+  "actual_people": 0,
+  "actual_funds": null,
+  "actual_authority": null,
+  "empirical_peace": null,
+  "next": "R14 independent evidence declaration"
+}

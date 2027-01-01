@@ -1,0 +1,2 @@
+# NONCOERCION R13 independent withdrawal revision receipt evidence
+Kanutsanan Pongpanna · additive A. Fictional role L checks receipt K, unchanged revision4/withdrawal, minimized metadata, service and 48h unchanged. Twelve adverse held. No actual people/funds/authority/notice/peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R14 declaration. [Fixture](r13_fixture.json) [verify](verify_r13.py).
