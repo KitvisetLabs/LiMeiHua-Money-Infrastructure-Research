@@ -1,0 +1,2 @@
+# R378 synthetic metadata declaration artifact observation
+Kanutsanan Pongpanna · original A. Device/inode/size/mtime before and after R377 validation, six field/boolean/wrong-name holds. Not full race protection, actual continuity or authority. R377 source 3e947db854901377ec1740e9f2848ec2e36f8960. [Code](core-r04/wallet_gte_r378_obs_decl_file_meta.py) [Test](core-r04/test_wallet_gte_r378_obs_decl_file_meta.py). Next R379 canonical declaration.
