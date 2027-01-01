@@ -273,3 +273,8 @@ jobs:
         run: python3 research/peace-finance/verify_r65.py
       - name: Verify LMH PEACE ACCESS R59 declaration revision
         run: python3 research/peace-finance/access/verify_r59.py
+
+      - name: Verify PEACE R66 and ACCESS R60 independent revision receipts
+        run: |
+          python research/peace-finance/verify_r66.py
+          python research/peace-finance/access/verify_r60.py

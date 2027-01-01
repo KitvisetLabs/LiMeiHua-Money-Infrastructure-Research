@@ -1,0 +1,410 @@
+from pathlib import Path
+from fractions import Fraction as F
+import json,hashlib
+h=Path(__file__).parent
+p=json.loads((h/"r60_decl_revision_receipt.json").read_text(encoding="utf-8"))
+r=(h/"r59_evidence_decl_revision.json").read_bytes();assert hashlib.sha1(b"blob "+str(len(r)).encode()+b"\0"+r).hexdigest()==p["parent_fixture_blob"]
+prior=json.loads(r)
+assert prior["rights_held"]==p["rights_held"]==1
+assert p["actual_people"]==0 and p["actual_finance"] is p["actual_access"] is p["actual_mean"] is p["empirical_peace_effect"] is None
+def entry(role,values,revision):
+    return {"role":role,"values":values,"revision":revision,"source":p["parent_fixture_blob"],"scope":"toy-target-10/common-exclusion-count"}
+a=entry("fictional-evidence-a",[0,1],2);b=entry("fictional-evidence-b",[1,2],3)
+def correlate(a,b):
+    if not a or not b:return "held_missing"
+    if [a["role"],b["role"]]!=["fictional-evidence-a","fictional-evidence-b"] or any(v["source"]!=p["parent_fixture_blob"] or v["scope"]!="toy-target-10/common-exclusion-count" for v in (a,b)):return "held_scope"
+    if any(type(v["revision"]) is not int for v in (a,b)) or [a["revision"],b["revision"]]!=[2,3]:return "held_stale"
+    if any(not v["values"] or any(type(c) is not int or not 0<=c<=2 for c in v["values"]) for v in (a,b)):return "held_invalid"
+    cs=set(a["values"])&set(b["values"])
+    if not cs:return "held_conflict"
+    return F(min(3+c for c in cs),10),F(max(min(6,5+c) for c in cs),10)
+def enc(record):return json.dumps(record,sort_keys=True,separators=(",",":")).encode()
+def pin(record):return hashlib.sha256(enc(record)).hexdigest()
+expected_a,expected_b=pin(a),pin(b)
+def checked(a,b,pa,pb):
+    if not a or not b:return "held_missing"
+    if pin(a)!=pa or pin(b)!=pb or pa!=expected_a or pb!=expected_b:return "held_digest"
+    return correlate(a,b)
+def reference(role,revision,digest):
+    return {"scope":"fictional-expected-role-revision","role":role,"revision":revision,"digest":digest,"source":p["parent_fixture_blob"]}
+ra=reference(a["role"],2,expected_a);rb=reference(b["role"],3,expected_b)
+rpa,rpb=pin(ra),pin(rb)
+def scoped(a,b,ra,rb,pa,pb):
+    if not ra or not rb:return "held_missing"
+    if ra!=reference("fictional-evidence-a",2,expected_a) or rb!=reference("fictional-evidence-b",3,expected_b) or pin(ra)!=pa or pin(rb)!=pb or pa!=rpa or pb!=rpb:return "held_reference"
+    if type(ra["revision"]) is not int or type(rb["revision"]) is not int:return "held_reference"
+    return checked(a,b,ra["digest"],rb["digest"])
+def declaration(ra_pin,rb_pin,source,revision):
+    return {"scope":"fictional-independent-expected-revision-declaration","role":"fictional-declaration-desk","references":[ra_pin,rb_pin],"source":source,"revision":revision}
+expected=declaration(rpa,rpb,p["parent_fixture_blob"],1);ed=pin(expected)
+def declared(a,b,ra,rb,pa,pb,decl,dp):
+    if decl is None:return "held_missing"
+    if decl!=expected or type(decl["revision"]) is not int or dp!=ed or pin(decl)!=dp:return "held_declaration"
+    return scoped(a,b,ra,rb,pa,pb)
+def candidate_record(role,decl_digest,candidate_digests):
+    return {"scope":"fictional-candidate-evidence-link","role":role,"decl_digest":decl_digest,"candidate_digests":candidate_digests,"source":p["parent_fixture_blob"]}
+link=candidate_record("fictional-candidate-evidence-desk",ed,[expected_a,expected_b]);ld=pin(link)
+def verify_link(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=link or pin(record)!=digest or digest!=ld:return "held_link"
+    return declared(a,b,ra,rb,rpa,rpb,expected,ed)
+def revision_crosscheck(a,b,revision_a,revision_b):
+    if type(revision_a) is not int or type(revision_b) is not int or not a or not b:return "held_revision"
+    if [revision_a,revision_b]!=[2,3] or [a["revision"],b["revision"]]!=[revision_a,revision_b]:return "held_revision"
+    return verify_link(a,b,link,ld)
+def snapshot_declaration(revisions,digests,source):
+    return {"scope":"fictional-candidate-snapshot-revision","role":"fictional-snapshot-declaration-desk","revisions":revisions,"digests":digests,"source":source}
+snap=snapshot_declaration([2,3],[expected_a,expected_b],p["parent_fixture_blob"]);sd=pin(snap)
+def check_snapshot(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=snap or digest!=sd or pin(record)!=digest or any(type(n) is not int for n in record["revisions"]):return "held_snapshot"
+    return revision_crosscheck(a,b,*record["revisions"])
+def versioned_snapshot(version,digest):
+    return {"scope":"fictional-versioned-candidate-snapshot","role":"fictional-snapshot-version-desk","version":1 if version==1 else version,"snapshot_digest":digest,"source":p["parent_fixture_blob"]}
+sv=versioned_snapshot(1,sd);svp=pin(sv)
+def check_versioned(a,b,versioned,digest,snap_ref,snap_pin):
+    if versioned is None:return "held_missing"
+    if type(versioned["version"]) is not int or versioned!=sv or digest!=svp or pin(versioned)!=digest:return "held_version"
+    return check_snapshot(a,b,snap_ref,snap_pin)
+def receipt_record(role,version_pin,snapshot_pin):
+    return {"scope":"fictional-candidate-snapshot-receipt","role":role,"version_digest":version_pin,"snapshot_digest":snapshot_pin,"source":p["parent_fixture_blob"]}
+receipt=receipt_record("fictional-snapshot-receipt-desk",svp,sd);rp=pin(receipt)
+def received(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=receipt or digest!=rp or pin(record)!=digest:return "held_receipt"
+    return check_versioned(a,b,sv,svp,snap,sd)
+def receipt_revision(role,revision,digest):
+    return {"scope":"fictional-snapshot-receipt-revision","role":role,"revision":revision,"receipt_digest":digest,"source":p["parent_fixture_blob"]}
+rrev=receipt_revision("fictional-receipt-revision-desk",1,rp);rrp=pin(rrev)
+def check_receipt_revision(a,b,record,digest):
+    if record is None:return "held_missing"
+    if type(record["revision"]) is not int or record!=rrev or digest!=rrp or pin(record)!=digest:return "held_revision"
+    return received(a,b,receipt,rp)
+def receipt_evidence_decl(role,receipt_digest,revision_digest):
+    return {"scope":"fictional-snapshot-receipt-evidence-declaration","role":role,"receipt_digest":receipt_digest,"revision_digest":revision_digest,"source":p["parent_fixture_blob"]}
+red=receipt_evidence_decl("fictional-receipt-evidence-desk",rp,rrp);redp=pin(red)
+def checked_evidence(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=red or digest!=redp or pin(record)!=digest:return "held_evidence"
+    return check_receipt_revision(a,b,rrev,rrp)
+def evidence_revision(role,revision,digest):
+    return {"scope":"fictional-receipt-declaration-revision","role":role,"revision":revision,"declaration_digest":digest,"source":p["parent_fixture_blob"]}
+evrev=evidence_revision("fictional-receipt-declaration-revision-desk",1,redp);evp=pin(evrev)
+def current_revision(a,b,record,digest):
+    if record is None:return "held_missing"
+    if type(record["revision"]) is not int or record!=evrev or digest!=evp or pin(record)!=digest:return "held_revision"
+    return checked_evidence(a,b,red,redp)
+assert current_revision(a,b,evrev,evp)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision",0),("revision",2),("revision",True),("declaration_digest","wrong"),("source","wrong")):
+    bad=dict(evrev);bad[k]=val;assert current_revision(a,b,bad,pin(bad))=="held_revision"
+assert current_revision(a,b,None,evp)=="held_missing"
+bad=dict(b);bad["values"]=[2];assert current_revision(a,bad,evrev,evp)=="held_digest"
+print("ACCESS R38: expected receipt declaration revision1 and role/source, eight adverse controls.")
+
+def receipt39(role,revision_pin,evidence_pin):
+    return {"scope":"fictional-current-receipt-declaration-evidence-receipt","role":role,"revision_digest":revision_pin,"evidence_digest":evidence_pin,"source":p["parent_fixture_blob"]}
+record39=receipt39("fictional-current-receipt-declaration-receipt-desk",evp,redp);pin39=pin(record39)
+def check39(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record39 or digest!=pin39 or pin(record)!=digest:return "held_scope"
+    return current_revision(a,b,evrev,evp)
+assert check39(a,b,record39,pin39)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision_digest","wrong"),("evidence_digest","wrong"),("source","wrong")):
+    bad39=dict(record39);bad39[k]=val;assert check39(a,b,bad39,pin(bad39))=="held_scope"
+assert check39(a,b,None,pin39)=="held_missing"
+bad39=dict(b);bad39["values"]=[2];assert check39(a,bad39,record39,pin39)=="held_digest"
+print("ACCESS R39: independent receipt scope; six held controls.")
+
+def revision40(role,revision,receipt_pin):
+    return {"scope":"fictional-current-receipt-scope-revision","role":role,"revision":revision,"receipt_digest":receipt_pin,"source":p["parent_fixture_blob"]}
+record40=revision40("fictional-receipt-scope-revision-desk",2,pin39);pin40=pin(record40)
+def check40(a,b,record,digest):
+    if record is None:return "held_missing"
+    if type(record["revision"]) is not int or record!=record40 or digest!=pin40 or pin(record)!=digest:return "held_revision"
+    return check39(a,b,record39,pin39)
+assert check40(a,b,record40,pin40)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision",1),("revision",True),("revision",3),("receipt_digest","wrong"),("source","wrong")):
+    bad40=dict(record40);bad40[k]=val;assert check40(a,b,bad40,pin(bad40))=="held_revision"
+assert check40(a,b,None,pin40)=="held_missing"
+bad40=dict(b);bad40["values"]=[2];assert check40(a,bad40,record40,pin40)=="held_digest"
+print("ACCESS R40: current receipt scope revision2; eight adverse controls held.")
+
+def evidence41(role,revision_pin,receipt_pin):
+    return {"scope":"fictional-receipt-scope-revision-evidence","role":role,"revision_digest":revision_pin,"receipt_digest":receipt_pin,"source":p["parent_fixture_blob"]}
+record41=evidence41("fictional-receipt-revision-evidence-desk",pin40,pin39);pin41=pin(record41)
+def check41(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record41 or digest!=pin41 or pin(record)!=digest:return "held_evidence"
+    return check40(a,b,record40,pin40)
+assert check41(a,b,record41,pin41)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision_digest","wrong"),("receipt_digest","wrong"),("source","wrong")):
+    bad41=dict(record41);bad41[k]=val;assert check41(a,b,bad41,pin(bad41))=="held_evidence"
+assert check41(a,b,None,pin41)=="held_missing"
+bad41=dict(b);bad41["values"]=[2];assert check41(a,bad41,record41,pin41)=="held_digest"
+print("ACCESS R41: independent revision evidence scope; six controls held.")
+
+def decl42(role,evidence_pin,revision_pin):
+    return {"scope":"fictional-receipt-revision-evidence-declaration","role":role,"evidence_digest":evidence_pin,"revision_digest":revision_pin,"source":p["parent_fixture_blob"]}
+record42=decl42("fictional-receipt-revision-evidence-declaration-desk",pin41,pin40);pin42=pin(record42)
+def check42(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record42 or digest!=pin42 or pin(record)!=digest:return "held_scope"
+    return check41(a,b,record41,pin41)
+assert check42(a,b,record42,pin42)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("evidence_digest","wrong"),("revision_digest","wrong"),("source","wrong")):
+    bad42=dict(record42);bad42[k]=val;assert check42(a,b,bad42,pin(bad42))=="held_scope"
+assert check42(a,b,None,pin42)=="held_missing"
+bad42=dict(b);bad42["values"]=[2];assert check42(a,bad42,record42,pin42)=="held_digest"
+print("ACCESS R42: independent evidence declaration; six holds.")
+
+def revision43(role,revision,declaration_pin):
+    return {"scope":"fictional-evidence-declaration-revision","role":role,"revision":revision,"declaration_digest":declaration_pin,"source":p["parent_fixture_blob"]}
+record43=revision43("fictional-evidence-declaration-revision-desk",2,pin42);pin43=pin(record43)
+def check43(a,b,record,digest):
+    if record is None:return "held_missing"
+    if type(record["revision"]) is not int or record!=record43 or digest!=pin43 or pin(record)!=digest:return "held_revision"
+    return check42(a,b,record42,pin42)
+assert check43(a,b,record43,pin43)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision",1),("revision",True),("revision",3),("declaration_digest","wrong"),("source","wrong")):
+    bad43=dict(record43);bad43[k]=val;assert check43(a,b,bad43,pin(bad43))=="held_revision"
+assert check43(a,b,None,pin43)=="held_missing"
+bad43=dict(b);bad43["values"]=[2];assert check43(a,bad43,record43,pin43)=="held_digest"
+print("ACCESS R43: evidence declaration revision2; eight adverse controls.")
+
+def receipt44(role,revision_pin,decl_pin):
+    return {"scope":"fictional-evidence-declaration-revision-receipt","role":role,"revision_digest":revision_pin,"declaration_digest":decl_pin,"source":p["parent_fixture_blob"]}
+record44=receipt44("fictional-declaration-revision-receipt-desk",pin43,pin42);pin44=pin(record44)
+def check44(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record44 or digest!=pin44 or pin(record)!=digest:return "held_scope"
+    return check43(a,b,record43,pin43)
+assert check44(a,b,record44,pin44)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong")):
+    bad44=dict(record44);bad44[k]=val;assert check44(a,b,bad44,pin(bad44))=="held_scope"
+assert check44(a,b,None,pin44)=="held_missing"
+bad44=dict(b);bad44["values"]=[2];assert check44(a,bad44,record44,pin44)=="held_digest"
+print("ACCESS R44: declaration revision receipt, six controls held.")
+
+def evidence45(role,receipt_pin,revision_pin):
+    return {"scope":"fictional-declaration-revision-receipt-evidence","role":role,"receipt_digest":receipt_pin,"revision_digest":revision_pin,"source":p["parent_fixture_blob"]}
+record45=evidence45("fictional-revision-receipt-evidence-desk",pin44,pin43);pin45=pin(record45)
+def check45(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record45 or digest!=pin45 or pin(record)!=digest:return "held_scope"
+    return check44(a,b,record44,pin44)
+assert check45(a,b,record45,pin45)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("receipt_digest","wrong"),("revision_digest","wrong"),("source","wrong")):
+    bad45=dict(record45);bad45[k]=val;assert check45(a,b,bad45,pin(bad45))=="held_scope"
+assert check45(a,b,None,pin45)=="held_missing"
+bad45=dict(b);bad45["values"]=[2];assert check45(a,bad45,record45,pin45)=="held_digest"
+print("ACCESS R45: independent revision receipt evidence; six holds.")
+
+def decl46(role,evidence_pin,receipt_pin):
+    return {"scope":"fictional-revision-receipt-evidence-declaration","role":role,"evidence_digest":evidence_pin,"receipt_digest":receipt_pin,"source":p["parent_fixture_blob"]}
+record46=decl46("fictional-revision-receipt-evidence-declaration-desk",pin45,pin44);pin46=pin(record46)
+def check46(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record46 or digest!=pin46 or pin(record)!=digest:return "held_scope"
+    return check45(a,b,record45,pin45)
+assert check46(a,b,record46,pin46)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("evidence_digest","wrong"),("receipt_digest","wrong"),("source","wrong")):
+    bad46=dict(record46);bad46[k]=val;assert check46(a,b,bad46,pin(bad46))=="held_scope"
+assert check46(a,b,None,pin46)=="held_missing"
+bad46=dict(b);bad46["values"]=[2];assert check46(a,bad46,record46,pin46)=="held_digest"
+print("ACCESS R46: independent revision receipt evidence declaration; six holds.")
+
+def rev47(role,revision,decl_pin):
+    return {"scope":"fictional-revision-receipt-evidence-declaration-revision","role":role,"revision":revision,"declaration_digest":decl_pin,"source":p["parent_fixture_blob"]}
+record47=rev47("fictional-evidence-declaration-revision-desk",2,pin46);pin47=pin(record47)
+def check47(a,b,record,digest):
+    if record is None:return "held_missing"
+    if type(record["revision"]) is not int or record!=record47 or digest!=pin47 or pin(record)!=digest:return "held_revision"
+    return check46(a,b,record46,pin46)
+assert check47(a,b,record47,pin47)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision",1),("revision",True),("revision",3),("declaration_digest","wrong"),("source","wrong")):
+    bad47=dict(record47);bad47[k]=val;assert check47(a,b,bad47,pin(bad47))=="held_revision"
+assert check47(a,b,None,pin47)=="held_missing"
+bad47=dict(b);bad47["values"]=[2];assert check47(a,bad47,record47,pin47)=="held_digest"
+print("ACCESS R47: independent evidence declaration revision2, eight controls held.")
+
+def receipt48(role,revision_pin,decl_pin):
+    return {"scope":"fictional-independent-evidence-declaration-revision-receipt","role":role,"revision_digest":revision_pin,"declaration_digest":decl_pin,"source":p["parent_fixture_blob"]}
+record48=receipt48("fictional-evidence-declaration-revision-receipt-desk",pin47,pin46);pin48=pin(record48)
+def check48(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record48 or digest!=pin48 or pin(record)!=digest:return "held_scope"
+    return check47(a,b,record47,pin47)
+assert check48(a,b,record48,pin48)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong")):
+    bad48=dict(record48);bad48[k]=val;assert check48(a,b,bad48,pin(bad48))=="held_scope"
+assert check48(a,b,None,pin48)=="held_missing"
+bad48=dict(b);bad48["values"]=[2];assert check48(a,bad48,record48,pin48)=="held_digest"
+print("ACCESS R48: independent evidence declaration revision receipt; six holds.")
+
+def evidence49(role,receipt_pin,revision_pin):
+    return {"scope":"fictional-independent-declaration-revision-receipt-evidence","role":role,"receipt_digest":receipt_pin,"revision_digest":revision_pin,"source":p["parent_fixture_blob"]}
+record49=evidence49("fictional-declaration-revision-receipt-evidence-desk",pin48,pin47);pin49=pin(record49)
+def check49(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record49 or digest!=pin49 or pin(record)!=digest:return "held_scope"
+    return check48(a,b,record48,pin48)
+assert check49(a,b,record49,pin49)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("receipt_digest","wrong"),("revision_digest","wrong"),("source","wrong")):
+    bad49=dict(record49);bad49[k]=val;assert check49(a,b,bad49,pin(bad49))=="held_scope"
+assert check49(a,b,None,pin49)=="held_missing"
+bad49=dict(b);bad49["values"]=[2];assert check49(a,bad49,record49,pin49)=="held_digest"
+print("ACCESS R49: independent revision receipt evidence, six holds.")
+
+def decl50(role,evidence_pin,receipt_pin):
+    return {"scope":"fictional-independent-revision-receipt-evidence-declaration","role":role,"evidence_digest":evidence_pin,"receipt_digest":receipt_pin,"source":p["parent_fixture_blob"]}
+record50=decl50("fictional-revision-receipt-evidence-declaration-desk",pin49,pin48);pin50=pin(record50)
+def check50(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record50 or digest!=pin50 or pin(record)!=digest:return "held_scope"
+    return check49(a,b,record49,pin49)
+assert check50(a,b,record50,pin50)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("evidence_digest","wrong"),("receipt_digest","wrong"),("source","wrong")):
+    bad50=dict(record50);bad50[k]=val;assert check50(a,b,bad50,pin(bad50))=="held_scope"
+assert check50(a,b,None,pin50)=="held_missing"
+bad50=dict(b);bad50["values"]=[2];assert check50(a,bad50,record50,pin50)=="held_digest"
+print("ACCESS R50: independent receipt evidence declaration, six holds.")
+
+def rev51(role,revision,decl_pin):
+    return {"scope":"fictional-independent-receipt-evidence-declaration-revision","role":role,"revision":revision,"declaration_digest":decl_pin,"source":p["parent_fixture_blob"]}
+record51=rev51("fictional-evidence-declaration-revision-desk",2,pin50);pin51=pin(record51)
+def check51(a,b,record,digest):
+    if record is None:return "held_missing"
+    if type(record["revision"]) is not int or record!=record51 or digest!=pin51 or pin(record)!=digest:return "held_revision"
+    return check50(a,b,record50,pin50)
+assert check51(a,b,record51,pin51)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision",1),("revision",True),("revision",3),("declaration_digest","wrong"),("source","wrong")):
+    bad51=dict(record51);bad51[k]=val;assert check51(a,b,bad51,pin(bad51))=="held_revision"
+assert check51(a,b,None,pin51)=="held_missing"
+bad51=dict(b);bad51["values"]=[2];assert check51(a,bad51,record51,pin51)=="held_digest"
+print("ACCESS R51: independent evidence declaration revision2, eight holds.")
+
+def receipt52(role,revision_pin,decl_pin):
+    return {"scope":"fictional-independent-evidence-declaration-revision-receipt","role":role,"revision_digest":revision_pin,"declaration_digest":decl_pin,"source":p["parent_fixture_blob"]}
+record52=receipt52("fictional-declaration-revision-receipt-desk",pin51,pin50);pin52=pin(record52)
+def check52(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record52 or digest!=pin52 or pin(record)!=digest:return "held_scope"
+    return check51(a,b,record51,pin51)
+assert check52(a,b,record52,pin52)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong")):
+    bad52=dict(record52);bad52[k]=val;assert check52(a,b,bad52,pin(bad52))=="held_scope"
+assert check52(a,b,None,pin52)=="held_missing"
+bad52=dict(b);bad52["values"]=[2];assert check52(a,bad52,record52,pin52)=="held_digest"
+print("ACCESS R52: independent declaration revision receipt, six holds.")
+
+def evidence53(role,receipt_pin,revision_pin):
+    return {"scope":"fictional-independent-declaration-revision-receipt-evidence","role":role,"receipt_digest":receipt_pin,"revision_digest":revision_pin,"source":p["parent_fixture_blob"]}
+record53=evidence53("fictional-declaration-revision-receipt-evidence-desk",pin52,pin51);pin53=pin(record53)
+def check53(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record53 or digest!=pin53 or pin(record)!=digest:return "held_scope"
+    return check52(a,b,record52,pin52)
+assert check53(a,b,record53,pin53)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("receipt_digest","wrong"),("revision_digest","wrong"),("source","wrong")):
+    bad53=dict(record53);bad53[k]=val;assert check53(a,b,bad53,pin(bad53))=="held_scope"
+assert check53(a,b,None,pin53)=="held_missing"
+bad53=dict(b);bad53["values"]=[2];assert check53(a,bad53,record53,pin53)=="held_digest"
+print("ACCESS R53: independent revision receipt evidence, six held.")
+
+def decl54(role,evidence_pin,receipt_pin):
+    return {"scope":"fictional-independent-revision-receipt-evidence-declaration","role":role,"evidence_digest":evidence_pin,"receipt_digest":receipt_pin,"source":p["parent_fixture_blob"]}
+record54=decl54("fictional-revision-receipt-evidence-declaration-desk",pin53,pin52);pin54=pin(record54)
+def check54(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record54 or digest!=pin54 or pin(record)!=digest:return "held_scope"
+    return check53(a,b,record53,pin53)
+assert check54(a,b,record54,pin54)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("evidence_digest","wrong"),("receipt_digest","wrong"),("source","wrong")):
+    bad54=dict(record54);bad54[k]=val;assert check54(a,b,bad54,pin(bad54))=="held_scope"
+assert check54(a,b,None,pin54)=="held_missing"
+bad54=dict(b);bad54["values"]=[2];assert check54(a,bad54,record54,pin54)=="held_digest"
+print("ACCESS R54: independent receipt evidence declaration, six holds.")
+
+def rev55(role,revision,decl_pin):
+    return {"scope":"fictional-independent-receipt-evidence-declaration-revision","role":role,"revision":revision,"declaration_digest":decl_pin,"source":p["parent_fixture_blob"]}
+record55=rev55("fictional-evidence-declaration-revision-desk",2,pin54);pin55=pin(record55)
+def check55(a,b,record,digest):
+    if record is None:return "held_missing"
+    if type(record["revision"]) is not int or record!=record55 or digest!=pin55 or pin(record)!=digest:return "held_revision"
+    return check54(a,b,record54,pin54)
+assert check55(a,b,record55,pin55)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision",1),("revision",True),("revision",3),("declaration_digest","wrong"),("source","wrong")):
+    bad55=dict(record55);bad55[k]=val;assert check55(a,b,bad55,pin(bad55))=="held_revision"
+assert check55(a,b,None,pin55)=="held_missing"
+bad55=dict(b);bad55["values"]=[2];assert check55(a,bad55,record55,pin55)=="held_digest"
+print("ACCESS R55: independent declaration revision2, eight holds.")
+
+def receipt56(role,revision_pin,decl_pin):
+    return {"scope":"fictional-independent-declaration-revision-receipt","role":role,"revision_digest":revision_pin,"declaration_digest":decl_pin,"source":p["parent_fixture_blob"]}
+record56=receipt56("fictional-declaration-revision-receipt-desk",pin55,pin54);pin56=pin(record56)
+def check56(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record56 or digest!=pin56 or pin(record)!=digest:return "held_scope"
+    return check55(a,b,record55,pin55)
+assert check56(a,b,record56,pin56)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong")):
+    bad56=dict(record56);bad56[k]=val;assert check56(a,b,bad56,pin(bad56))=="held_scope"
+assert check56(a,b,None,pin56)=="held_missing"
+bad56=dict(b);bad56["values"]=[2];assert check56(a,bad56,record56,pin56)=="held_digest"
+print("ACCESS R56: independent declaration revision receipt, six holds.")
+
+def evidence57(role,receipt_pin,revision_pin):
+    return {"scope":"fictional-independent-declaration-revision-receipt-evidence","role":role,"receipt_digest":receipt_pin,"revision_digest":revision_pin,"source":p["parent_fixture_blob"]}
+record57=evidence57("fictional-declaration-revision-receipt-evidence-desk",pin56,pin55);pin57=pin(record57)
+def check57(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record57 or digest!=pin57 or pin(record)!=digest:return "held_scope"
+    return check56(a,b,record56,pin56)
+assert check57(a,b,record57,pin57)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("receipt_digest","wrong"),("revision_digest","wrong"),("source","wrong")):
+    bad57=dict(record57);bad57[k]=val;assert check57(a,b,bad57,pin(bad57))=="held_scope"
+assert check57(a,b,None,pin57)=="held_missing"
+bad57=dict(b);bad57["values"]=[2];assert check57(a,bad57,record57,pin57)=="held_digest"
+print("ACCESS R57: independent revision receipt evidence, six held.")
+
+def decl58(role,evidence_pin,receipt_pin):
+    return {"scope":"fictional-independent-revision-receipt-evidence-declaration","role":role,"evidence_digest":evidence_pin,"receipt_digest":receipt_pin,"source":p["parent_fixture_blob"]}
+record58=decl58("fictional-revision-receipt-evidence-declaration-desk",pin57,pin56);pin58=pin(record58)
+def check58(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record58 or digest!=pin58 or pin(record)!=digest:return "held_scope"
+    return check57(a,b,record57,pin57)
+assert check58(a,b,record58,pin58)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("evidence_digest","wrong"),("receipt_digest","wrong"),("source","wrong")):
+    bad58=dict(record58);bad58[k]=val;assert check58(a,b,bad58,pin(bad58))=="held_scope"
+assert check58(a,b,None,pin58)=="held_missing"
+bad58=dict(b);bad58["values"]=[2];assert check58(a,bad58,record58,pin58)=="held_digest"
+print("ACCESS R58: independent receipt evidence declaration, six held.")
+
+def rev59(role,revision,decl_pin):
+    return {"scope":"fictional-independent-receipt-evidence-declaration-revision","role":role,"revision":revision,"declaration_digest":decl_pin,"source":p["parent_fixture_blob"]}
+record59=rev59("fictional-evidence-declaration-revision-desk",2,pin58);pin59=pin(record59)
+def check59(a,b,record,digest):
+    if record is None:return "held_missing"
+    if type(record["revision"]) is not int or record!=record59 or digest!=pin59 or pin(record)!=digest:return "held_revision"
+    return check58(a,b,record58,pin58)
+assert check59(a,b,record59,pin59)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision",1),("revision",True),("revision",3),("declaration_digest","wrong"),("source","wrong")):
+    bad59=dict(record59);bad59[k]=val;assert check59(a,b,bad59,pin(bad59))=="held_revision"
+assert check59(a,b,None,pin59)=="held_missing"
+bad59=dict(b);bad59["values"]=[2];assert check59(a,bad59,record59,pin59)=="held_digest"
+print("ACCESS R59: independent declaration revision2, eight held.")
+
+def receipt60(role,revision_pin,decl_pin):
+    return {"scope":"fictional-independent-declaration-revision-receipt","role":role,"revision_digest":revision_pin,"declaration_digest":decl_pin,"source":p["parent_fixture_blob"]}
+record60=receipt60("fictional-declaration-revision-receipt-desk",pin59,pin58);pin60=pin(record60)
+def check60(a,b,record,digest):
+    if record is None:return "held_missing"
+    if record!=record60 or digest!=pin60 or pin(record)!=digest:return "held_scope"
+    return check59(a,b,record59,pin59)
+assert check60(a,b,record60,pin60)==(F(4,10),F(6,10))
+for k,val in (("role","requester"),("revision_digest","wrong"),("declaration_digest","wrong"),("source","wrong")):
+    bad60=dict(record60);bad60[k]=val;assert check60(a,b,bad60,pin(bad60))=="held_scope"
+assert check60(a,b,None,pin60)=="held_missing"
+bad60=dict(b);bad60["values"]=[2];assert check60(a,bad60,record60,pin60)=="held_digest"
+print("ACCESS R60: independent declaration revision receipt, six held.")

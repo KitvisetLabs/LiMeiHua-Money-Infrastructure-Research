@@ -131,3 +131,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - [ACCESS-R58](R58_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md) independent receipt evidence declaration toy only.
 
 - [ACCESS-R59](R59_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md) independent declaration revision toy only.
+
+- R380 / PEACE66 / ACCESS60 / ARCH12 independent outputs: [R60_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md](R60_INDEPENDENT_DECLARATION_REVISION_RECEIPT_2027-01-01.md). Synthetic controls held; country scope unresolved.
