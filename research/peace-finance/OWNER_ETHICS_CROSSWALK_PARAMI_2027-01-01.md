@@ -9,3 +9,11 @@ Kanutsanan Pongpanna · 2027-01-01 UTC/ICT · แนวจริยธรรม�
 
 ## Owner supplementary crosswalk (17:15 ICT)
 [Lokathibodi body/speech/mind restraint, breathing and letting go](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/e2909f502f147ed04171e34eb9c4603fdea51556/PHILOSOPHY/PARAMI_BODY_SPEECH_MIND_PRACTICE_2027-01-01.md), blob5ad9966ed0a7e37ec38d369c27e23ce48fe8bd7c. Institutional design implication: mindful deliberation and calm refusal are voluntary, consent can be withdrawn, and equal access/appeal is retained regardless of belief or spiritual practice. No reward, punishment, status, financial outcome or authority is inferred from restraint; no religious eligibility test. Separate philosophy from measured outcomes.
+
+## บททดสอบของผู้มีอำนาจจัดสรรทรัพย์
+
+[“หนักนะ เอาไหม” • ลมหายใจ ความไม่ข้อง และสิทธิที่จะเงียบ](https://github.com/KitvisetLabs/Lokathibodi-Scriptural-Research/blob/main/PHILOSOPHY/PARAMI_BREATH_AND_SILENCE_2027-01-01.md) · [จุฬามณี P-008](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/main/RESEARCH/PARAMI_PEACE_AND_LEADERSHIP_2027-01-01.md)
+
+กรณีออกแบบสมมติ ผู้ให้ทุนถามผู้ขอรับบริการว่าจะบริจาคกลับให้โครงการหรือไม่ หากเขาเงียบ ต้องไม่มีการหักเงิน ผูกคำมั่น หรือเปลี่ยนลำดับสิทธิ การรับบริการและการบริจาคเป็นคนละการตัดสินใจ ทดสอบกรณีไม่ตอบ ปฏิเสธ และถอนความยินยอมแยกกัน ตรวจว่าสิทธิพื้นฐานยังเหมือนเดิมและไม่มีการตอบโต้
+
+แนวคิดเรื่องทรัพย์เดินทางเข้าหาผู้สำรวมเป็นส่วนหนึ่งของปรัชญาโลกาธิบดี ยังไม่มีผลการเงินที่ยืนยันจากบันทึกนี้ ห้ามใช้เป็นประมาณการรายรับ หลักประกันผลตอบแทน หรือเหตุเรียกเก็บเงิน
