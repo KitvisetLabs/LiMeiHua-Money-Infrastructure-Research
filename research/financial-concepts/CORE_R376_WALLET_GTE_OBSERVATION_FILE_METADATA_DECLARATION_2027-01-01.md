@@ -1,0 +1,2 @@
+# R376 canonical synthetic metadata declaration
+Kanutsanan Pongpanna · original A. Exact tuple/digest role ≤1024, five wrong role/bytes/size/repinned pin/stat holds. Local R375 source d2ec3be5c8b5da7de46455fee81baccab6aee162. No actual continuity or authority. [Code](core-r04/wallet_gte_r376_obs_meta_decl.py) [Test](core-r04/test_wallet_gte_r376_obs_meta_decl.py). Next R377 bounded named artifact.
