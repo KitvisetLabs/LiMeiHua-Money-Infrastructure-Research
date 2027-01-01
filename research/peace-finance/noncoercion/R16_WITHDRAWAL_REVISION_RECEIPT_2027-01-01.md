@@ -1,0 +1,2 @@
+# NONCOERCION R16 withdrawal revision receipt
+Kanutsanan Pongpanna · additive A. Fictional independent receipt O, binds prior revision5 N; withdrawn consent, minimized visibility, service and 48h unchanged; eleven adverse held. No actual people/funds/authority/notices/peace. [IFC/IDB](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks) [UNGP31](https://www.ohchr.org/Documents/Publications/GuidingPrinciplesBusinessHR_EN.pdf#page=38) citation-only. Next R17 receipt evidence. [Fixture](r16_fixture.json) [verify](verify_r16.py).
