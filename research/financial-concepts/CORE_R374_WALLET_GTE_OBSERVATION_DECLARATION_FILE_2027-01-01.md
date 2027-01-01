@@ -1,0 +1,2 @@
+# R374 bounded named observation declaration file
+Kanutsanan Pongpanna · original A synthetic. Require exact name, non-symlink, ≤1024, exact bytes/digest and prior statement; six adverse controls held. R373 local source 8f9881ab824d102ef06db86280eea8293b8e9a9f. No actual continuity or authority. [Code](core-r04/wallet_gte_r374_obs_decl_file.py) [Test](core-r04/test_wallet_gte_r374_obs_decl_file.py). Next R375 metadata observation.
