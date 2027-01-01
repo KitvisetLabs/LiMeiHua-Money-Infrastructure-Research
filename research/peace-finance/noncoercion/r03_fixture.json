@@ -1,0 +1,27 @@
+{
+  "task": "LMH-PEACE-NONCOERCION-R03",
+  "parent": "4a10457417da3109ded0422e4556a7d641ed80de",
+  "parent_fixture_blob": "5f2a9444753ab3214e956c9d906a52adc72224ad",
+  "scope": "fictional reviewer fallback and explicit consent",
+  "request": {
+    "case_id": "toy-r03",
+    "challenged_role": "decision-A",
+    "primary": "review-B",
+    "primary_status": "unavailable",
+    "fallback": "review-C",
+    "intake": "protected-intake",
+    "visibility": [
+      "protected-intake",
+      "review-C"
+    ],
+    "scope_change": "none",
+    "consent": "silence",
+    "service_preserved": true,
+    "review_hours": 48
+  },
+  "actual_people": 0,
+  "actual_funds": null,
+  "actual_authority": null,
+  "empirical_peace": null,
+  "next": "R04 fallback and consent withdrawal receipt"
+}

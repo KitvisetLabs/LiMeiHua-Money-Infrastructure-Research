@@ -1,0 +1,2 @@
+# ACCESS R75 independent revision2
+Kanutsanan Pongpanna · additive A · fictional evidence declaration/source scope preserves conditional 4/10–6/10 with eight adverse held, no actual funds, people or access. Next R76 receipt. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/), [World Bank RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r75_evidence_decl_revision.json) [verify](verify_r75.py).

@@ -1,0 +1,2 @@
+# R395 bounded declaration artifact
+Kanutsanan Pongpanna · original A · R394 CI53129473161 success. Named regular local synthetic file <=1024 bytes, exact raw/digest and parent declaration; missing/wrong name/changed/oversize held. No actual wallet, money, authority or continuity. Next R396 independently observed file stat. [Code](core-r04/wallet_gte_r395_obs_meta_decl_file.py) [test](core-r04/test_wallet_gte_r395_obs_meta_decl_file.py).
