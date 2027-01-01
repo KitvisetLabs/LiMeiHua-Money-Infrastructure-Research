@@ -1,0 +1,2 @@
+# R375 named synthetic declaration file metadata observation
+Kanutsanan Pongpanna · original A. Device/inode/size/mtime before and after R374 bounded validation. Six adverse field, boolean, wrong name controls. Not complete race protection or continuity/authority. Local source R374 8dc4c032033bf7833039f3c4937524089bc94d78. [Code](core-r04/wallet_gte_r375_obs_decl_file_meta.py) [Test](core-r04/test_wallet_gte_r375_obs_decl_file_meta.py). Next R376 declaration tuple/digest.
