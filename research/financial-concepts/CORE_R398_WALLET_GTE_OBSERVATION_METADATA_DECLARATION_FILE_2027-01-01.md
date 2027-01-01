@@ -1,0 +1,2 @@
+# R398 bounded metadata declaration file
+Kanutsanan Pongpanna · original A · R397 CI53132728474 passed. Named local regular artifact <=1024 bytes and exact raw/digest against R397; missing/wrong name/changed/oversize held. No actual wallet, money, authority or continuity. Next R399 independently observed stat. [Code](core-r04/wallet_gte_r398_obs_meta_decl_file.py) [test](core-r04/test_wallet_gte_r398_obs_meta_decl_file.py).

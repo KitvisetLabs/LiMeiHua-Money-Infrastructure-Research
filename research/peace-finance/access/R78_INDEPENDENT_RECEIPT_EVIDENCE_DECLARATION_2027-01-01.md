@@ -1,0 +1,2 @@
+# ACCESS R78 independent receipt evidence declaration
+Kanutsanan Pongpanna · additive A · fictional role/scope declaration exact source, preserves conditional 4/10–6/10 and six adverse holds. No actual funds/people/authority/access. Next R79 revision. [FSB G20](https://www.fsb.org/work-of-the-fsb/financial-innovation-and-structural-change/cross-border-payments/g20-targets-for-enhancing-cross-border-payments-2/) [WB RPW](https://remittanceprices.worldbank.org/methodology) citation-only. [Fixture](r78_receipt_evidence_decl.json) [verify](verify_r78.py).
