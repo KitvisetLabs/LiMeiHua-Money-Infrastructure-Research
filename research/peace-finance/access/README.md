@@ -137,3 +137,5 @@ All-in required cost ต่อ100: A sender 1 + FX margin 0.5 + receiver-require
 - R381 / PEACE67 / ACCESS61 / ARCH13 independent outputs: [R61_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md](R61_INDEPENDENT_REVISION_RECEIPT_EVIDENCE_2027-01-01.md). Synthetic holds; country header not actual cohort.
 
 - R382 / PEACE68 / ACCESS62 / ARCH14 independent outputs: [R62_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md](R62_INDEPENDENT_RECEIPT_EVIDENCE_DECLARATION_2027-01-01.md). Synthetic holds; Moldova cohort scope preserved.
+
+- R383 / PEACE69 / ACCESS63 / ARCH15 independent outputs: [R63_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md](R63_INDEPENDENT_DECLARATION_REVISION_2027-01-01.md). Synthetic holds; Moldova annual and cumulative scope separate.
