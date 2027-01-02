@@ -1,0 +1,2 @@
+# R84 Withdrawal revision22 receipt
+Independent fictional receipt, prior revision digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r84_fixture.json) [Verifier](verify_r84.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next85 evidence.

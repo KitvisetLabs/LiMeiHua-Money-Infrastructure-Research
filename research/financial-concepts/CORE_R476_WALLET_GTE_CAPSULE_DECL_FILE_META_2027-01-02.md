@@ -1,0 +1,2 @@
+# R476 observed metadata
+Four-field pre/post check over bounded R475 artifact, six negatives, no continuity verified or actual wallet/funds. Next477 declaration. [Code](core-r04/wallet_gte_r476_capsule_decl_file_meta.py) [Test](core-r04/test_wallet_gte_r476_capsule_decl_file_meta.py).
