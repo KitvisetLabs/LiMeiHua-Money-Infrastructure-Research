@@ -1216,3 +1216,10 @@ jobs:
         run: python research/peace-finance/access/verify_r201.py
       - name: Verify NONCOERCION R129
         run: python research/peace-finance/noncoercion/verify_r129.py
+
+      - name: Verify PEACE R208
+        run: python research/peace-finance/verify_r208.py
+      - name: Verify ACCESS R202
+        run: python research/peace-finance/access/verify_r202.py
+      - name: Verify NONCOERCION R130
+        run: python research/peace-finance/noncoercion/verify_r130.py
