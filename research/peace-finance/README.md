@@ -445,3 +445,7 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - R342 A: core506, PEACE192, ACCESS186, ARCH138, NONCOERCION114; next507/193/187/139/115.
 
 - R343 A: core507, PEACE193, ACCESS187, ARCH139, NONCOERCION115; next508/194/188/140/116.
+
+- R344 A: core508, PEACE194, ACCESS188, ARCH140, NONCOERCION116; next509/195/189/141/117.
+
+- Additive G0/G3 evidence [gold contained vs recovered/paid value](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/38945586594b20b7c91bcad352f91c58f37463a9/research/integration/LM_STRATEGY_G0_G3_R343_GOLD_CONTAINED_COLLECTION_SCOPE.md): contained mass does not establish recovery, sale or paid local value; speculative base cash-flow zero, no collateral/rights/actual money; citation-only, no duplicate lane credit.
