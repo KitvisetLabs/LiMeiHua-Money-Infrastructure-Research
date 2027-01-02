@@ -1273,3 +1273,7 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R335 A: core499, PEACE185, ACCESS179, ARCH131, NONCOERCION107; next500/186/180/132/108.
 
 - R336 A: core500, PEACE186, ACCESS180, ARCH132, NONCOERCION108; next501/187/181/133/109.
+
+- R337 A: core501, PEACE187, ACCESS181, ARCH133, NONCOERCION109; next502/188/182/134/110.
+
+- Additive G4 source crosswalk [CODI community fund scope](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/eb9b32329d98933ca2206cad32b9dab3c13432ad/research/integration/LM_STRATEGY_G4_R336_CODI_COMMUNITY_FUND_SCOPE.md) (Si Sawang is not Ban Du; no coverage/funds claim; contribution or feedback never conditions protected access/appeal; citation only, not duplicate lane credit).
