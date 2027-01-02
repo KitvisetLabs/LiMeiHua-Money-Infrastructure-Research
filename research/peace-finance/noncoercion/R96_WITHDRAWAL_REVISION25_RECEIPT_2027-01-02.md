@@ -1,0 +1,2 @@
+# R96 Withdrawal revision25 receipt
+Independent fictional receipt, prior revision digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r96_fixture.json) [Verifier](verify_r96.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next97 evidence.

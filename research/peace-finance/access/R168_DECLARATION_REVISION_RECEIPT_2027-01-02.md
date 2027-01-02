@@ -1,0 +1,2 @@
+# R168 declaration revision receipt
+Fictional bound4/10–6/10, six held; no actual people/payments/access. [Fixture](r168_decl_revision_receipt.json) [Verifier](verify_r168.py) [World Bank scope](https://remittanceprices.worldbank.org/methodology). Next169 evidence.
