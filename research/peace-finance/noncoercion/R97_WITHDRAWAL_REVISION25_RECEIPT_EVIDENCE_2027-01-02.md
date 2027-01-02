@@ -1,0 +1,2 @@
+# R97 Withdrawal evidence
+Independent fictional reviewer role, prior receipt digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r97_fixture.json) [Verifier](verify_r97.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next98 declaration.
