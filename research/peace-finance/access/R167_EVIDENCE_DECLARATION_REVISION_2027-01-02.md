@@ -1,0 +1,2 @@
+# R167 independent evidence declaration revision
+Fictional bound4/10–6/10, seven held, revision19; no actual people/payments/access. [Fixture](r167_evidence_decl_revision.json) [Verifier](verify_r167.py) [World Bank scope](https://remittanceprices.worldbank.org/methodology). Next168 receipt.
