@@ -1,0 +1,2 @@
+# R512 bounded local stat
+Fictional local pre/post metadata checks size, mtime, inode and device identity, not live wallet/funds/authority. [Code](core-r04/wallet_gte_r512_capsule_decl_file_meta.py) [Test](core-r04/test_wallet_gte_r512_capsule_decl_file_meta.py). Next513 declaration.
