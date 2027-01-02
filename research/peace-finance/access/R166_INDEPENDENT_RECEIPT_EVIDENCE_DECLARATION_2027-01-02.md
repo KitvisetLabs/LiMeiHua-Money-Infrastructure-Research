@@ -1,0 +1,2 @@
+# R166 independent evidence declaration
+Fictional bound4/10–6/10, six held; no actual people/payments/access. [Fixture](r166_evidence_decl.json) [Verifier](verify_r166.py) [World Bank scope](https://remittanceprices.worldbank.org/methodology). Next167 revision.
