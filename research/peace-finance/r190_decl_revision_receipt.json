@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R190",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "e4d58356ca93a1f7b1f59b6b6d3bba8116a2a10f",
+  "parent_fixture_blob": "e93e76c77453dd359129115833d3356508c0b907",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R191 evidence"
+}
