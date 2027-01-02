@@ -1,0 +1,2 @@
+# R170 independent evidence declaration
+Fictional bound4/10–6/10, six held; no actual people/payments/access. [Fixture](r170_evidence_decl.json) [Verifier](verify_r170.py) [World Bank scope](https://remittanceprices.worldbank.org/methodology). Next171 revision.

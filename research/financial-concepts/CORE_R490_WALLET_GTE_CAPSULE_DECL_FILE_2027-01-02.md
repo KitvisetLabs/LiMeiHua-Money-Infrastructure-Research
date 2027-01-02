@@ -1,0 +1,2 @@
+# R490 local declaration file
+Bounded named artifact with digest and byte match; missing, oversized, mismatched, wrong filename held. No actual funds or continuity. [Code](core-r04/wallet_gte_r490_capsule_decl_file.py) [Test](core-r04/test_wallet_gte_r490_capsule_decl_file.py). Next491 stat.
