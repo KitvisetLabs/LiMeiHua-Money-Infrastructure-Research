@@ -1,0 +1,2 @@
+# R79 Withdrawal revision21
+Independent fictional reviewer role, prior declaration digest, protected withdrawal/eligibility; twelve held, no actual person, funds or authority. [Fixture](r79_fixture.json) [Verifier](verify_r79.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next80 receipt.

@@ -1,0 +1,2 @@
+# R157 Independent evidence declaration revision
+Fictional review binds prior declaration digest and pinned revision15, seven held; unresolved review only, no actual approval/funds/peace. [Fixture](r157_evidence_decl_revision.json) [Verifier](verify_r157.py). [PBF TOR](https://mptf.undp.org/sites/default/files/documents/2025-12/revised_tor_final_2024.pdf#page=6) contextual only. Next158 receipt.
