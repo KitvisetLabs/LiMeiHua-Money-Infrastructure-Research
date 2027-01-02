@@ -1,0 +1,2 @@
+# R473 observed metadata
+Four-field pre/post check over local R472 artifact, six negatives, no continuity verified or actual wallet/funds. Next474 declaration. [Code](core-r04/wallet_gte_r473_capsule_decl_file_meta.py) [Test](core-r04/test_wallet_gte_r473_capsule_decl_file_meta.py).
