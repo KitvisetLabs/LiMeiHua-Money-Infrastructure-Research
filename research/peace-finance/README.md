@@ -1,5 +1,8 @@
 # ระบบการเงินโลกที่เอื้อต่อสันติภาพ / Peace-supportive global finance
 
+> **หลักบารมีสำหรับงานการเงินเพื่อสันติภาพ** [จากการเลือกเงียบสู่สิทธิของผู้ขอรับบริการ](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/33c912aefe45aedc663bcebbfacb6231352db575/RESEARCH/P008_PEACE_DECISIONS_2027-01-02.md) การปฏิเสธให้ข้อมูลโดยสมัครใจไม่บอกคุณธรรมของผู้ขอรับบริการ ให้ระบุช่องทางตรวจทานและเก็บกรณีถูกกีดกันตาม [แบบส่งต่องาน](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/53f7a63ba3a7b065cfa9017e0c57cc48a56bb433/research/integration/PARAMI_ALL16_RESEARCH_PRACTICE_2027-01-02.md)
+
+
 **LMH-PEACE-R01 · เจ้าของ Kanutsanan Pongpanna · 31 ธันวาคม 2026**  
 ชุด A สายย่อยใหม่ใน LMH เพิ่มจากสาย canonical 9 components และ R315 retrieval ไม่ทดแทนหรือนับซ้ำงานเดิม. คำถาม: โครงสร้างการเงินระหว่างประเทศใดลดภาระและความไม่เป็นธรรมที่สัมพันธ์กับความขัดแย้งได้ โดยไม่กำหนดความเชื่อ ไม่บังคับเข้าร่วม และรักษาสิทธิ? งานนี้เป็นข้อเสนอและเลขตัวอย่างสมมติ ไม่ใช่คำแนะนำลงทุน/ระบบเปิดบริการจริง/ข้อพิสูจน์สันติภาพ.
 
