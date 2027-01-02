@@ -1,0 +1,2 @@
+# R78 Withdrawal evidence declaration
+Independent fictional reviewer role, prior evidence digest, protected withdrawal/eligibility, no actual person, funds or authority. [Fixture](r78_fixture.json) [Verifier](verify_r78.py) [IFC guidance comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next79 revision.

@@ -1,0 +1,2 @@
+# R150 Independent receipt evidence declaration
+Fictional bound 4/10–6/10, six held including wrong role/missing and bad digest. No actual people, payments or access. [Fixture](r150_evidence_decl.json) [Verifier](verify_r150.py) [World Bank indicator scope](https://remittanceprices.worldbank.org/methodology). Next151 revision.

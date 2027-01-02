@@ -1,0 +1,2 @@
+# R156 Independent receipt evidence declaration
+Fictional review binds evidence and receipt digest with prior fixture, six held; unresolved review only, no actual approval/funds/peace. [Fixture](r156_evidence_decl.json) [Verifier](verify_r156.py). [PBF TOR](https://mptf.undp.org/sites/default/files/documents/2025-12/revised_tor_final_2024.pdf#page=6) contextual only. Next157 revision.
