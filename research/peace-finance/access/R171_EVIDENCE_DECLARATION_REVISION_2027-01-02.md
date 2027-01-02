@@ -1,0 +1,2 @@
+# R171 independent evidence declaration revision
+Fictional bound4/10–6/10, seven held, revision20; no actual people/payments/access. [Fixture](r171_evidence_decl_revision.json) [Verifier](verify_r171.py) [World Bank scope](https://remittanceprices.worldbank.org/methodology). Next172 receipt.
