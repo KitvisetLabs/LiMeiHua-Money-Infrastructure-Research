@@ -1,0 +1,2 @@
+# R80 Withdrawal revision21 receipt
+Independent fictional receipt, prior revision digest, protected withdrawal/eligibility; twelve held, no actual person, funds or authority. [Fixture](r80_fixture.json) [Verifier](verify_r80.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next81 evidence.

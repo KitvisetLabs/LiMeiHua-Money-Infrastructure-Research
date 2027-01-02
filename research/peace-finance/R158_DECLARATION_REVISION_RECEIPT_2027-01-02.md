@@ -1,0 +1,2 @@
+# R158 independent declaration revision receipt
+Fictional receipt binds revision and prior declaration, six held; unresolved only, no actual approval/funds/peace. [Fixture](r158_decl_revision_receipt.json) [Verifier](verify_r158.py). [PBF TOR](https://mptf.undp.org/sites/default/files/documents/2025-12/revised_tor_final_2024.pdf#page=6). Next159 evidence.

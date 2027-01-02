@@ -1,0 +1,2 @@
+# R472 local declaration file
+Named bounded artifact with digest and explicit byte match; missing, oversized, mismatched, wrong filename held. No actual wallet funds or continuity. [Code](core-r04/wallet_gte_r472_capsule_decl_file.py) [Test](core-r04/test_wallet_gte_r472_capsule_decl_file.py). Next473 stat.
