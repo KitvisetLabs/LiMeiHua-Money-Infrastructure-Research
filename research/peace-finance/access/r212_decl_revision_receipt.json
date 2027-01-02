@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R212",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "c93604b754a0f9379c10c6c94820c903be6f76a8",
+  "parent_fixture_blob": "24e1f4f9a3e3089bd59bcdf1ca4fe6f97312ecf1",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R213 evidence"
+}
