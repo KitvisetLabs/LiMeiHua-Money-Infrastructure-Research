@@ -1,0 +1,2 @@
+# R83 Withdrawal revision22
+Independent fictional reviewer role, prior declaration digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r83_fixture.json) [Verifier](verify_r83.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next84 receipt.
