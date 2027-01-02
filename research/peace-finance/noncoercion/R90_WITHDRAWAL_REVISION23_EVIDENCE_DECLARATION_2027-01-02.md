@@ -1,0 +1,2 @@
+# R90 Withdrawal evidence declaration
+Independent fictional reviewer role, prior evidence digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r90_fixture.json) [Verifier](verify_r90.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next91 revision.
