@@ -481,3 +481,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - R359 A: core523, PEACE209, ACCESS203, ARCH155, NONCOERCION131; next524/210/204/156/132.
 
 - [USGS conventional gold comparator and DLA Bangkok scope](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/7881b6932b94f83702bfc3ec5c349e8ab649e494/research/integration/LM_STRATEGY_G0_R358_DLA_BANGKOK_GOLD_COMPARATOR_SCOPE.md): external evidence comparator only, not local recovery, paid value or speculative revenue; zero base-case speculative gold. Retain distinct contained/recovered/paid gates and voluntary access.
+
+- R360 A: core524, PEACE210, ACCESS204, ARCH156, NONCOERCION132; next525/211/205/157/133.
