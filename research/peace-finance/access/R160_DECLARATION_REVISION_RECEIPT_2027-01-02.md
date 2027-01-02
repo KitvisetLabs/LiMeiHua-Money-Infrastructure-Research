@@ -1,0 +1,2 @@
+# R160 independent declaration revision receipt
+Fictional bound4/10–6/10, six held; no actual people/payments/access. [Fixture](r160_decl_revision_receipt.json) [Verifier](verify_r160.py) [World Bank scope](https://remittanceprices.worldbank.org/methodology). Next161 evidence.
