@@ -1,0 +1,2 @@
+# R86 Withdrawal evidence declaration
+Independent fictional reviewer role, prior evidence digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r86_fixture.json) [Verifier](verify_r86.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next87 revision.
