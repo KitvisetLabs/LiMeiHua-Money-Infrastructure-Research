@@ -433,3 +433,5 @@ C มีค่าตัวอย่างดีขึ้นกว่ากรณ
 - R337 A: core501, PEACE187, ACCESS181, ARCH133, NONCOERCION109; next502/188/182/134/110.
 
 - [CODI community fund scope](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/eb9b32329d98933ca2206cad32b9dab3c13432ad/research/integration/LM_STRATEGY_G4_R336_CODI_COMMUNITY_FUND_SCOPE.md): Si Sawang separate from Ban Du; no actual eligibility, funds or contribution requirement. Crosslink only, no lane credit.
+
+- R338 A: core502, PEACE188, ACCESS182, ARCH134, NONCOERCION110; next503/189/183/135/111.
