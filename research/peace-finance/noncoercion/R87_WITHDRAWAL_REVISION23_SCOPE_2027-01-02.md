@@ -1,0 +1,2 @@
+# R87 Withdrawal revision23
+Independent fictional reviewer role, prior declaration digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r87_fixture.json) [Verifier](verify_r87.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next88 receipt.

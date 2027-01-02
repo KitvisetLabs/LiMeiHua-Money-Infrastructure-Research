@@ -1,0 +1,2 @@
+# R165 evidence declaration revision
+Fictional review binds declaration digest and revision17, seven held; unresolved only, no actual approval/funds/peace. [Fixture](r165_evidence_decl_revision.json) [Verifier](verify_r165.py). [PBF TOR](https://mptf.undp.org/sites/default/files/documents/2025-12/revised_tor_final_2024.pdf#page=6). Next166 receipt.
