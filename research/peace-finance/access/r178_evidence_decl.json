@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-ACCESS-R178",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "a9c7b70c37b88c8b99de7acd48c725a7871ad521",
+  "parent_fixture_blob": "4199bc7562ed0ea25284e86b94c2b604b913e0e0",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_access": null,
+  "actual_mean": null,
+  "empirical_peace_effect": null,
+  "rights_held": 1,
+  "next": "R179 revision"
+}
