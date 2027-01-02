@@ -1,0 +1,2 @@
+# R89 Withdrawal evidence
+Independent fictional reviewer, prior receipt digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r89_fixture.json) [Verifier](verify_r89.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next90 declaration.

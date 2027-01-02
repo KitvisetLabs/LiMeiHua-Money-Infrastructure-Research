@@ -1,0 +1,2 @@
+# R167 independent revision receipt evidence
+Fictional evidence binds receipt and revision, six held, unresolved only; no actual approval/funds/peace. [Fixture](r167_decl_revision_receipt_evidence.json) [Verifier](verify_r167.py). [PBF TOR](https://mptf.undp.org/sites/default/files/documents/2025-12/revised_tor_final_2024.pdf#page=6). Next168 declaration.
