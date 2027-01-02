@@ -1,0 +1,2 @@
+# R160 Independent evidence declaration
+Fictional review binds evidence and receipt digest, six held; unresolved only, no actual approval/funds/peace. [Fixture](r160_evidence_decl.json) [Verifier](verify_r160.py). [PBF TOR](https://mptf.undp.org/sites/default/files/documents/2025-12/revised_tor_final_2024.pdf#page=6) contextual. Next161 revision.

@@ -1,0 +1,2 @@
+# R154 Independent evidence declaration
+Fictional bound4/10–6/10, six held; no actual people/payments/access. [Fixture](r154_evidence_decl.json) [Verifier](verify_r154.py) [World Bank scope](https://remittanceprices.worldbank.org/methodology). Next155 revision.
