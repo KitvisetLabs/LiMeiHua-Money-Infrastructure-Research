@@ -1,0 +1,2 @@
+# R91 Withdrawal revision24
+Independent fictional reviewer role, prior declaration digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r91_fixture.json) [Verifier](verify_r91.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next92 receipt.

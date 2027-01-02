@@ -1,0 +1,13 @@
+{
+  "task": "LMH-PEACE-R169",
+  "owner": "Kanutsanan Pongpanna",
+  "parent_commit": "4105865cc980afaa22902577d6ef47957e333bc0",
+  "parent_fixture_blob": "bc917b28813fa8d9167d441022c7798bebc7e54c",
+  "actual_people": 0,
+  "actual_finance": null,
+  "actual_notice_sent": null,
+  "actual_approval": null,
+  "actual_release": null,
+  "empirical_peace_effect": null,
+  "next": "R170 receipt"
+}
