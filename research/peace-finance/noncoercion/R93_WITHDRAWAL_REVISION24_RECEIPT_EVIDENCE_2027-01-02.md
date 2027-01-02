@@ -1,0 +1,2 @@
+# R93 Withdrawal evidence
+Independent fictional reviewer, prior receipt digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r93_fixture.json) [Verifier](verify_r93.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next94 declaration.

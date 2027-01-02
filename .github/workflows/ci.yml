@@ -957,3 +957,10 @@ jobs:
         run: python research/peace-finance/access/verify_r164.py
       - name: Verify NONCOERCION R92
         run: python research/peace-finance/noncoercion/verify_r92.py
+
+      - name: Verify PEACE R171
+        run: python research/peace-finance/verify_r171.py
+      - name: Verify ACCESS R165
+        run: python research/peace-finance/access/verify_r165.py
+      - name: Verify NONCOERCION R93
+        run: python research/peace-finance/noncoercion/verify_r93.py
