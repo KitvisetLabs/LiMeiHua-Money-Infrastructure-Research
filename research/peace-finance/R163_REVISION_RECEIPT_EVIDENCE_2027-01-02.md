@@ -1,0 +1,2 @@
+# R163 independent revision receipt evidence
+Fictional evidence binds receipt and revision, six held, unresolved only. No approval/funds/peace. [Fixture](r163_decl_revision_receipt_evidence.json) [Verifier](verify_r163.py). [PBF TOR](https://mptf.undp.org/sites/default/files/documents/2025-12/revised_tor_final_2024.pdf#page=6). Next164 declaration.
