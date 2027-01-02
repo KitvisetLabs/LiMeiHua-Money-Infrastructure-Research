@@ -22,6 +22,8 @@
 
 [แผนแม่บทจากชุมชนสู่เมืองใหม่](https://github.com/KitvisetLabs/Ketskaew-Chulamani-Research/blob/241027f01f703c40ff0cd341f8999d628ac5aa91/docs/LOCAL_CARBON_NEW_CITY_GOLD_AND_SPACE_2027-01-02.md) · [ดัชนีและหน้าที่ของทั้ง 11 โครงการ](https://github.com/KitvisetLabs/UQPU-GPU-Replacement-Research/blob/83bb588082ac94ab89283e378633cf839d7021db/LOCAL_CARBON_NEW_CITY_RESEARCH_INDEX.md)
 
+**[G4 เกณฑ์การเดินทางและการเข้าถึงบริการประชาชน](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/24bca65a2592afb7e8bbf416b850f3ff30e02d1a/research/integration/LM_STRATEGY_G4_R318_PUBLIC_ACCESS_SCORECARD.md)** — แยก (1) การเข้าถึงปลายทางจริงและค่าเดินทางที่จ่าย (2) เงินสดรับ–จ่ายดำเนินงานจริง (3) คุณค่าทางสังคมที่จำลองตามสมมติฐาน ไม่ใช้ SROI/NPV หรือทองคำสมมติแทนเงินสด ไม่คูณจำนวนผู้ใช้กับค่าโดยสารเพื่อสรุปรายรับโดยไม่มีหลักฐานเที่ยวจริง ไม่อนุมัติเส้นทาง เงินทุน หรือธุรกรรมจริง; งานต้นฉบับนับครั้งเดียวใน LM-STRATEGY เท่านั้น.
+
 ### เกณฑ์ร่วมเพื่อให้คนและ AI agent วิจัยต่อได้ (2 มกราคม 2570)
 
 - [ยุทธศาสตร์ใหญ่ของเจ้าของโครงการ](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/main/research/integration/OWNER_GRAND_STRATEGY_2027-01-02.md) เป็นจุดเชื่อมงานข้ามโครงการ ไม่แทนแผนเดิม: 11 งานหลัก (A11) และ 5 งานพิเศษ (B5) แยกผลและหลักฐาน แม้อยู่ใน repo เดียวกัน เพิ่มสายย่อยและผู้ช่วยได้เมื่อมีคำถามใหม่จริง บันทึกต้นทาง/สิทธิ รุ่นข้อมูล วิธีตรวจซ้ำ ผลลบ และงานถัดไปทุกครั้ง ไม่นับผลซ้ำข้ามสาย
