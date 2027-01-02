@@ -1263,3 +1263,5 @@ CORE-R108 [actual later generation proposed V2](https://github.com/KitvisetLabs/
 - R331 A: core495, PEACE181, ACCESS175, ARCH127, NONCOERCION103; next496/182/176/128/104.
 
 - Additive G4 evidence [optional feedback coverage and no service/appeal conditionality](https://github.com/KitvisetLabs/Love-Money-AI-GPTs/blob/4eba0332f995d2c17e785b78eb4622118067f997/research/integration/LM_STRATEGY_G4_R330_FEEDBACK_COVERAGE.md); no separate research credit.
+
+- R332 A: core496, PEACE182, ACCESS176, ARCH128, NONCOERCION104; next497/183/177/129/105.
