@@ -1,0 +1,2 @@
+# R92 Withdrawal revision24 receipt
+Independent fictional receipt, prior revision digest, protected withdrawal/eligibility; twelve held, no actual person/funds/authority. [Fixture](r92_fixture.json) [Verifier](verify_r92.py) [IFC comparator](https://www.ifc.org/en/insights-reports/2021/publications-gpn-reprisalrisks). Next93 evidence.
